@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ltca"
+version = "0.2.0"
+description = "Live Trading Chat Analyzer : repère les signaux commerciaux, les critiques et les haters dans le chat des lives de trading (FR/EN)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Mohamed Assane" }]
+keywords = ["nlp", "sentiment-analysis", "youtube", "tiktok", "live-chat", "scam-detection", "trading", "french", "toxicity"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Natural Language :: French",
+  "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []  # le cœur n'utilise que la bibliothèque standard
+
+[project.optional-dependencies]
+collect = ["chat-downloader>=0.2.8"]
+tiktok = ["TikTokLive>=6.0"]
+ml = ["transformers>=4.40", "torch>=2.2", "detoxify>=0.5.2", "sentencepiece>=0.2"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+ltca = "ltca.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ltca = ["data/*.toml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

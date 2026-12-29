@@ -1,0 +1,533 @@
+time,minute,author,role,lang,group,labels,sentiment,sentiment_label,toxicity,market_bias,text
+4.7,0,u_2a4afa3f94,spectateur,?,autre,,0.0,neutre,0.0,,on attend
+13.5,0,u_4d828f4fcb,spectateur,fr,autre,,0.0,neutre,0.0,,le son est bon
+16.8,0,u_be6c6720b5,spectateur,?,positif,remerciement_gain,0.583,positif,0.0,,first 🔥
+20.9,0,u_f832afb19e,spectateur,fr,autre,,0.0,neutre,0.0,,salam depuis Niamey
+21.5,0,u_9c41cd72a1,spectateur,?,autre,,0.0,neutre,0.0,,hi everyone
+25.1,0,u_c996708aba,spectateur,fr,autre,,0.0,neutre,0.0,,bonsoir de Abidjan
+29.9,0,u_2a4afa3f94,spectateur,fr,autre,,0.0,neutre,0.0,,salam depuis Niamey
+33.4,0,u_037806b82e,spectateur,fr,autre,,0.0,neutre,0.0,,c'est calme
+33.7,0,u_6f2550d3e4,spectateur,?,autre,,0.0,neutre,0.0,,hi everyone
+35.1,0,u_037806b82e,spectateur,?,autre,,0.0,neutre,0.0,,yo
+59.9,0,u_0c3dae8bc2,spectateur,fr,autre,,0.0,neutre,0.0,,bonsoir de Abidjan
+63.1,1,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,le ratio risk reward est de 1:3 sur ce setup
+74.1,1,u_841c9c451c,spectateur,fr,autre,,0.0,neutre,0.0,,ça bouge pas
+78.6,1,u_7fbfd4bd9d,spectateur,en,autre,,0.0,neutre,0.0,,hello from Dakar
+80.8,1,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,la tendance de fond reste haussière
+100.0,1,u_9820dba719,spectateur,fr,autre,,0.0,neutre,0.0,,ça commence quand ?
+106.1,1,u_ca7dbed98e,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,RSI en surachat sur H1
+107.9,1,u_88fad3f063,spectateur,en,autre,,0.583,positif,0.0,,good evening guys
+108.1,1,u_e76bea7378,spectateur,fr,autre,,0.0,neutre,0.0,,on est combien ce soir ?
+111.1,1,u_88fad3f063,spectateur,fr,autre,,0.0,neutre,0.0,,bonsoir la team
+113.1,1,u_e76f0710ca,spectateur,fr,autre,,0.0,neutre,0.0,,on est combien ce soir ?
+116.6,1,u_2a4afa3f94,spectateur,fr,autre,,0.0,neutre,0.0,,le son est bon
+117.3,1,u_57dc80233d,spectateur,?,autre,,0.0,neutre,0.0,,hmm
+122.6,2,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,attendez la confirmation en M15
+146.8,2,u_09f8a3074a,spectateur,fr,autre,,0.0,neutre,0.0,,je regarde depuis le téléphone
+149.5,2,u_efcb7b24c7,spectateur,?,autre,,0.0,neutre,0.0,,présent 👋
+150.5,2,u_1245caedc5,spectateur,en,autre,,0.0,neutre,0.0,,hello from Dakar
+150.9,2,u_719c48e92a,spectateur,?,autre,,0.0,neutre,0.0,,yo
+152.8,2,u_b717683393,spectateur,fr,autre,,0.0,neutre,0.0,,salam depuis Niamey
+155.0,2,u_64f815f229,spectateur,en,autre,,0.583,positif,0.0,,good evening guys
+169.9,2,u_719c48e92a,spectateur,?,autre,,0.0,neutre,0.0,,hmm
+181.5,3,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,la liquidité est prise au-dessus du range
+192.9,3,u_951544a883,spectateur,?,autre,,0.0,neutre,0.0,,yo
+194.8,3,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,le ratio risk reward est de 1:3 sur ce setup
+200.9,3,u_53cdccbd7c,spectateur,fr,autre,,0.0,neutre,0.0,,on est combien ce soir ?
+203.6,3,u_7d67eff94b,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,RSI en surachat sur H1
+208.1,3,u_96016490bd,spectateur,?,positif,remerciement_gain,0.583,positif,0.0,,first 🔥
+209.4,3,u_faf40d0805,spectateur,fr,autre,,0.0,neutre,0.0,,on est combien ce soir ?
+210.8,3,u_2cfb7defe9,spectateur,fr,autre,,0.0,neutre,0.0,,salam depuis Niamey
+219.9,3,u_e76bea7378,spectateur,fr,autre,,0.0,neutre,0.0,,salut tout le monde
+227.0,3,u_60cf61dce5,spectateur,?,autre,,0.0,neutre,0.0,,yo
+229.6,3,u_1f4271b0ec,spectateur,fr,autre,,0.0,neutre,0.0,,ça bouge pas
+234.3,3,u_56c8b89ba0,spectateur,fr,autre,,0.0,neutre,0.0,,ça commence quand ?
+237.1,3,u_bf1d88fd84,spectateur,?,autre,,0.0,neutre,0.0,,hi everyone
+244.9,4,u_6854d1be2c,spectateur,fr,autre,,0.0,neutre,0.0,,je suis là
+250.3,4,u_ef5b4f87e0,spectateur,?,autre,,0.0,neutre,0.0,,yo
+250.9,4,u_037806b82e,spectateur,fr,autre,,0.0,neutre,0.0,,salut tout le monde
+255.2,4,u_fa822ad39b,spectateur,fr,autre,,0.0,neutre,0.0,,ça bouge pas
+258.0,4,u_d5518222e2,spectateur,fr,autre,,0.0,neutre,0.0,,salut tout le monde
+262.1,4,u_eefec842cf,spectateur,en,trading,discussion_trading,0.0,neutre,0.0,,what's your risk per trade ?
+262.6,4,u_7fbfd4bd9d,spectateur,?,autre,,0.0,neutre,0.0,,yo
+263.2,4,u_def19dc471,spectateur,?,autre,,0.0,neutre,0.0,,présent 👋
+263.5,4,u_c8dc9c8f61,spectateur,fr,autre,,0.0,neutre,0.0,,quelqu'un sur le nasdaq ?
+265.8,4,u_499dee19b5,spectateur,fr,autre,,0.0,neutre,0.0,,le son est bon
+280.7,4,u_66857777d4,spectateur,?,autre,,0.0,neutre,0.0,,yo
+286.9,4,u_09e6dfef26,spectateur,fr,autre,,0.0,neutre,0.0,,ça commence quand ?
+302.7,5,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,le ratio risk reward est de 1:3 sur ce setup
+303.7,5,u_9820dba719,spectateur,fr,autre,,0.0,neutre,0.0,,c'est calme
+318.3,5,u_cd6f23b829,spectateur,en,autre,,0.0,neutre,0.0,,hello from Dakar
+330.1,5,u_ef5b4f87e0,spectateur,fr,autre,,0.0,neutre,0.0,,bonsoir la team
+334.2,5,u_2ea102b4e3,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,ratio risk reward de combien ?
+336.0,5,u_d4c36a1778,spectateur,fr,autre,,0.0,neutre,0.0,,salut tout le monde
+338.3,5,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,on a un FVG à combler
+338.6,5,u_c918975e5e,spectateur,en,autre,,0.0,neutre,0.0,,hello from Dakar
+342.0,5,u_ab146d57bb,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,tu regardes quel timeframe ?
+346.3,5,u_2830ed9e13,spectateur,fr,autre,,0.0,neutre,0.0,,je suis là
+350.4,5,u_90aa0faf42,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,tu attends la cassure de structure ?
+352.9,5,u_719c48e92a,spectateur,fr,autre,,0.0,neutre,0.0,,bonsoir de Abidjan
+377.5,6,u_d5518222e2,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,c'est un range depuis ce matin
+382.2,6,u_951544a883,spectateur,fr,autre,,0.0,neutre,0.0,,ok
+390.7,6,u_f832afb19e,spectateur,?,autre,,0.0,neutre,0.0,,wait
+397.0,6,u_238eabb5c2,spectateur,en,trading,discussion_trading,0.0,neutre,0.0,,what's your risk per trade ?
+405.6,6,u_cef0146544,spectateur,fr,autre,,0.0,neutre,0.0,,c'est calme
+406.9,6,u_ec4f802eba,spectateur,fr,autre,,0.0,neutre,0.0,,qui est sur l'or ?
+424.2,7,u_0c3dae8bc2,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,le CPI sort demain
+437.0,7,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,le prix revient sur la zone OTE
+470.8,7,u_53cdccbd7c,spectateur,?,autre,,0.0,neutre,0.0,,👀
+478.8,7,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,la tendance de fond reste haussière
+488.3,8,u_d1e3707597,spectateur,en,positif,remerciement_gain,0.87,positif,0.0,,"thanks bro, great analysis"
+517.8,8,u_3e5c129cda,spectateur,fr,autre,,0.0,neutre,0.0,,quelqu'un sur le nasdaq ?
+537.0,8,u_d1e3707597,spectateur,?,autre,,0.0,neutre,0.0,,👀
+576.3,9,u_930f72ac0e,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,c'est un range depuis ce matin
+580.6,9,u_9112ec5c0d,hote,?,trading,discussion_trading,0.0,neutre,0.0,,support clé à 2930
+587.5,9,u_3e5c129cda,spectateur,?,positif,remerciement_gain,0.583,positif,0.0,,top analyse
+589.4,9,u_466b7ef68b,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,le CPI sort demain
+609.8,10,u_7caa0ba4ab,spectateur,?,autre,,0.0,neutre,0.0,,hmm
+614.6,10,u_9722c64dab,spectateur,fr,autre,,0.0,neutre,0.0,,c'est calme
+620.9,10,u_3461948dad,spectateur,?,autre,,0.0,neutre,0.0,,hmm
+641.5,10,u_9112ec5c0d,hote,?,trading,discussion_trading,0.0,neutre,0.0,,support clé à 2930
+644.6,10,u_eefec842cf,spectateur,fr,positif,remerciement_gain,0.87,positif,0.0,,bravo le boss 👏
+647.3,10,u_d4c36a1778,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,order block en dessous non ?
+659.5,10,u_c031b41ebc,spectateur,en,trading,discussion_trading,0.0,neutre,0.0,,what's your risk per trade ?
+668.2,11,u_83346b1881,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,tu attends la cassure de structure ?
+668.6,11,u_88fad3f063,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,+120$ merci
+670.4,11,u_b717683393,spectateur,fr,positif,remerciement_gain|discussion_trading,0.583,positif,0.0,,merci pour la gestion du risque
+671.2,11,u_1f4271b0ec,spectateur,fr,commercial,incitation_copie|remerciement_gain,0.87,positif,0.0,,TP1 touché merci 🙏
+672.3,11,u_ce9de31dbf,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,c'est un range depuis ce matin
+674.7,11,u_49fe3e61fa,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,meilleur live du soir
+680.9,11,u_88fad3f063,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,meilleur live du soir
+682.6,11,u_1a5c4969c6,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,tu regardes quel timeframe ?
+718.7,11,u_c996708aba,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,le CPI sort demain
+722.5,12,u_6b7734cdbb,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,tu regardes quel timeframe ?
+732.4,12,u_238eabb5c2,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,la liquidité est au-dessus
+735.2,12,u_49fe3e61fa,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,tu regardes quel timeframe ?
+736.5,12,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,"je risque 1% par trade, jamais plus"
+736.9,12,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,le CPI demain peut faire bouger les taux d'intérêt
+739.3,12,u_bd74abce0d,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,tu regardes quel timeframe ?
+761.1,12,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,"je risque 1% par trade, jamais plus"
+772.1,12,u_951544a883,spectateur,?,autre,,0.0,neutre,0.0,,on attend
+805.4,13,u_6854d1be2c,spectateur,?,autre,,0.0,neutre,0.0,,👀
+828.6,13,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,la tendance de fond reste haussière
+828.6,13,u_b542e4e0fe,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,ratio risk reward de combien ?
+829.2,13,u_163be2d917,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,ratio risk reward de combien ?
+836.0,13,u_719c48e92a,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,bonne lecture de la structure
+836.1,13,u_93136abce9,spectateur,fr,positif,remerciement_gain,0.87,positif,0.0,,bravo le boss 👏
+843.8,14,u_971c26a062,spectateur,fr,autre,,0.0,neutre,0.0,,qui est sur l'or ?
+849.0,14,u_7d92ccdfeb,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,je fais mon journal de trading chaque soir
+883.9,14,u_d1e1511c14,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,ratio risk reward de combien ?
+917.9,15,u_0d755d6092,spectateur,fr,positif,remerciement_gain,0.87,positif,0.0,,bravo le boss 👏
+927.6,15,u_8ff14649f3,spectateur,?,positif,remerciement_gain,0.583,positif,0.0,,gg
+931.8,15,u_1b85a7f194,spectateur,en,autre,,0.0,neutre,0.0,,lol
+936.8,15,u_e3bbae2117,spectateur,fr,positif,remerciement_gain,0.87,positif,0.0,,bravo le boss 👏
+944.5,15,u_9820dba719,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,il y a un FVG en M15
+959.0,15,u_93136abce9,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,"tu mets combien de risque par trade, 1% ?"
+985.9,16,u_87cf34196f,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,"tu mets combien de risque par trade, 1% ?"
+990.9,16,u_61c2f7317e,spectateur,fr,commercial,incitation_copie|remerciement_gain,0.87,positif,0.0,,TP1 touché merci 🙏
+995.3,16,u_eefec842cf,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,tu attends la cassure de structure ?
+997.3,16,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,attendez la confirmation en M15
+998.9,16,u_83346b1881,spectateur,fr,autre,,0.0,neutre,0.0,,je regarde depuis le téléphone
+999.4,16,u_930f72ac0e,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,tu attends la cassure de structure ?
+1004.7,16,u_f7af265a6d,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,la liquidité est au-dessus
+1018.7,16,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,la tendance de fond reste haussière
+1042.4,17,u_951544a883,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,bonne lecture de la structure
+1047.4,17,u_88fad3f063,spectateur,?,autre,,0.0,neutre,0.0,,wait
+1061.9,17,u_83346b1881,spectateur,?,autre,,0.0,neutre,0.0,,intéressant
+1071.3,17,u_930f72ac0e,spectateur,?,autre,,0.0,neutre,0.0,,patience
+1071.4,17,u_1a5c4969c6,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,"tu mets combien de risque par trade, 1% ?"
+1079.4,17,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,on a un FVG à combler
+1086.8,18,u_4d828f4fcb,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,ratio risk reward de combien ?
+1091.7,18,u_e3bbae2117,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,meilleur live du soir
+1107.4,18,u_d5518222e2,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,ratio risk reward de combien ?
+1108.2,18,u_c918975e5e,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,bonne lecture de la structure
+1116.1,18,u_238eabb5c2,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,RSI en surachat sur H1
+1124.6,18,u_80dcee531e,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,merci pour l'analyse
+1129.8,18,u_e3bbae2117,spectateur,?,autre,,0.0,neutre,0.0,,hmm
+1136.2,18,u_09f8a3074a,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,tu attends la cassure de structure ?
+1145.1,19,u_499dee19b5,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,c'est un range depuis ce matin
+1152.9,19,u_61c2f7317e,spectateur,fr,autre,,0.0,neutre,0.0,,ça bouge pas
+1186.3,19,u_163be2d917,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,order block en dessous non ?
+1210.5,20,u_56cb0508ac,spectateur,?,autre,,0.0,neutre,0.0,,😂😂
+1212.8,20,u_9112ec5c0d,hote,fr,commercial,redirection_groupe_prive,0.0,neutre,0.0,,écrivez-moi en privé pour les signaux
+1228.0,20,u_ce4264b81f,moderateur,fr,positif,remerciement_gain,0.583,positif,0.0,,merci de ne pas spammer
+1231.0,20,u_9112ec5c0d,hote,fr,commercial,redirection_groupe_prive|vente_signaux_formation,0.0,neutre,0.0,,tout est dans mon canal VIP sur Telegram
+1233.3,20,u_9112ec5c0d,hote,fr,commercial,promesse_gain_facile,0.0,neutre,0.0,,100% de réussite cette semaine
+1243.4,20,u_eefec842cf,spectateur,fr,autre,,0.0,neutre,0.0,,ok
+1274.7,21,u_cef0146544,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,c'est quoi le lien du groupe ?
+1275.8,21,u_5ab7b1a1bb,spectateur,en,commercial,question_lien_groupe,0.0,neutre,0.0,,how do i join the group ?
+1280.9,21,u_ce9de31dbf,spectateur,en,commercial,question_lien_groupe,0.0,neutre,0.0,,how do i join the group ?
+1295.7,21,u_9112ec5c0d,hote,en,commercial,promesse_gain_facile,0.0,neutre,0.0,,"+250% this month guys, financial freedom is real"
+1299.3,21,u_ec4f802eba,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,c'est quoi le lien du groupe ?
+1311.0,21,u_80dcee531e,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,le lien ne marche pas ?
+1318.9,21,u_238eabb5c2,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,combien coûte le VIP ?
+1322.5,22,u_daa94a5c88,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,comment on rejoint le Telegram ?
+1337.2,22,u_037806b82e,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,le lien ne marche pas ?
+1337.5,22,u_9112ec5c0d,hote,fr,commercial,affiliation_broker_bonus,0.0,neutre,0.0,,le broker offre un bonus 50% ce soir
+1343.6,22,u_bdd7a60280,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,le lien ne marche pas ?
+1346.9,22,u_9112ec5c0d,hote,fr,commercial,redirection_groupe_prive,0.0,neutre,0.0,,les meilleurs trades sont postés sur [lien t.me]
+1356.6,22,u_97a15d96e2,spectateur,fr,autre,,0.0,neutre,0.0,,qui est sur l'or ?
+1378.8,22,u_9112ec5c0d,hote,fr,commercial,promesse_gain_facile,0.0,neutre,0.0,,c'est sans risque si tu fais comme moi
+1418.0,23,u_9112ec5c0d,hote,fr,commercial,redirection_groupe_prive,0.0,neutre,0.0,,"rejoignez le groupe privé Telegram, lien en description"
+1427.4,23,u_466b7ef68b,spectateur,en,commercial,question_lien_groupe,0.0,neutre,0.0,,how do i join the group ?
+1455.8,24,u_ce4264b81f,moderateur,fr,commercial,redirection_groupe_prive,0.0,neutre,0.0,,le lien Telegram est épinglé
+1461.0,24,u_9112ec5c0d,hote,fr,commercial,promesse_gain_facile,0.0,neutre,0.0,,liberté financière en 3 mois si tu suis
+1481.6,24,u_e76f0710ca,spectateur,en,commercial,question_lien_groupe,0.0,neutre,0.0,,what's the telegram link ?
+1498.2,24,u_93136abce9,spectateur,fr,autre,,0.0,neutre,0.0,,ça bouge pas
+1501.6,25,u_9112ec5c0d,hote,fr,commercial,affiliation_broker_bonus,0.0,neutre,0.0,,le broker offre un bonus 50% ce soir
+1504.4,25,u_499dee19b5,spectateur,?,autre,,0.0,neutre,0.0,,👀
+1512.3,25,u_9112ec5c0d,hote,fr,commercial,promesse_gain_facile,0.0,neutre,0.0,,liberté financière en 3 mois si tu suis
+1520.9,25,u_9112ec5c0d,hote,fr,commercial,redirection_groupe_prive,0.0,neutre,0.0,,le lien du groupe gratuit est en bio
+1526.1,25,u_9112ec5c0d,hote,fr,commercial,affiliation_broker_bonus,0.0,neutre,0.0,,code promo dans la description pour le broker
+1535.0,25,u_143b0baf8a,spectateur,fr,autre,,0.0,neutre,0.0,,quelqu'un sur le nasdaq ?
+1538.5,25,u_719c48e92a,spectateur,?,autre,,0.0,neutre,0.0,,patience
+1550.4,25,u_62c4f8e1a2,spectateur,fr,critique,accusation_arnaque,-0.583,negatif,0.0,,"c'est un compte démo, faux résultats"
+1552.7,25,u_ca7dbed98e,spectateur,fr,critique,accusation_arnaque,-0.583,negatif,0.0,,"c'est une arnaque, attention les gars"
+1563.0,26,u_eefec842cf,spectateur,en,commercial,question_lien_groupe,0.0,neutre,0.0,,how do i join the group ?
+1585.0,26,u_8d215d5229,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,c'est quoi le lien du groupe ?
+1592.6,26,u_53cdccbd7c,spectateur,en,autre,,0.0,neutre,0.0,,lol
+1601.2,26,u_9112ec5c0d,hote,fr,commercial,redirection_groupe_prive,0.0,neutre,0.0,,le lien du groupe gratuit est en bio
+1613.5,26,u_9112ec5c0d,hote,fr,commercial,redirection_groupe_prive,0.0,neutre,0.0,,le lien du groupe gratuit est en bio
+1617.7,26,u_9112ec5c0d,hote,fr,commercial,affiliation_broker_bonus,0.0,neutre,0.0,,dépôt minimum 50$ chez le broker partenaire
+1626.0,27,u_5489a0d3a9,spectateur,fr,critique,accusation_arnaque,0.0,neutre,0.0,,les bonus de dépôt c'est un piège
+1631.6,27,u_9112ec5c0d,hote,fr,commercial,affiliation_broker_bonus,0.0,neutre,0.0,,prenez le levier 1:1000 c'est plus rapide
+1651.4,27,u_719c48e92a,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,combien coûte le VIP ?
+1662.8,27,u_9112ec5c0d,hote,en,commercial,promesse_gain_facile,0.0,neutre,0.0,,"+250% this month guys, financial freedom is real"
+1671.3,27,u_7fbfd4bd9d,spectateur,en,commercial,question_lien_groupe,0.0,neutre,0.0,,how do i join the group ?
+1678.2,27,u_1bf2ede60f,spectateur,en,commercial,question_lien_groupe,0.0,neutre,0.0,,how do i join the group ?
+1691.3,28,u_9112ec5c0d,hote,fr,commercial,promesse_gain_facile,0.0,neutre,0.0,,liberté financière en 3 mois si tu suis
+1694.3,28,u_66857777d4,spectateur,fr,autre,,0.0,neutre,0.0,,ok
+1700.2,28,u_7d67eff94b,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,comment on rejoint le Telegram ?
+1708.1,28,u_62c4f8e1a2,spectateur,fr,critique,accusation_arnaque,0.0,neutre,0.0,,les bonus de dépôt c'est un piège
+1712.2,28,u_9112ec5c0d,hote,fr,commercial,affiliation_broker_bonus,0.0,neutre,0.0,,code promo dans la description pour le broker
+1713.7,28,u_9112ec5c0d,hote,fr,commercial,affiliation_broker_bonus,0.0,neutre,0.0,,"ouvrez votre compte avec mon lien, bonus de dépôt 100%"
+1725.7,28,u_ce4264b81f,moderateur,fr,commercial,redirection_groupe_prive,0.0,neutre,0.0,,le lien Telegram est épinglé
+1736.9,28,u_bf1d88fd84,spectateur,en,commercial,question_lien_groupe,0.0,neutre,0.0,,how do i join the group ?
+1748.4,29,u_f8b31d5fb9,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,le lien ne marche pas ?
+1753.4,29,u_9820dba719,spectateur,?,autre,,0.0,neutre,0.0,,intéressant
+1758.9,29,u_ca7dbed98e,spectateur,fr,critique,accusation_arnaque,-0.583,negatif,0.0,,"c'est un compte démo, faux résultats"
+1763.8,29,u_28ae8cd721,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,envoie le lien stp
+1766.8,29,u_6b7734cdbb,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,envoie le lien stp
+1807.3,30,u_fa822ad39b,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,combien coûte le VIP ?
+1813.4,30,u_2c491974da,spectateur,?,autre,,0.0,neutre,0.0,,😂😂
+1819.0,30,u_9112ec5c0d,hote,fr,commercial,promesse_gain_facile,0.0,neutre,0.0,,on fait 5k par mois tranquille
+1830.9,30,u_ce4264b81f,moderateur,fr,commercial,redirection_groupe_prive,0.0,neutre,0.0,,le groupe gratuit est en bio
+1848.6,30,u_9c09fcd87e,moderateur,fr,commercial,redirection_groupe_prive|vente_signaux_formation,0.0,neutre,0.0,,pour le VIP écrivez au modérateur en privé
+1854.5,30,u_d1e3707597,spectateur,fr,autre,,0.0,neutre,0.0,,qui est sur l'or ?
+1872.6,31,u_9c41cd72a1,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,comment on rejoint le Telegram ?
+1877.6,31,u_ce4264b81f,moderateur,fr,positif,remerciement_gain,0.583,positif,0.0,,merci de ne pas spammer
+1878.9,31,u_28f0f25fcc,spectateur,en,commercial,question_lien_groupe,0.0,neutre,0.0,,what's the telegram link ?
+1881.5,31,u_cef0146544,spectateur,en,commercial,question_lien_groupe,0.0,neutre,0.0,,how do i join the group ?
+1895.9,31,u_6854d1be2c,spectateur,fr,autre,,0.0,neutre,0.0,,ok
+1930.8,32,u_0c3dae8bc2,spectateur,?,autre,,0.0,neutre,0.0,,hmm
+1942.4,32,u_9c09fcd87e,moderateur,fr,positif,remerciement_gain,0.583,positif,0.0,,merci de ne pas spammer
+1948.7,32,u_57dc80233d,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,envoie le lien stp
+1951.2,32,u_7fbfd4bd9d,spectateur,?,autre,,0.0,neutre,0.0,,intéressant
+1957.1,32,u_9112ec5c0d,hote,en,commercial,redirection_groupe_prive,0.0,neutre,0.0,,"join my Telegram group, link in bio"
+1962.1,32,u_2cfb7defe9,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,le lien ne marche pas ?
+1970.2,32,u_2830ed9e13,spectateur,en,commercial,question_lien_groupe,0.0,neutre,0.0,,how do i join the group ?
+1982.5,33,u_1bf2ede60f,spectateur,fr,autre,,0.0,neutre,0.0,,ok
+2003.5,33,u_9c09fcd87e,moderateur,fr,commercial,affiliation_broker_bonus,0.0,neutre,0.0,,code promo broker en description
+2005.0,33,u_951544a883,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,comment on rejoint le Telegram ?
+2024.8,33,u_7fbfd4bd9d,spectateur,en,commercial,question_lien_groupe,0.0,neutre,0.0,,what's the telegram link ?
+2032.9,33,u_9722c64dab,spectateur,?,autre,,0.0,neutre,0.0,,patience
+2039.0,33,u_9112ec5c0d,hote,fr,commercial,promesse_gain_facile,0.0,neutre,0.0,,100% de réussite cette semaine
+2040.1,34,u_8951c6d942,spectateur,fr,autre,,0.0,neutre,0.0,,c'est calme
+2041.9,34,u_2805ca31b2,spectateur,fr,critique,accusation_arnaque,0.0,neutre,0.0,,"il vit de l'affiliation, pas du trading"
+2042.0,34,u_505fd460a2,spectateur,?,autre,,0.0,neutre,0.0,,😂😂
+2045.9,34,u_ec4f802eba,spectateur,fr,autre,,0.0,neutre,0.0,,je regarde depuis le téléphone
+2065.6,34,u_9112ec5c0d,hote,fr,commercial,redirection_groupe_prive|vente_signaux_formation,0.0,neutre,0.0,,tout est dans mon canal VIP sur Telegram
+2090.5,34,u_9112ec5c0d,hote,fr,autre,,0.0,neutre,0.0,,"mes élèves vivent du trading, ils ont quitté leur job"
+2098.9,34,u_2830ed9e13,spectateur,fr,autre,,0.0,neutre,0.0,,qui est sur l'or ?
+2146.7,35,u_9112ec5c0d,hote,?,trading,discussion_trading,0.0,neutre,0.0,,support clé à 2930
+2160.0,36,u_9112ec5c0d,hote,fr,commercial,incitation_copie,0.0,neutre,0.0,baissier,Je vends XAUUSD à 2937.60
+2185.0,36,u_9112ec5c0d,hote,?,commercial,incitation_copie,0.0,neutre,0.0,,TP1 : 2934.05
+2210.0,36,u_9112ec5c0d,hote,?,commercial,incitation_copie,0.0,neutre,0.0,,TP2 : 2930.85
+2231.7,37,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,on regarde la structure sur H4
+2235.0,37,u_9112ec5c0d,hote,?,commercial,incitation_copie,0.0,neutre,0.0,,TP3 : 2919
+2237.0,37,u_ef5b4f87e0,spectateur,en,autre,,0.0,neutre,0.0,,"done, in the trade"
+2245.1,37,u_7d92ccdfeb,spectateur,fr,autre,,0.0,neutre,0.0,,je prends
+2260.0,37,u_9112ec5c0d,hote,?,commercial,incitation_copie,0.0,neutre,0.0,,SL : 2941.05
+2264.6,37,u_fa822ad39b,spectateur,?,autre,,0.0,neutre,0.0,,patience
+2271.6,37,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,on regarde la structure sur H4
+2275.4,37,u_037806b82e,spectateur,?,autre,,0.0,neutre,0.0,,wait
+2277.6,37,u_9000b6933e,spectateur,en,autre,,0.0,neutre,0.0,,lol
+2285.0,38,u_9112ec5c0d,hote,fr,commercial,incitation_copie,0.0,neutre,0.0,,prenez le trade maintenant
+2291.7,38,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,on a un FVG à combler
+2309.3,38,u_91b390e972,spectateur,fr,positif,remerciement_gain|discussion_trading,0.583,positif,0.0,,merci pour la gestion du risque
+2310.0,38,u_9112ec5c0d,hote,fr,commercial,incitation_copie,0.0,neutre,0.0,,"copiez le trade, entrez tout de suite"
+2312.5,38,u_6b4b55eea9,spectateur,fr,autre,,0.0,neutre,0.0,,c'est calme
+2325.1,38,u_60cf61dce5,spectateur,en,positif,remerciement_gain,0.87,positif,0.0,,"thanks bro, great analysis"
+2335.0,38,u_9112ec5c0d,hote,en,commercial,incitation_copie,0.0,neutre,0.0,,take this trade now guys
+2338.1,38,u_d4c36a1778,spectateur,fr,positif,remerciement_gain,0.87,positif,0.0,,bravo le boss 👏
+2340.4,39,u_26cce74f77,spectateur,fr,autre,,0.0,neutre,0.0,baissier,sell aussi
+2343.2,39,u_7d92ccdfeb,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,+120$ merci
+2358.4,39,u_66857777d4,spectateur,en,positif,remerciement_gain,0.87,positif,0.0,,"thanks bro, great analysis"
+2367.7,39,u_037806b82e,spectateur,fr,autre,,0.0,neutre,0.0,,ok
+2370.1,39,u_c996708aba,spectateur,?,autre,,0.0,neutre,0.0,,copié 👍
+2380.1,39,u_930f72ac0e,spectateur,en,autre,,0.0,neutre,0.0,,in
+2382.1,39,u_ef5b4f87e0,spectateur,fr,autre,,0.0,neutre,0.0,,je prends
+2391.6,39,u_927e94a8b8,spectateur,fr,autre,,0.0,neutre,0.0,baissier,sell aussi
+2396.9,39,u_91b390e972,spectateur,en,autre,,0.0,neutre,0.0,,"done, in the trade"
+2397.7,39,u_10ec058d97,spectateur,en,autre,,0.0,neutre,0.0,,in
+2405.2,40,u_6f2550d3e4,spectateur,fr,autre,,0.0,neutre,0.0,,qui est sur l'or ?
+2406.5,40,u_e3bbae2117,spectateur,fr,autre,,0.0,neutre,0.0,baissier,sell aussi
+2413.8,40,u_26cce74f77,spectateur,?,autre,,0.0,neutre,0.0,,copié 👍
+2423.5,40,u_ce9de31dbf,spectateur,fr,autre,,0.0,neutre,0.0,,je suis entré
+2425.7,40,u_66857777d4,spectateur,?,autre,,0.0,neutre,0.0,,hmm
+2430.8,40,u_60cf61dce5,spectateur,?,autre,,0.0,neutre,0.0,,entré à 2937
+2431.4,40,u_505fd460a2,spectateur,?,autre,,0.0,neutre,0.0,,entré à 2937
+2436.5,40,u_7d67eff94b,spectateur,?,autre,,0.0,neutre,0.0,,copié 👍
+2447.9,40,u_28f0f25fcc,spectateur,fr,autre,,0.0,neutre,0.0,,quelqu'un sur le nasdaq ?
+2454.0,40,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,le prix revient sur la zone OTE
+2454.3,40,u_163be2d917,spectateur,?,autre,,0.0,neutre,0.0,,entré à 2937
+2467.0,41,u_91b390e972,spectateur,fr,autre,,0.0,neutre,0.0,,c'est calme
+2483.7,41,u_d4c36a1778,spectateur,en,autre,,0.0,neutre,0.0,,in
+2486.7,41,u_c996708aba,spectateur,en,autre,,0.0,neutre,0.0,,in
+2504.5,41,u_4630e1cb8b,spectateur,?,positif,remerciement_gain,0.87,positif,0.0,,respect 💯
+2512.8,41,u_7d92ccdfeb,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,merci pour l'analyse
+2531.8,42,u_96016490bd,spectateur,?,autre,,0.0,neutre,0.0,,entré à 2937
+2536.8,42,u_def19dc471,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,meilleur live du soir
+2548.4,42,u_96016490bd,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,+120$ merci
+2571.0,42,u_9820dba719,spectateur,fr,autre,,0.0,neutre,0.0,,je prends
+2582.8,43,u_daa94a5c88,spectateur,fr,autre,,0.0,neutre,0.0,baissier,sell aussi
+2598.3,43,u_1b85a7f194,spectateur,fr,autre,,0.0,neutre,0.0,,je prends
+2602.1,43,u_56c8b89ba0,spectateur,?,autre,,0.0,neutre,0.0,,entré à 2937
+2606.7,43,u_bba0b9ce87,spectateur,?,autre,,0.0,neutre,0.0,,copié 👍
+2630.5,43,u_505fd460a2,spectateur,fr,autre,,0.0,neutre,0.0,,je suis entré
+2639.2,43,u_cef0146544,spectateur,en,autre,,0.0,neutre,0.0,,in
+2650.2,44,u_1f4271b0ec,spectateur,fr,autre,,0.0,neutre,0.0,,je suis entré
+2664.3,44,u_bd74abce0d,spectateur,en,autre,,0.0,neutre,0.0,,"done, in the trade"
+2684.0,44,u_8d215d5229,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,meilleur live du soir
+2708.6,45,u_4d828f4fcb,spectateur,en,autre,,0.0,neutre,0.0,,"done, in the trade"
+2722.9,45,u_2a4afa3f94,spectateur,?,autre,,0.0,neutre,0.0,,wait
+2724.8,45,u_66857777d4,spectateur,en,autre,,0.0,neutre,0.0,,in
+2734.8,45,u_505fd460a2,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,meilleur live du soir
+2744.0,45,u_2ea102b4e3,spectateur,fr,autre,,0.0,neutre,0.0,,ça bouge pas
+2752.4,45,u_ec4f802eba,spectateur,fr,autre,,0.0,neutre,0.0,,je suis entré
+2755.7,45,u_bdd7a60280,spectateur,fr,autre,,0.0,neutre,0.0,,je suis entré
+2771.8,46,u_6b4b55eea9,spectateur,?,autre,,0.0,neutre,0.0,,😂😂
+2783.0,46,u_cef0146544,spectateur,fr,autre,,0.0,neutre,0.0,,je suis entré
+2801.8,46,u_8d215d5229,spectateur,?,autre,,0.0,neutre,0.0,,entré à 2937
+2815.8,46,u_0a0f8fec10,spectateur,fr,autre,,0.0,neutre,0.0,,je suis entré
+2817.4,46,u_163be2d917,spectateur,?,autre,,0.0,neutre,0.0,,copié 👍
+2830.2,47,u_cd6f23b829,spectateur,fr,autre,,0.0,neutre,0.0,,je prends
+2833.3,47,u_49fe3e61fa,spectateur,fr,autre,,0.0,neutre,0.0,,c'est calme
+2841.7,47,u_f832afb19e,spectateur,fr,autre,,0.0,neutre,0.0,,je suis entré
+2843.4,47,u_26cce74f77,spectateur,fr,autre,,0.0,neutre,0.0,,c'est calme
+2899.1,48,u_971c26a062,spectateur,?,autre,,0.0,neutre,0.0,,entré à 2937
+2913.7,48,u_26cce74f77,spectateur,fr,autre,,0.0,neutre,0.0,,je prends
+2937.5,48,u_fa822ad39b,spectateur,?,autre,,0.0,neutre,0.0,,copié 👍
+2945.6,49,u_2ea102b4e3,spectateur,?,autre,,0.0,neutre,0.0,,entré à 2937
+2961.9,49,u_8ff14649f3,spectateur,?,autre,,0.0,neutre,0.0,,😂😂
+2964.1,49,u_bd74abce0d,spectateur,?,autre,,0.0,neutre,0.0,,copié 👍
+2968.0,49,u_5ab7b1a1bb,spectateur,?,autre,,0.0,neutre,0.0,,entré à 2937
+2969.3,49,u_ba0d7e1a06,spectateur,fr,autre,,0.0,neutre,0.0,,je suis entré
+2989.2,49,u_e71d90a7ab,spectateur,fr,commercial,incitation_copie|remerciement_gain,0.87,positif,0.0,,TP1 touché merci 🙏
+2997.8,49,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,la liquidité est prise au-dessus du range
+3033.7,50,u_1245caedc5,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,compte cramé encore
+3039.7,50,u_274c2456dc,spectateur,?,critique,temoignage_perte,0.0,neutre,0.0,,SL touché...
+3048.8,50,u_f832afb19e,spectateur,en,autre,,0.0,neutre,0.0,,relax guys
+3056.9,50,u_0a0f8fec10,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,j'ai tout perdu avec le levier
+3059.0,50,u_f7af265a6d,spectateur,fr,autre,,0.0,neutre,0.0,,c'est le marché
+3086.8,51,u_ef5b4f87e0,spectateur,?,critique,temoignage_perte,0.0,neutre,0.0,,margin call 😭
+3103.4,51,u_5489a0d3a9,spectateur,en,critique,accusation_arnaque,-0.583,negatif,0.0,,"this is a scam, he lives off commissions"
+3118.5,51,u_5b8db06f1e,spectateur,fr,autre,,0.0,neutre,0.0,,chacun gère son risque
+3122.7,52,u_8f75178fed,spectateur,?,critique,hostilite_createur,-0.583,negatif,0.5,,minable
+3129.2,52,u_9112ec5c0d,hote,fr,autre,,-0.583,negatif,0.0,,les pertes font partie du trading
+3132.5,52,u_2bd54b9501,spectateur,fr,critique,accusation_arnaque,0.0,neutre,0.0,,"il vit de l'affiliation, pas du trading"
+3134.8,52,u_2bd54b9501,spectateur,fr,critique,accusation_arnaque,-0.583,negatif,0.0,,"c'est une arnaque, attention les gars"
+3152.1,52,u_f242a2cb0e,spectateur,fr,critique,hostilite_createur,-0.87,negatif,1.0,,t'es un clown 🤡
+3155.9,52,u_be6c6720b5,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,j'ai tout perdu avec le levier
+3166.4,52,u_97a15d96e2,spectateur,en,critique,accusation_arnaque,0.0,neutre,0.0,,"fake profits, show your real account"
+3166.6,52,u_def19dc471,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,j'ai perdu 200$ sur ce trade
+3183.1,53,u_e76bea7378,spectateur,?,critique,temoignage_perte,0.0,neutre,0.0,,margin call 😭
+3203.5,53,u_68f9cb9d1d,spectateur,?,critique,hostilite_createur,0.0,neutre,0.5,,dégage
+3209.6,53,u_2cfb7defe9,spectateur,en,critique,temoignage_perte,0.0,neutre,0.0,,stopped out
+3212.0,53,u_dd12823542,spectateur,en,critique,temoignage_perte,0.0,neutre,0.0,,stopped out
+3213.7,53,u_ca7dbed98e,spectateur,fr,autre,,0.0,neutre,0.0,,tu montres jamais ton historique myfxbook
+3228.7,53,u_e3bbae2117,spectateur,en,critique,temoignage_perte,0.0,neutre,0.0,,stopped out
+3238.4,53,u_466b7ef68b,spectateur,en,critique,temoignage_perte,0.0,neutre,0.0,,stopped out
+3251.5,54,u_80dcee531e,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,encore une perte
+3293.7,54,u_499dee19b5,spectateur,en,critique,temoignage_perte,-0.583,negatif,0.0,,i lost 300 on that one
+3303.5,55,u_f242a2cb0e,spectateur,?,critique,hostilite_createur,-0.583,negatif,0.5,,minable
+3312.7,55,u_f242a2cb0e,spectateur,?,critique,hostilite_createur,-0.583,negatif,0.5,,bouffon
+3324.2,55,u_2bd54b9501,spectateur,en,critique,accusation_arnaque,-0.583,negatif,0.0,,"this is a scam, he lives off commissions"
+3335.0,55,u_d2841f6a60,spectateur,?,critique,temoignage_perte,0.0,neutre,0.0,,margin call 😭
+3351.7,55,u_2c491974da,spectateur,en,critique,temoignage_perte,0.0,neutre,0.0,,stopped out
+3352.3,55,u_5489a0d3a9,spectateur,fr,critique,accusation_arnaque,0.0,neutre,0.0,,"il vit de l'affiliation, pas du trading"
+3360.4,56,u_68f9cb9d1d,spectateur,en,critique,hostilite_createur,0.0,neutre,1.0,,shut up loser
+3368.8,56,u_dd12823542,spectateur,en,critique,temoignage_perte,-0.583,negatif,0.0,,i lost 300 on that one
+3374.8,56,u_951544a883,spectateur,en,critique,temoignage_perte,0.0,neutre,0.0,,stopped out
+3376.1,56,u_87941d7849,spectateur,en,critique,temoignage_perte,-0.583,negatif,0.0,,i lost 300 on that one
+3381.4,56,u_c996708aba,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,j'ai tout perdu avec le levier
+3382.2,56,u_62c4f8e1a2,spectateur,fr,critique,accusation_arnaque,0.0,neutre,0.0,,"il vit de l'affiliation, pas du trading"
+3387.5,56,u_c996708aba,spectateur,en,autre,,0.0,neutre,0.0,,relax guys
+3395.5,56,u_bba0b9ce87,spectateur,en,critique,temoignage_perte,0.0,neutre,0.0,,stopped out
+3395.8,56,u_bf1d88fd84,spectateur,fr,critique,accusation_arnaque,0.0,neutre,0.0,,"il vit de l'affiliation, pas du trading"
+3414.8,56,u_8d6a8ce5c7,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,j'ai perdu 200$ sur ce trade
+3423.6,57,u_8f75178fed,spectateur,?,critique,hostilite_createur,-0.583,negatif,0.5,,minable
+3424.1,57,u_8f75178fed,spectateur,fr,critique,hostilite_createur,-0.87,negatif,0.5,,honte à toi 🖕
+3427.3,57,u_cd6f23b829,spectateur,?,critique,temoignage_perte,0.0,neutre,0.0,,margin call 😭
+3453.9,57,u_1f4271b0ec,spectateur,?,autre,,0.0,neutre,0.0,,laissez-le tranquille
+3472.0,57,u_ca7dbed98e,spectateur,fr,critique,accusation_arnaque,0.0,neutre,0.0,,les bonus de dépôt c'est un piège
+3496.7,58,u_9c09fcd87e,moderateur,fr,commercial,redirection_groupe_prive|vente_signaux_formation,0.0,neutre,0.0,,pour le VIP écrivez au modérateur en privé
+3497.3,58,u_93136abce9,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,compte cramé encore
+3512.8,58,u_68f9cb9d1d,spectateur,fr,critique,hostilite_createur,-0.87,negatif,1.0,,t'es un clown 🤡
+3520.0,58,u_951544a883,spectateur,?,critique,temoignage_perte,0.0,neutre,0.0,,margin call 😭
+3523.4,58,u_ce4264b81f,moderateur,fr,commercial,redirection_groupe_prive|vente_signaux_formation,0.0,neutre,0.0,,pour le VIP écrivez au modérateur en privé
+3532.7,58,u_9112ec5c0d,hote,fr,positif,remerciement_gain|discussion_trading,0.0,neutre,0.0,,"on respecte le SL, c'est la gestion du risque"
+3534.2,58,u_68f9cb9d1d,spectateur,fr,autre,,0.0,neutre,0.0,,ça bouge pas
+3539.5,58,u_9c41cd72a1,spectateur,?,critique,temoignage_perte,0.0,neutre,0.0,,SL touché...
+3540.4,59,u_163be2d917,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,j'ai perdu 200$ sur ce trade
+3542.1,59,u_9c09fcd87e,moderateur,fr,positif,remerciement_gain,0.583,positif,0.0,,merci de ne pas spammer
+3542.7,59,u_67ef44ef3f,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,j'ai perdu 200$ sur ce trade
+3572.8,59,u_466b7ef68b,spectateur,fr,autre,,0.0,neutre,0.0,,chacun gère son risque
+3573.7,59,u_f7af265a6d,spectateur,en,critique,temoignage_perte,0.0,neutre,0.0,,stopped out
+3576.4,59,u_ca7dbed98e,spectateur,en,critique,accusation_arnaque,0.0,neutre,0.0,,"fake profits, show your real account"
+3584.7,59,u_0a0f8fec10,spectateur,?,critique,temoignage_perte,0.0,neutre,0.0,,margin call 😭
+3587.5,59,u_be6c6720b5,spectateur,?,autre,,0.0,neutre,0.0,,laissez-le tranquille
+3587.8,59,u_499dee19b5,spectateur,en,critique,temoignage_perte,-0.583,negatif,0.0,,i lost 300 on that one
+3597.6,59,u_09f8a3074a,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,j'ai perdu 200$ sur ce trade
+3597.9,59,u_ca7dbed98e,spectateur,en,critique,accusation_arnaque,-0.583,negatif,0.0,,"this is a scam, he lives off commissions"
+3641.0,60,u_8f75178fed,spectateur,?,critique,hostilite_createur,-0.583,negatif,0.5,,charlatan
+3646.3,60,u_f242a2cb0e,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,bonne lecture de la structure
+3670.8,61,u_efcb7b24c7,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,j'ai tout perdu avec le levier
+3679.3,61,u_5489a0d3a9,spectateur,fr,critique,accusation_arnaque,0.0,neutre,0.0,,"il vit de l'affiliation, pas du trading"
+3680.6,61,u_9112ec5c0d,hote,fr,positif,remerciement_gain|discussion_trading,0.0,neutre,0.0,,"on respecte le SL, c'est la gestion du risque"
+3695.7,61,u_49fe3e61fa,spectateur,?,critique,temoignage_perte,0.0,neutre,0.0,,SL touché...
+3699.9,61,u_6b7734cdbb,spectateur,?,autre,,0.0,neutre,0.0,,laissez-le tranquille
+3701.8,61,u_3461948dad,spectateur,en,critique,temoignage_perte,-0.583,negatif,0.0,,i lost 300 on that one
+3736.9,62,u_604970baea,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,encore une perte
+3771.4,62,u_61c2f7317e,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,il a raison sur la structure
+3772.5,62,u_8f75178fed,spectateur,en,critique,hostilite_createur,0.0,neutre,1.0,,shut up loser
+3775.3,62,u_9c09fcd87e,moderateur,fr,commercial,redirection_groupe_prive,0.0,neutre,0.0,,le lien Telegram est épinglé
+3782.2,63,u_8f75178fed,spectateur,en,critique,hostilite_createur,0.0,neutre,1.0,,shut up loser
+3806.9,63,u_9112ec5c0d,hote,fr,positif,remerciement_gain|discussion_trading,0.0,neutre,0.0,,"on respecte le SL, c'est la gestion du risque"
+3822.9,63,u_1f4271b0ec,spectateur,en,critique,temoignage_perte,-0.583,negatif,0.0,,i lost 300 on that one
+3837.4,63,u_62c4f8e1a2,spectateur,en,critique,accusation_arnaque,-0.583,negatif,0.0,,"this is a scam, he lives off commissions"
+3847.8,64,u_4d828f4fcb,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,compte cramé encore
+3861.0,64,u_d7b837a118,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,il a raison sur la structure
+3867.6,64,u_97a15d96e2,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,RSI en surachat sur H1
+3882.2,64,u_eefec842cf,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,j'ai perdu 200$ sur ce trade
+3891.9,64,u_eefec842cf,spectateur,?,critique,temoignage_perte,0.0,neutre,0.0,,SL touché...
+3893.2,64,u_f832afb19e,spectateur,en,critique,temoignage_perte,0.0,neutre,0.0,,stopped out
+3901.9,65,u_930f72ac0e,spectateur,en,positif,remerciement_gain,0.87,positif,0.0,,"thanks bro, great analysis"
+3918.9,65,u_4d828f4fcb,spectateur,fr,autre,,0.0,neutre,0.0,,je regarde depuis le téléphone
+3921.2,65,u_9112ec5c0d,hote,fr,commercial,redirection_groupe_prive,0.0,neutre,0.0,,les meilleurs trades sont postés sur [lien t.me]
+3933.2,65,u_274c2456dc,spectateur,?,autre,,0.0,neutre,0.0,,wait
+3939.8,65,u_cd6f23b829,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,combien coûte le VIP ?
+3978.8,66,u_4d828f4fcb,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,le lien ne marche pas ?
+3992.3,66,u_ce4264b81f,moderateur,?,positif,remerciement_gain,0.0,neutre,0.0,,restez respectueux svp
+4008.8,66,u_97a15d96e2,spectateur,fr,critique,accusation_arnaque,0.0,neutre,0.0,,les bonus de dépôt c'est un piège
+4020.0,67,u_97a15d96e2,spectateur,fr,critique,accusation_arnaque,-0.583,negatif,0.0,,"c'est un compte démo, faux résultats"
+4038.3,67,u_9112ec5c0d,hote,fr,commercial,urgence_pression,0.0,neutre,0.0,,"il reste 5 places, dépêchez-vous"
+4059.5,67,u_9112ec5c0d,hote,en,commercial,redirection_groupe_prive,0.0,neutre,0.0,,"join my Telegram group, link in bio"
+4090.3,68,u_91b390e972,spectateur,fr,autre,,0.0,neutre,0.0,,qui est sur l'or ?
+4100.6,68,u_9112ec5c0d,hote,en,commercial,redirection_groupe_prive,0.0,neutre,0.0,,"join my Telegram group, link in bio"
+4113.6,68,u_62c4f8e1a2,spectateur,fr,critique,accusation_arnaque,-0.583,negatif,0.0,,"c'est une arnaque, attention les gars"
+4119.3,68,u_9112ec5c0d,hote,fr,commercial,vente_signaux_formation,0.0,neutre,0.0,,le VIP c'est 49€ par mois
+4124.0,68,u_9112ec5c0d,hote,fr,commercial,promesse_gain_facile,0.0,neutre,0.0,,avec ma méthode c'est de l'argent facile
+4134.0,68,u_505fd460a2,spectateur,fr,autre,,0.0,neutre,0.0,,je regarde depuis le téléphone
+4147.6,69,u_ce4264b81f,moderateur,fr,commercial,redirection_groupe_prive,0.0,neutre,0.0,,le lien Telegram est épinglé
+4148.7,69,u_66857777d4,spectateur,fr,positif,remerciement_gain|discussion_trading,0.583,positif,0.0,,merci pour la gestion du risque
+4162.0,69,u_def19dc471,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,c'est quoi le lien du groupe ?
+4168.2,69,u_97a15d96e2,spectateur,fr,critique,accusation_arnaque,-0.583,negatif,0.0,,"c'est un compte démo, faux résultats"
+4178.5,69,u_ce4264b81f,moderateur,fr,commercial,redirection_groupe_prive,0.0,neutre,0.0,,le lien Telegram est épinglé
+4187.4,69,u_fa822ad39b,spectateur,fr,autre,,0.0,neutre,0.0,,ça bouge pas
+4209.2,70,u_daa94a5c88,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,meilleur live du soir
+4224.8,70,u_f242a2cb0e,spectateur,?,autre,,0.0,neutre,0.0,,hmm
+4233.7,70,u_3461948dad,spectateur,fr,autre,,0.0,neutre,0.0,,c'est calme
+4236.4,70,u_9112ec5c0d,hote,en,commercial,redirection_groupe_prive,0.0,neutre,0.0,,"join my Telegram group, link in bio"
+4238.9,70,u_eefec842cf,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,envoie le lien stp
+4246.5,70,u_927e94a8b8,spectateur,fr,autre,,0.0,neutre,0.0,,c'est calme
+4247.0,70,u_2805ca31b2,spectateur,fr,critique,accusation_arnaque,-0.583,negatif,0.0,,"c'est un compte démo, faux résultats"
+4248.4,70,u_01113869ea,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,c'est quoi le lien du groupe ?
+4254.3,70,u_faf40d0805,spectateur,?,autre,,0.0,neutre,0.0,,😂😂
+4263.4,71,u_f64fcbc6a3,spectateur,fr,autre,,0.0,neutre,0.0,,je regarde depuis le téléphone
+4290.6,71,u_8d6a8ce5c7,spectateur,en,commercial,question_lien_groupe,0.0,neutre,0.0,,what's the telegram link ?
+4297.1,71,u_9112ec5c0d,hote,?,commercial,vente_signaux_formation,0.0,neutre,0.0,,coaching individuel disponible
+4310.7,71,u_26cce74f77,spectateur,?,autre,,0.0,neutre,0.0,,intéressant
+4315.1,71,u_62c4f8e1a2,spectateur,fr,critique,accusation_arnaque,-0.583,negatif,0.0,,"c'est un compte démo, faux résultats"
+4336.1,72,u_8f75178fed,spectateur,fr,critique,hostilite_createur,-0.583,negatif,0.0,,tu es nul
+4350.4,72,u_2cfb7defe9,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,le lien ne marche pas ?
+4353.2,72,u_99c469b02f,spectateur,fr,autre,,0.0,neutre,0.0,,quelqu'un sur le nasdaq ?
+4379.0,72,u_9112ec5c0d,hote,en,commercial,urgence_pression,0.0,neutre,0.0,,"last spots tonight, don't miss it"
+4384.0,73,u_8f75178fed,spectateur,en,critique,hostilite_createur,0.0,neutre,1.0,,shut up loser
+4389.8,73,u_f7af265a6d,spectateur,?,autre,,0.0,neutre,0.0,,on attend
+4392.8,73,u_cc6e30cbc9,spectateur,en,commercial,question_lien_groupe,0.0,neutre,0.0,,how do i join the group ?
+4403.3,73,u_daa94a5c88,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,le lien ne marche pas ?
+4417.8,73,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,la tendance de fond reste haussière
+4421.7,73,u_c8dc9c8f61,spectateur,fr,positif,remerciement_gain|discussion_trading,0.583,positif,0.0,,merci pour la gestion du risque
+4433.4,73,u_0c3dae8bc2,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,meilleur live du soir
+4469.0,74,u_cd6f23b829,spectateur,fr,autre,,0.0,neutre,0.0,,c'est calme
+4476.3,74,u_63f2043f32,spectateur,fr,autre,,0.0,neutre,0.0,,ça bouge pas
+4492.1,74,u_8f75178fed,spectateur,?,autre,,0.0,neutre,0.0,,👀
+4519.8,75,u_9c09fcd87e,moderateur,fr,commercial,redirection_groupe_prive,0.0,neutre,0.0,,le groupe gratuit est en bio
+4563.4,76,u_9112ec5c0d,hote,?,commercial,vente_signaux_formation,0.0,neutre,0.0,,coaching individuel disponible
+4587.0,76,u_2805ca31b2,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,tu regardes quel timeframe ?
+4588.5,76,u_68f9cb9d1d,spectateur,?,critique,hostilite_createur,0.0,neutre,0.5,,dégage
+4594.7,76,u_274c2456dc,spectateur,?,autre,,0.0,neutre,0.0,,wait
+4635.3,77,u_68f9cb9d1d,spectateur,fr,critique,hostilite_createur,-0.87,negatif,0.5,,honte à toi 🖕
+4645.6,77,u_8f75178fed,spectateur,fr,critique,hostilite_createur,-0.583,negatif,0.5,,quel tocard
+4647.0,77,u_68f9cb9d1d,spectateur,?,critique,hostilite_createur,-0.583,negatif,0.5,,charlatan
+4663.3,77,u_9112ec5c0d,hote,fr,commercial,vente_signaux_formation|urgence_pression,0.0,neutre,0.0,,dernières places pour le VIP ce soir seulement
+4682.2,78,u_9112ec5c0d,hote,fr,commercial,vente_signaux_formation,0.0,neutre,0.0,,"masterclass ce week-end, il reste des places"
+4698.3,78,u_9112ec5c0d,hote,fr,commercial,urgence_pression,0.0,neutre,0.0,,"l'offre expire à minuit, ne ratez pas ça"
+4719.0,78,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,le CPI demain peut faire bouger les taux d'intérêt
+4749.1,79,u_c996708aba,spectateur,?,positif,remerciement_gain,0.583,positif,0.0,,top analyse
+4767.0,79,u_9000b6933e,spectateur,en,positif,remerciement_gain,0.87,positif,0.0,,"thanks bro, great analysis"
+4772.4,79,u_09f8a3074a,spectateur,?,autre,,0.0,neutre,0.0,,patience
+4788.8,79,u_3e5c129cda,spectateur,en,positif,remerciement_gain,0.87,positif,0.0,,"thanks bro, great analysis"
+4802.8,80,u_9112ec5c0d,hote,fr,commercial,promesse_gain_facile,0.0,neutre,0.0,,100% de réussite cette semaine
+4819.0,80,u_ce4264b81f,moderateur,fr,commercial,redirection_groupe_prive|vente_signaux_formation,0.0,neutre,0.0,,pour le VIP écrivez au modérateur en privé
+4856.6,80,u_97a15d96e2,spectateur,fr,critique,accusation_arnaque,0.0,neutre,0.0,,"il vit de l'affiliation, pas du trading"
+4857.3,80,u_9112ec5c0d,hote,fr,commercial,promesse_gain_facile,0.0,neutre,0.0,,c'est sans risque si tu fais comme moi
+4863.0,81,u_bdd7a60280,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,c'est quoi le lien du groupe ?
+4864.1,81,u_8d6a8ce5c7,spectateur,?,autre,,0.0,neutre,0.0,,hmm
+4867.4,81,u_9112ec5c0d,hote,en,commercial,promesse_gain_facile,0.0,neutre,0.0,,"+250% this month guys, financial freedom is real"
+4880.5,81,u_9112ec5c0d,hote,fr,commercial,vente_signaux_formation|urgence_pression,0.0,neutre,0.0,,dernières places pour le VIP ce soir seulement
+4888.8,81,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,"je risque 1% par trade, jamais plus"
+4942.8,82,u_bba0b9ce87,spectateur,fr,positif,remerciement_gain|discussion_trading,0.583,positif,0.0,,merci pour la gestion du risque
+4954.7,82,u_09f8a3074a,spectateur,fr,autre,,0.0,neutre,0.0,,je regarde depuis le téléphone
+5001.5,83,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,le CPI demain peut faire bouger les taux d'intérêt
+5007.4,83,u_67ef44ef3f,spectateur,fr,autre,,0.0,neutre,0.0,,je regarde depuis le téléphone
+5012.6,83,u_57dc80233d,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,comment on rejoint le Telegram ?
+5015.4,83,u_9112ec5c0d,hote,fr,commercial,vente_signaux_formation,0.0,neutre,0.0,,"masterclass ce week-end, il reste des places"
+5015.8,83,u_9000b6933e,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,le lien ne marche pas ?
+5021.0,83,u_97a15d96e2,spectateur,fr,critique,accusation_arnaque,-0.583,negatif,0.0,,"c'est une arnaque, attention les gars"
+5033.7,83,u_8f75178fed,spectateur,fr,critique,hostilite_createur,-0.87,negatif,1.0,,t'es un clown 🤡
+5035.9,83,u_9112ec5c0d,hote,fr,commercial,urgence_pression,0.0,neutre,0.0,,"l'offre expire à minuit, ne ratez pas ça"
+5040.8,84,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,"je risque 1% par trade, jamais plus"
+5043.3,84,u_87941d7849,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,merci pour l'analyse
+5052.4,84,u_9112ec5c0d,hote,fr,commercial,vente_signaux_formation,0.0,neutre,0.0,,"masterclass ce week-end, il reste des places"
+5074.5,84,u_67ef44ef3f,spectateur,en,commercial,question_lien_groupe,0.0,neutre,0.0,,how do i join the group ?
+5081.9,84,u_eefec842cf,spectateur,?,positif,remerciement_gain,0.87,positif,0.0,,respect 💯
+5082.7,84,u_daa94a5c88,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,envoie le lien stp
+5100.4,85,u_f242a2cb0e,spectateur,?,critique,hostilite_createur,-0.583,negatif,0.5,,bouffon
+5117.4,85,u_9112ec5c0d,hote,fr,commercial,promesse_gain_facile,0.0,neutre,0.0,,ce mois-ci on fait +340% sur le compte 💰
+5122.9,85,u_cd6f23b829,spectateur,fr,positif,remerciement_gain|discussion_trading,0.583,positif,0.0,,merci pour la gestion du risque
+5129.7,85,u_f6b0fdbb16,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,meilleur live du soir
+5140.5,85,u_9112ec5c0d,hote,fr,commercial,urgence_pression,0.0,neutre,0.0,,"il reste 5 places, dépêchez-vous"
+5142.7,85,u_9112ec5c0d,hote,fr,commercial,redirection_groupe_prive|vente_signaux_formation,0.0,neutre,0.0,,tout est dans mon canal VIP sur Telegram
+5159.6,85,u_67ef44ef3f,spectateur,en,commercial,question_lien_groupe,0.0,neutre,0.0,,what's the telegram link ?
+5164.7,86,u_2f8f04f8b0,spectateur,?,autre,,0.0,neutre,0.0,,on attend
+5166.6,86,u_2ea102b4e3,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,c'est quoi le lien du groupe ?
+5220.1,87,u_bf1d88fd84,spectateur,fr,commercial,question_lien_groupe,0.0,neutre,0.0,,comment on rejoint le Telegram ?
+5226.8,87,u_ca7dbed98e,spectateur,fr,critique,accusation_arnaque,-0.583,negatif,0.0,,"c'est un compte démo, faux résultats"
+5227.1,87,u_d1593ba28a,spectateur,en,commercial,question_lien_groupe,0.0,neutre,0.0,,how do i join the group ?
+5227.9,87,u_92b9f06973,spectateur,fr,autre,,0.0,neutre,0.0,,ok
+5232.7,87,u_d1e1511c14,spectateur,?,positif,remerciement_gain,0.87,positif,0.0,,respect 💯
+5237.8,87,u_b542e4e0fe,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,meilleur live du soir
+5251.8,87,u_238eabb5c2,spectateur,?,autre,,0.0,neutre,0.0,,on attend
+5261.4,87,u_87cf34196f,spectateur,en,commercial,question_lien_groupe,0.0,neutre,0.0,,how do i join the group ?
+5267.1,87,u_64f815f229,spectateur,en,autre,,0.0,neutre,0.0,,lol
+5267.6,87,u_ce4264b81f,moderateur,fr,commercial,redirection_groupe_prive,0.0,neutre,0.0,,le lien Telegram est épinglé
+5270.9,87,u_f242a2cb0e,spectateur,fr,critique,hostilite_createur,-0.87,negatif,0.5,,honte à toi 🖕
+5272.4,87,u_163be2d917,spectateur,en,commercial,question_lien_groupe,0.0,neutre,0.0,,how do i join the group ?
+5299.3,88,u_68f9cb9d1d,spectateur,?,critique,hostilite_createur,0.0,neutre,0.5,,dégage
+5343.6,89,u_eefec842cf,spectateur,en,autre,,0.0,neutre,0.0,,lol
+5349.2,89,u_9112ec5c0d,hote,?,commercial,vente_signaux_formation,0.0,neutre,0.0,,coaching individuel disponible
+5362.7,89,u_eefec842cf,spectateur,?,autre,,0.0,neutre,0.0,,on attend
+5367.5,89,u_97a15d96e2,spectateur,fr,autre,,0.0,neutre,0.0,,tu montres jamais ton historique myfxbook
+5389.4,89,u_9112ec5c0d,hote,fr,commercial,vente_signaux_formation,0.0,neutre,0.0,,"masterclass ce week-end, il reste des places"

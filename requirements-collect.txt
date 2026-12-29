@@ -1,0 +1,2 @@
+chat-downloader>=0.2.8   # YouTube
+TikTokLive>=6.0          # TikTok (non officielle)

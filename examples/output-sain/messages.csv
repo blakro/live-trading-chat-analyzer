@@ -1,0 +1,214 @@
+time,minute,author,role,lang,group,labels,sentiment,sentiment_label,toxicity,market_bias,text
+1.4,0,u_4f66150503,spectateur,?,autre,,0.0,neutre,0.0,,hi everyone
+9.0,0,u_930f72ac0e,spectateur,fr,autre,,0.0,neutre,0.0,,on est combien ce soir ?
+12.6,0,u_d7b837a118,spectateur,?,autre,,0.0,neutre,0.0,,hi everyone
+21.9,0,u_dd12823542,spectateur,fr,autre,,0.0,neutre,0.0,,salam depuis Niamey
+26.1,0,u_be6c6720b5,spectateur,fr,autre,,0.0,neutre,0.0,,salut tout le monde
+47.2,0,u_8f75178fed,spectateur,fr,autre,,0.0,neutre,0.0,,ça commence quand ?
+55.4,0,u_90aa0faf42,spectateur,?,autre,,0.0,neutre,0.0,,hi everyone
+57.1,0,u_b542e4e0fe,spectateur,?,autre,,0.0,neutre,0.0,,yo
+64.1,1,u_ca7dbed98e,spectateur,?,autre,,0.0,neutre,0.0,,hi everyone
+70.1,1,u_0e2853c56f,spectateur,?,autre,,0.0,neutre,0.0,,hi everyone
+73.9,1,u_2bd54b9501,spectateur,fr,autre,,0.0,neutre,0.0,,salut tout le monde
+76.2,1,u_466b7ef68b,spectateur,fr,autre,,0.0,neutre,0.0,,bonsoir de Abidjan
+86.7,1,u_ce9de31dbf,spectateur,?,autre,,0.0,neutre,0.0,,yo
+99.9,1,u_5489a0d3a9,spectateur,?,autre,,0.0,neutre,0.0,,hmm
+112.6,1,u_d7b837a118,spectateur,fr,autre,,0.0,neutre,0.0,,le son est bon
+132.2,2,u_09e6dfef26,spectateur,fr,autre,,0.0,neutre,0.0,,bonsoir de Abidjan
+134.0,2,u_1f4271b0ec,spectateur,fr,autre,,0.0,neutre,0.0,,bonsoir la team
+135.7,2,u_505fd460a2,spectateur,fr,autre,,0.0,neutre,0.0,,ça commence quand ?
+152.4,2,u_daa94a5c88,spectateur,fr,autre,,0.0,neutre,0.0,,salam depuis Niamey
+158.5,2,u_2805ca31b2,spectateur,fr,autre,,0.0,neutre,0.0,,salut tout le monde
+161.6,2,u_53cdccbd7c,spectateur,?,autre,,0.0,neutre,0.0,,présent 👋
+170.6,2,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,le prix revient sur la zone OTE
+170.6,2,u_99c469b02f,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,il y a un FVG en M15
+189.0,3,u_60cf61dce5,spectateur,fr,autre,,0.0,neutre,0.0,,bonsoir la team
+196.2,3,u_9722c64dab,spectateur,?,autre,,0.0,neutre,0.0,,présent 👋
+196.4,3,u_d6a21120bf,spectateur,fr,autre,,0.0,neutre,0.0,,bonsoir de Abidjan
+215.6,3,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,la liquidité est prise au-dessus du range
+225.3,3,u_bdd7a60280,spectateur,en,trading,discussion_trading,0.0,neutre,0.0,haussier,the trend is still bullish on H4
+229.9,3,u_f6b0fdbb16,spectateur,fr,autre,,0.0,neutre,0.0,,bonsoir la team
+233.6,3,u_eefec842cf,spectateur,fr,autre,,0.0,neutre,0.0,,on est combien ce soir ?
+242.1,4,u_f242a2cb0e,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,c'est un range depuis ce matin
+249.0,4,u_9112ec5c0d,hote,fr,autre,,0.0,neutre,0.0,,voici pourquoi je ne prends pas ce setup : pas de confirmation
+254.0,4,u_83346b1881,spectateur,fr,autre,,0.0,neutre,0.0,,bonsoir la team
+267.4,4,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,question : où est la liquidité selon vous ?
+277.3,4,u_930f72ac0e,spectateur,?,autre,,0.0,neutre,0.0,,hi everyone
+287.4,4,u_def19dc471,spectateur,fr,autre,,0.0,neutre,0.0,,salut tout le monde
+289.2,4,u_1a5c4969c6,spectateur,en,autre,,0.0,neutre,0.0,,hello from Dakar
+298.7,4,u_4f66150503,spectateur,en,autre,,0.583,positif,0.0,,good evening guys
+335.6,5,u_87941d7849,spectateur,?,autre,,0.0,neutre,0.0,,👀
+343.2,5,u_26cce74f77,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,order block en dessous non ?
+361.2,6,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,on a un FVG à combler
+371.4,6,u_bf1d88fd84,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,je fais mon journal de trading chaque soir
+377.6,6,u_e3bbae2117,spectateur,?,autre,,0.0,neutre,0.0,,👀
+390.3,6,u_d2841f6a60,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,ratio risk reward de combien ?
+415.5,6,u_9c41cd72a1,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,bonne lecture de la structure
+425.3,7,u_f242a2cb0e,spectateur,en,trading,discussion_trading,0.0,neutre,0.0,,what's your risk per trade ?
+488.7,8,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,la liquidité est prise au-dessus du range
+521.3,8,u_bd74abce0d,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,je fais mon journal de trading chaque soir
+522.2,8,u_c8dc9c8f61,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,bonne lecture de la structure
+535.2,8,u_aec3c79091,spectateur,fr,autre,,0.0,neutre,0.0,,je regarde depuis le téléphone
+570.5,9,u_9112ec5c0d,hote,fr,autre,,0.0,neutre,0.0,,"on a raté l'entrée, ce n'est pas grave, on attend"
+575.0,9,u_56c8b89ba0,spectateur,?,autre,,0.0,neutre,0.0,,patience
+588.2,9,u_f8b31d5fb9,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,order block en dessous non ?
+591.7,9,u_90aa0faf42,spectateur,?,autre,,0.0,neutre,0.0,,patience
+672.9,11,u_5ab7b1a1bb,spectateur,?,positif,remerciement_gain,0.583,positif,0.0,,top analyse
+698.8,11,u_466b7ef68b,spectateur,fr,autre,,0.0,neutre,0.0,,ok
+708.6,11,u_163be2d917,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,c'est un range depuis ce matin
+723.5,12,u_8d6a8ce5c7,spectateur,?,autre,,0.0,neutre,0.0,,👀
+741.8,12,u_8f75178fed,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,ratio risk reward de combien ?
+758.6,12,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,question : où est la liquidité selon vous ?
+764.6,12,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,on regarde la structure sur H4
+780.9,13,u_eefec842cf,spectateur,en,trading,discussion_trading,0.0,neutre,0.0,,what's your risk per trade ?
+785.8,13,u_def19dc471,spectateur,fr,positif,remerciement_gain|discussion_trading,0.583,positif,0.0,,merci pour la gestion du risque
+797.1,13,u_cd6f23b829,spectateur,?,autre,,0.0,neutre,0.0,,hmm
+809.2,13,u_9c41cd72a1,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,"tu mets combien de risque par trade, 1% ?"
+822.2,13,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,gestion du risque d'abord
+825.0,13,u_87941d7849,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,ratio risk reward de combien ?
+832.8,13,u_2bd54b9501,spectateur,?,positif,remerciement_gain,0.87,positif,0.0,,respect 💯
+865.4,14,u_66857777d4,spectateur,en,trading,discussion_trading,0.0,neutre,0.0,haussier,the trend is still bullish on H4
+884.4,14,u_8f75178fed,spectateur,?,positif,remerciement_gain,0.87,positif,0.0,,respect 💯
+886.6,14,u_bdd7a60280,spectateur,?,autre,,0.0,neutre,0.0,,on attend
+888.2,14,u_28f0f25fcc,spectateur,?,positif,remerciement_gain,0.87,positif,0.0,,respect 💯
+891.0,14,u_d2841f6a60,spectateur,?,positif,remerciement_gain,0.583,positif,0.0,,gg
+896.6,14,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,la liquidité est prise au-dessus du range
+899.3,14,u_d6a21120bf,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,bonne lecture de la structure
+908.1,15,u_f8b31d5fb9,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,tu attends la cassure de structure ?
+971.3,16,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,on regarde la structure sur H4
+990.9,16,u_97a15d96e2,spectateur,en,autre,,0.0,neutre,0.0,,lol
+1001.8,16,u_b542e4e0fe,spectateur,fr,commercial,incitation_copie|remerciement_gain,0.87,positif,0.0,,TP1 touché merci 🙏
+1015.1,16,u_9112ec5c0d,hote,?,trading,discussion_trading,0.0,neutre,0.0,,support clé à 2930
+1039.7,17,u_60cf61dce5,spectateur,fr,positif,remerciement_gain,0.87,positif,0.0,,bravo le boss 👏
+1044.6,17,u_505fd460a2,spectateur,?,autre,,0.0,neutre,0.0,,intéressant
+1077.6,17,u_2830ed9e13,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,order block en dessous non ?
+1096.0,18,u_1f4271b0ec,spectateur,?,autre,,0.0,neutre,0.0,,hmm
+1142.0,19,u_037806b82e,spectateur,fr,autre,,0.0,neutre,0.0,,quelqu'un sur le nasdaq ?
+1167.6,19,u_ba0d7e1a06,spectateur,en,trading,discussion_trading,0.0,neutre,0.0,haussier,the trend is still bullish on H4
+1195.4,19,u_28f0f25fcc,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,tu regardes quel timeframe ?
+1206.0,20,u_01113869ea,spectateur,fr,autre,,0.0,neutre,0.0,,c'est calme
+1211.7,20,u_2cfb7defe9,spectateur,en,positif,remerciement_gain,0.87,positif,0.0,,"thanks bro, great analysis"
+1222.9,20,u_9c41cd72a1,spectateur,?,autre,,0.0,neutre,0.0,,hmm
+1231.4,20,u_d2841f6a60,spectateur,fr,autre,,0.0,neutre,0.0,,ça bouge pas
+1234.8,20,u_62c4f8e1a2,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,"tu mets combien de risque par trade, 1% ?"
+1256.1,20,u_56c8b89ba0,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,le support à 2930 tient bien
+1279.2,21,u_64f815f229,spectateur,fr,autre,,0.0,neutre,0.0,,c'est calme
+1303.7,21,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,le CPI demain peut faire bouger les taux d'intérêt
+1338.1,22,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,attendez la confirmation en M15
+1403.0,23,u_67ef44ef3f,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,je fais mon journal de trading chaque soir
+1439.5,23,u_8f75178fed,spectateur,en,trading,discussion_trading,0.0,neutre,0.0,haussier,the trend is still bullish on H4
+1514.7,25,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,on regarde la structure sur H4
+1514.9,25,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,le ratio risk reward est de 1:3 sur ce setup
+1528.6,25,u_c8dc9c8f61,spectateur,en,trading,discussion_trading,0.0,neutre,0.0,,what's your risk per trade ?
+1560.7,26,u_dd12823542,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,tu attends la cassure de structure ?
+1568.5,26,u_be6c6720b5,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,il y a un FVG en M15
+1584.6,26,u_bdd7a60280,spectateur,?,autre,,0.0,neutre,0.0,,wait
+1589.6,26,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,le CPI demain peut faire bouger les taux d'intérêt
+1642.8,27,u_60cf61dce5,spectateur,?,positif,remerciement_gain,0.87,positif,0.0,,respect 💯
+1657.9,27,u_b542e4e0fe,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,la liquidité est au-dessus
+1663.7,27,u_56c8b89ba0,spectateur,?,positif,remerciement_gain,0.583,positif,0.0,,top analyse
+1687.8,28,u_09e6dfef26,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,je fais mon journal de trading chaque soir
+1713.0,28,u_930f72ac0e,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,order block en dessous non ?
+1719.5,28,u_7fbfd4bd9d,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,merci pour l'analyse
+1763.3,29,u_62c4f8e1a2,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,RSI en surachat sur H1
+1772.7,29,u_88fad3f063,spectateur,?,positif,remerciement_gain,0.583,positif,0.0,,gg
+1808.3,30,u_def19dc471,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,merci pour l'analyse
+1811.4,30,u_6f2550d3e4,spectateur,fr,autre,,0.0,neutre,0.0,,quelqu'un sur le nasdaq ?
+1812.3,30,u_8f75178fed,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,la liquidité est au-dessus
+1817.0,30,u_62c4f8e1a2,spectateur,fr,autre,,0.0,neutre,0.0,,c'est calme
+1831.9,30,u_9112ec5c0d,hote,fr,autre,,0.0,neutre,0.0,,rappel : 1% de risque maximum par trade
+1838.7,30,u_ab146d57bb,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,le CPI sort demain
+1844.5,30,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,la tendance de fond reste haussière
+1865.6,31,u_ba0d7e1a06,spectateur,fr,autre,,0.0,neutre,0.0,,je regarde depuis le téléphone
+1869.2,31,u_9820dba719,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,c'est un range depuis ce matin
+1872.3,31,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,attendez la confirmation en M15
+1887.2,31,u_274c2456dc,spectateur,fr,autre,,0.0,neutre,0.0,,c'est calme
+1906.6,31,u_cc6e30cbc9,spectateur,?,autre,,0.0,neutre,0.0,,wait
+1910.6,31,u_b717683393,spectateur,en,trading,discussion_trading,0.0,neutre,0.0,haussier,the trend is still bullish on H4
+1933.0,32,u_49fe3e61fa,spectateur,?,autre,,0.0,neutre,0.0,,😂😂
+1961.9,32,u_09f8a3074a,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,meilleur live du soir
+1983.2,33,u_7fbfd4bd9d,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,ratio risk reward de combien ?
+2003.6,33,u_aec3c79091,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,ratio risk reward de combien ?
+2020.4,33,u_5489a0d3a9,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,bonne lecture de la structure
+2034.0,33,u_3461948dad,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,bonne lecture de la structure
+2108.4,35,u_def19dc471,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,+120$ merci
+2111.9,35,u_01113869ea,spectateur,en,autre,,0.0,neutre,0.0,,lol
+2144.5,35,u_28f0f25fcc,spectateur,fr,positif,remerciement_gain|discussion_trading,0.583,positif,0.0,,merci pour la gestion du risque
+2153.9,35,u_01113869ea,spectateur,en,trading,discussion_trading,0.0,neutre,0.0,haussier,the trend is still bullish on H4
+2172.3,36,u_60cf61dce5,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,j'ai perdu 200$ sur ce trade
+2224.4,37,u_0a0f8fec10,spectateur,?,autre,,0.0,neutre,0.0,,on attend
+2258.1,37,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,la tendance de fond reste haussière
+2258.3,37,u_2cfb7defe9,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,il y a un FVG en M15
+2272.7,37,u_7fbfd4bd9d,spectateur,en,autre,,0.0,neutre,0.0,,lol
+2278.8,37,u_cd6f23b829,spectateur,?,autre,,0.0,neutre,0.0,,wait
+2291.7,38,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,aujourd'hui pas de trade si la structure n'est pas claire
+2303.1,38,u_d1e1511c14,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,compte cramé encore
+2309.1,38,u_037806b82e,spectateur,?,positif,remerciement_gain,0.583,positif,0.0,,gg
+2317.4,38,u_9112ec5c0d,hote,fr,autre,,0.0,neutre,0.0,,"on a raté l'entrée, ce n'est pas grave, on attend"
+2326.9,38,u_09e6dfef26,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,bonne lecture de la structure
+2333.9,38,u_8d215d5229,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,le support à 2930 tient bien
+2350.6,39,u_f6b0fdbb16,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,c'est un range depuis ce matin
+2353.8,39,u_9820dba719,spectateur,en,positif,remerciement_gain,0.87,positif,0.0,,"thanks bro, great analysis"
+2406.1,40,u_53cdccbd7c,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,tu attends la cassure de structure ?
+2409.4,40,u_037806b82e,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,+120$ merci
+2416.7,40,u_9722c64dab,spectateur,en,autre,,0.0,neutre,0.0,,lol
+2455.5,40,u_9112ec5c0d,hote,fr,autre,,0.0,neutre,0.0,,voici pourquoi je ne prends pas ce setup : pas de confirmation
+2459.5,40,u_68f9cb9d1d,spectateur,fr,critique,hostilite_createur,-0.583,negatif,0.0,,tu es nul
+2473.3,41,u_49fe3e61fa,spectateur,fr,autre,,0.0,neutre,0.0,,je regarde depuis le téléphone
+2521.0,42,u_68f9cb9d1d,spectateur,fr,critique,hostilite_createur,-0.583,negatif,0.5,,quel tocard
+2527.6,42,u_f242a2cb0e,spectateur,fr,autre,,0.0,neutre,0.0,,ok
+2546.6,42,u_aec3c79091,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,tu attends la cassure de structure ?
+2583.7,43,u_6b4b55eea9,spectateur,?,autre,,0.0,neutre,0.0,,hmm
+2586.0,43,u_274c2456dc,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,la liquidité est au-dessus
+2617.5,43,u_2830ed9e13,spectateur,en,trading,discussion_trading,0.0,neutre,0.0,,what's your risk per trade ?
+2632.3,43,u_56cb0508ac,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,bonne lecture de la structure
+2662.1,44,u_ab146d57bb,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,RSI en surachat sur H1
+2663.4,44,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,gestion du risque d'abord
+2714.1,45,u_7fbfd4bd9d,spectateur,?,positif,remerciement_gain,0.87,positif,0.0,,respect 💯
+2779.7,46,u_0a0f8fec10,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,meilleur live du soir
+2831.8,47,u_ca7dbed98e,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,je fais mon journal de trading chaque soir
+2834.2,47,u_99c469b02f,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,bonne lecture de la structure
+2879.5,47,u_1b85a7f194,spectateur,?,autre,,0.0,neutre,0.0,,hmm
+2912.9,48,u_ce9de31dbf,spectateur,fr,autre,,0.0,neutre,0.0,,quelqu'un sur le nasdaq ?
+2934.9,48,u_037806b82e,spectateur,fr,positif,remerciement_gain,0.87,positif,0.0,,bravo le boss 👏
+2944.1,49,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,on a un FVG à combler
+2969.8,49,u_91b390e972,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,+120$ merci
+2989.0,49,u_9112ec5c0d,hote,?,trading,discussion_trading,0.0,neutre,0.0,,support clé à 2930
+3008.5,50,u_8d215d5229,spectateur,fr,positif,remerciement_gain,0.87,positif,0.0,,bravo le boss 👏
+3040.1,50,u_64f815f229,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,c'est un range depuis ce matin
+3066.9,51,u_64f815f229,spectateur,?,autre,,0.0,neutre,0.0,,😂😂
+3073.7,51,u_6b4b55eea9,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,bonne lecture de la structure
+3132.8,52,u_60cf61dce5,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,meilleur live du soir
+3157.4,52,u_5489a0d3a9,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,je fais mon journal de trading chaque soir
+3163.4,52,u_f242a2cb0e,spectateur,fr,autre,,0.0,neutre,0.0,,quelqu'un sur le nasdaq ?
+3175.9,52,u_9112ec5c0d,hote,fr,autre,,0.0,neutre,0.0,,rappel : 1% de risque maximum par trade
+3181.1,53,u_60cf61dce5,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,j'ai tout perdu avec le levier
+3207.9,53,u_68f9cb9d1d,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,il y a un FVG en M15
+3226.4,53,u_83346b1881,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,RSI en surachat sur H1
+3235.2,53,u_719c48e92a,spectateur,?,critique,temoignage_perte,0.0,neutre,0.0,,margin call 😭
+3236.9,53,u_5489a0d3a9,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,le CPI sort demain
+3251.9,54,u_bf1d88fd84,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,"tu mets combien de risque par trade, 1% ?"
+3266.0,54,u_c8dc9c8f61,spectateur,?,autre,,0.0,neutre,0.0,,😂😂
+3266.4,54,u_f6b0fdbb16,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,compte cramé encore
+3271.9,54,u_99c469b02f,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,bonne lecture de la structure
+3276.0,54,u_f242a2cb0e,spectateur,fr,autre,,0.0,neutre,0.0,,qui est sur l'or ?
+3279.6,54,u_dd12823542,spectateur,fr,positif,remerciement_gain,0.583,positif,0.0,,meilleur live du soir
+3287.5,54,u_6b4b55eea9,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,"tu mets combien de risque par trade, 1% ?"
+3293.4,54,u_dd12823542,spectateur,fr,autre,,0.0,neutre,0.0,,ça bouge pas
+3302.5,55,u_cc6e30cbc9,spectateur,fr,autre,,0.0,neutre,0.0,,ça bouge pas
+3314.8,55,u_f6b0fdbb16,spectateur,?,autre,,0.0,neutre,0.0,,😂😂
+3324.4,55,u_56c8b89ba0,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,RSI en surachat sur H1
+3334.1,55,u_2a4afa3f94,spectateur,fr,positif,remerciement_gain,0.87,positif,0.0,,bravo le boss 👏
+3351.0,55,u_ec4f802eba,spectateur,fr,autre,,0.0,neutre,0.0,,quelqu'un sur le nasdaq ?
+3365.6,56,u_6f2550d3e4,spectateur,fr,commercial,incitation_copie|remerciement_gain,0.87,positif,0.0,,TP1 touché merci 🙏
+3371.2,56,u_53cdccbd7c,spectateur,en,trading,discussion_trading,0.0,neutre,0.0,haussier,the trend is still bullish on H4
+3378.1,56,u_91b390e972,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,ratio risk reward de combien ?
+3380.7,56,u_2bd54b9501,spectateur,?,positif,remerciement_gain,0.583,positif,0.0,,top analyse
+3413.8,56,u_8d6a8ce5c7,spectateur,fr,critique,temoignage_perte,-0.583,negatif,0.0,,encore une perte
+3417.0,56,u_bf1d88fd84,spectateur,fr,autre,,0.0,neutre,0.0,,ça bouge pas
+3451.7,57,u_d1e1511c14,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,c'est un range depuis ce matin
+3452.9,57,u_9112ec5c0d,hote,fr,trading,discussion_trading,0.0,neutre,0.0,,question : où est la liquidité selon vous ?
+3470.4,57,u_f242a2cb0e,spectateur,en,trading,discussion_trading,0.0,neutre,0.0,haussier,the trend is still bullish on H4
+3472.6,57,u_9820dba719,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,la liquidité est au-dessus
+3561.8,59,u_1a5c4969c6,spectateur,fr,autre,,0.0,neutre,0.0,,c'est calme
+3597.8,59,u_67ef44ef3f,spectateur,fr,trading,discussion_trading,0.0,neutre,0.0,,c'est un range depuis ce matin

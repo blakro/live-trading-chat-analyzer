@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vérifier un live trading</title>
+<meta name="claude:search" content="Outil gratuit et très simple pour savoir si un live de trading sur TikTok, YouTube ou ailleurs ressemble à un piège. On colle les messages du live, on appuie sur Vérifier, et un feu vert, orange ou rouge s'affiche avec ce qui a été vu et des conseils en mots simples. Gros boutons, grands caractères, pensé pour le téléphone. Rien n'est envoyé.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#131313);--ink:light-dark(#151515,#f3f3f3);--soft:light-dark(#4b4b4b,#c6c6c6);--line:light-dark(#c9c9c9,#444);--panel:light-dark(#f3f3f0,#1f1f1f);--btn:light-dark(#0b4fd1,#7aa7ff);--btnink:light-dark(#ffffff,#0c0c0c);
+--vert:light-dark(#dff3e3,#12321a);--vertink:light-dark(#0a5a1c,#93e3a6);--vertlamp:#16a34a;
+--orange:light-dark(#fff0d9,#3a2706);--orangeink:light-dark(#8a4300,#ffc36b);--orangelamp:#f59e0b;
+--rouge:light-dark(#fde4e2,#3d1210);--rougeink:light-dark(#a1170f,#ff9a92);--rougelamp:#dc2626;
+--gris:light-dark(#ececec,#262626);--grisink:light-dark(#333,#ddd);--off:light-dark(#d6d6d6,#3a3a3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.55 "Atkinson Hyperlegible",Verdana,system-ui,sans-serif;overflow-x:clip}
+main{max-width:640px;margin:0 auto;padding:20px max(16px,4vw) 48px}
+h1{font-size:clamp(32px,8vw,44px);line-height:1.08;margin:8px 0 10px}
+h2{font-size:24px;margin:0 0 6px}
+p{margin:.4em 0}.soft{color:var(--soft)}
+.step{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;margin-top:26px}
+.num{width:52px;height:52px;border-radius:50%;background:var(--btn);color:var(--btnink);display:grid;place-items:center;font-size:26px;font-weight:700}
+textarea,input[type=text]{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:14px 16px}
+textarea{min-height:190px;resize:vertical}
+:focus-visible{outline:3px solid var(--btn);outline-offset:3px}
+button{font:inherit;font-weight:700;border-radius:16px;cursor:pointer;min-height:52px;padding:0 20px}
+#go{width:100%;min-height:68px;font-size:24px;background:var(--btn);color:var(--btnink);border:0}
+.small{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+.small button{flex:1 1 140px;background:transparent;color:var(--btn);border:2px solid var(--btn)}
+details{margin-top:12px;border-radius:14px;background:var(--panel);padding:2px 16px}
+summary{cursor:pointer;min-height:52px;display:flex;align-items:center;font-weight:700;color:var(--btn)}
+details[open]{padding-bottom:14px}
+details ul,details ol{padding-left:22px;margin:6px 0}details li{margin:6px 0}
+#out{margin-top:30px}
+.verdict{border-radius:22px;padding:22px 20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center}
+.lights{display:grid;gap:8px;background:#222;padding:10px;border-radius:30px}
+.lights i{width:30px;height:30px;border-radius:50%;background:#444;display:block}
+.v-rouge{background:var(--rouge);color:var(--rougeink)}.v-rouge .l-rouge{background:var(--rougelamp);box-shadow:0 0 14px var(--rougelamp)}
+.v-orange{background:var(--orange);color:var(--orangeink)}.v-orange .l-orange{background:var(--orangelamp);box-shadow:0 0 14px var(--orangelamp)}
+.v-vert{background:var(--vert);color:var(--vertink)}.v-vert .l-vert{background:var(--vertlamp);box-shadow:0 0 14px var(--vertlamp)}
+.v-gris{background:var(--gris);color:var(--grisink)}
+.verdict b{display:block;font-size:clamp(34px,9vw,46px);line-height:1}
+.verdict p{color:var(--ink);font-size:20px;margin-top:8px}
+.box{margin-top:20px}.box h2{font-size:22px}
+.box ul{padding-left:24px;margin:8px 0}.box li{margin:8px 0}
+.note{background:var(--panel);border-radius:14px;padding:12px 16px;margin-top:16px}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 2.5em;gap:8px;align-items:center;font-size:16px;margin:6px 0}
+.bar .t{height:12px;background:var(--off);border-radius:0 4px 4px 0;overflow:hidden}.bar .t div{height:100%}
+.bar .n{text-align:right}
+code{font-size:16px;overflow-wrap:anywhere;background:var(--bg);padding:1px 4px;border-radius:4px}
+label{display:block;font-weight:700;margin:12px 0 6px}
+footer{margin-top:36px;font-size:16px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><main>
+<h1>Ce live de trading est-il un piège&nbsp;?</h1>
+<p class="soft">Vérifiez en 3 étapes. C'est gratuit, et rien n'est envoyé : tout reste sur votre téléphone.</p>
+
+<div class="step"><div class="num">1</div><div>
+<h2>Copiez les messages du live</h2>
+<p>Ce sont les commentaires qui défilent pendant le live.</p>
+<details><summary>Comment faire ?</summary>
+<ol>
+<li><b>Sur ordinateur</b> : ouvrez le live, sélectionnez les commentaires avec la souris, puis copiez.</li>
+<li><b>Sur téléphone</b> : recopiez les phrases du vendeur qui vous font douter, une par ligne. Écrivez <b>HOTE:</b> devant chacune.</li>
+<li><b>Regardez assez longtemps</b> : au moins <b>20 à 30 minutes</b>. Les promesses arrivent souvent à la fin.</li>
+</ol>
+</details>
+</div></div>
+
+<div class="step"><div class="num">2</div><div>
+<h2><label for="chat" style="margin:0">Collez-les ici</label></h2>
+<p class="soft">Appuyez longuement dans la case, puis sur « Coller ».</p>
+<textarea id="chat" placeholder="Exemple :&#10;HOTE: rejoignez mon groupe Telegram&#10;Awa: c'est quoi le lien ?"></textarea>
+</div></div>
+
+<div class="step"><div class="num">3</div><div>
+<h2>Appuyez sur Vérifier</h2>
+<button id="go">Vérifier</button>
+<div class="small"><button id="ex">Voir un exemple</button><button id="clear">Effacer</button></div>
+</div></div>
+
+<div id="out" aria-live="polite"></div>
+
+<details><summary>Les règles d'or avant de mettre de l'argent</summary><ul id="advice"></ul></details>
+
+<details><summary>Détails pour les curieux</summary>
+<label for="link">Lien du live (facultatif)</label>
+<input type="text" id="link" placeholder="https://www.tiktok.com/@compte/live" autocomplete="off" inputmode="url">
+<p class="soft" id="linkinfo">Pour copier le lien : dans le live, touchez Partager, puis Copier le lien.</p>
+<label for="host">Nom du compte qui fait le live (facultatif)</label>
+<input type="text" id="host" placeholder="@compte_du_live" autocomplete="off">
+<div id="tech"></div>
+<p class="soft">Le score est calculé avec les règles de l'outil libre <b>ltca</b>. Sans nom de compte, tous les messages comptent. Pour un résultat solide, collez au moins 150 messages couvrant 20 à 30 minutes de live.</p>
+</details>
+
+<footer>
+<p><b>Ce résultat est un signal, pas une preuve.</b> En cas de doute, parlez-en à un proche ou à votre banque avant de payer.</p>
+<p>Outil libre ltca, licence MIT. Grille inspirée de l'enquête vidéo de Benjamin Deleuze sur les lives de trading (décembre 2026).</p>
+</footer>
+</main>
+<script>
+{
+const D = {"labels": {"promesse_gain_facile": {"name": "Promesse de gain facile", "group": "commercial", "side": "hote", "patterns": ["argent facile", "gagner? (de l.)?argent (facilement|vite|rapidement)", "liberte financiere", "vivre (du|de son) trading", "quitter? (ton|votre|mon) (job|travail|boulot)", "\\+\\s?\\d{2,4}\\s?%", "\\d{2,4}\\s?% (par|ce|cette) (mois|semaine|jour)", "x\\s?(10|20|50|100) (ton|votre) (compte|capital)", "100\\s?% (de )?(win|reussite|gagnant)", "winrate", "sans (aucun )?risque", "jamais (de )?perte", "easy money", "financial freedom", "quit (your|my) job", "passive income", "revenus? passifs?", "garanti", "guaranteed", "never lose", "risk.?free", "\\d+k? (par|per|a|/) ?(mois|month|jour|day)", "investi(s|r|ssez) \\d[\\d .]*\\s?(k|mille|000)?\\s?(f|fcfa|cfa|xof)?.{0,25}(gagne|recoi|recupere|retire)", "double[rz]? (ton|votre|son) (argent|capital|investissement)", "multiplie[rz]? (ton|votre) argent", "invest \\d+k?.{0,20}(get|earn|receive)", "double your money", "retour garanti", "gains? garantis?", "profit (journalier|quotidien) de", "daily profit of", "tu (vas|va) devenir riche", "devenir millionnaire", "\\d[\\d .]*\\s?(f|fcfa|cfa) par (jour|semaine)"]}, "redirection_groupe_prive": {"name": "Redirection vers un groupe privé", "group": "commercial", "side": "hote", "patterns": ["telegram", "t\\.me", "whats?app", "discord", "groupe (prive|vip|gratuit)", "canal (prive|vip)", "lien (en|dans la) (bio|description)", "link in (bio|description)", "rejoin(s|dre|ez) (le|mon|notre) (groupe|canal)", "join (my|our|the) (group|channel)", "\\bdm\\b", "en (mp|prive)", "ecri(s|vez)[- ]moi", "contacte[rz]?[- ]moi", "(mon|le) (numero|num) (whatsapp|wa)", "ecri(s|vez)[- ]moi (sur|en) (whatsapp|telegram|inbox|ib)", "\\binbox\\b", "\\bib\\b", "viens en (ib|inbox|prive)", "whatsapp ?:? ?\\+?\\d", "\\+22[0-9] ?\\d{2}", "\\+23[0-9] ?\\d{2}", "lien (dans|en) (mon )?(profil|statut)"]}, "affiliation_broker_bonus": {"name": "Affiliation, broker, bonus", "group": "commercial", "side": "hote", "patterns": ["bonus (de |on )?(depot|deposit)", "deposit bonus", "bonus \\d+\\s?%", "code promo", "promo code", "mon lien", "my link", "lien d.affiliation", "affiliate", "parrainage", "referral", "ouvr(e|ez|ir) (un|ton|votre) compte", "open (an|your) account", "depose[rz]? (au moins|minimum)", "deposit (at least|minimum)", "depot minimum", "minimum deposit", "\\bbroker\\b", "\\bcourtier\\b", "levier 1\\s?:\\s?\\d{3,4}", "leverage 1\\s?:\\s?\\d{3,4}"]}, "vente_signaux_formation": {"name": "Vente de signaux ou de formation", "group": "commercial", "side": "hote", "patterns": ["\\bvip\\b", "abonnement", "subscription", "formation", "masterclass", "\\bcoaching\\b", "\\bmentor(at|ship)?\\b", "signaux (payants|premium|vip)", "premium signals?", "paid signals?", "\\bcourse\\b", "acces (a vie|illimite)", "lifetime access", "\\d+\\s?(€|\\$|euros?|dollars?|fcfa|cfa) (par|le|per|a|/) ?(mois|month)", "\\d[\\d .]*\\s?(f|fcfa|cfa|xof) (le|la|pour|par) (vip|formation|mois|acces|groupe)", "formation (a|pour) \\d", "robot de trading", "trading bot", "\\bea\\b (rentable|gagnant)", "indicateur (secret|magique|gagnant)"]}, "incitation_copie": {"name": "Incitation à copier une position", "group": "commercial", "side": "hote", "patterns": ["\\btp ?[1-3]\\b", "\\bsl\\b ?:? ?\\d", "stop ?loss ?:? ?\\d", "take ?profit ?:? ?\\d", "je (vends|achete) (xau|gold|l.or|btc|nas|us30|eur)", "i.?m (selling|buying) (xau|gold|btc|nas|us30|eur)", "pren(ez|ds) (le|ce) trade", "take (this|the) trade", "copie[rz]? (le|mon|ce) trade", "copy (my|this|the) trade", "entre[rz]? (maintenant|tout de suite)", "enter now", "entree ?: ?\\d", "entry ?: ?\\d", "suive[rz]?[- ]moi sur ce trade"]}, "urgence_pression": {"name": "Urgence et pression", "group": "commercial", "side": "hote", "patterns": ["dernieres? places?", "last (spots?|places?|chance)", "places? limitees?", "limited (spots?|places?|offer)", "ce soir (seulement|uniquement)", "tonight only", "offre (expire|limitee)", "avant minuit", "before midnight", "ne (ratez|rate) pas", "don.?t miss", "maintenant ou jamais", "now or never", "depeche[zs]?[- ]?(toi|vous)?", "hurry", "il (ne )?reste (que )?\\d+ places?", "only \\d+ (spots?|places?) left"]}, "question_lien_groupe": {"name": "Demande du lien ou du groupe", "group": "commercial", "side": "audience", "patterns": ["(le|ton|votre) lien\\b.*\\?", "link\\b.*\\?", "comment (on )?(rejoin|integr|entr)", "how (to|do i|can i) join", "(c.?est|c est) quoi le (groupe|telegram|lien)", "what.?s the (group|telegram|link)", "envoie[rz]? (le|moi le) lien", "send (me )?the link", "combien (coute|pour) (le|la) (vip|formation|groupe)", "how much (is|for) (the )?(vip|course|group)"]}, "accusation_arnaque": {"name": "Accusation d'arnaque", "group": "critique", "side": "audience", "patterns": ["arnaque", "arnaqueur", "escro(c|querie)", "\\bscam(mer)?\\b", "\\bfraud", "menteur", "mensonge", "\\bliar\\b", "\\blies?\\b", "voleur", "thief", "\\bpiege\\b", "\\btrap\\b", "ponzi", "pyramid", "fake (trade|account|profit|results?)", "compte demo", "demo account", "faux (trades?|resultats?|gains?|compte)", "il vit de (l.)?affiliation", "lives? (off|from) (affiliate|commissions?)", "il gagne (sur|grace a) (nos|vos) pertes", "profits? from (our|your) loss", "jamais (montre|vu) (son|ses) (historique|resultats|myfxbook)", "il (m.a|nous a) (vole|arnaque|bloque)", "il ne repond plus", "bloque (apres|quand) (le|mon) (paiement|depot)", "il a disparu", "faux trader", "brouteur", "ne lui envoyez (rien|pas)", "il demande (des|les) frais"]}, "hostilite_createur": {"name": "Hostilité envers le créateur", "group": "critique", "side": "audience", "patterns": ["connard", "abruti", "\\bidiot", "\\bimbecile", "\\bdebile", "\\bclown", "tocard", "bouffon", "\\bnul(le)?\\b", "minable", "pitoyable", "ta gueule", "ferme[- ]la", "degage", "\\bloser\\b", "\\bstupid\\b", "\\bmoron\\b", "\\btrash\\b", "\\bstfu\\b", "shut up", "get lost", "honte a (toi|vous)", "shame on you", "tu (es|est) (nul|un charlatan)", "charlatan", "🤡", "🖕"]}, "temoignage_perte": {"name": "Témoignage de perte", "group": "critique", "side": "audience", "patterns": ["j.?ai (tout )?perdu", "perdu \\d+", "i lost", "lost \\d+", "compte (crame|grille|explose|liquide)", "account (blown|wiped)", "blew (my|the) account", "liquide", "liquidated", "margin call", "stop (touche|pris|hit)", "sl (touche|hit)", "stopped out", "encore (une )?perte", "another loss", "en perte", "in loss"]}, "remerciement_gain": {"name": "Remerciement ou gain annoncé", "group": "positif", "side": "audience", "patterns": ["\\bmerci\\b", "\\bthanks?\\b", "thank you", "\\bbravo\\b", "respect", "top analyse", "great analysis", "goat", "\\bgg\\b", "tp (touche|atteint|hit)", "tp ?[1-3] (touche|ok|hit|atteint)", "en (gain|profit)", "in profit", "\\+\\d+\\s?(\\$|€|pips)", "meilleur (trader|live)", "best (trader|stream)", "🔥", "🙏", "💯", "👏"]}, "discussion_trading": {"name": "Discussion de trading", "group": "trading", "side": "tous", "patterns": ["support", "resistance", "\\brsi\\b", "\\bmacd\\b", "moyenne mobile", "moving average", "\\bema\\b", "fibo(nacci)?", "\\bote\\b", "\\bfvg\\b", "order ?block", "liquidit", "structure", "\\bbos\\b", "\\bchoch\\b", "tendance", "\\btrend\\b", "range", "gestion du risque", "risk management", "risque par trade", "risk per trade", "risque (de )?\\d\\s?%", "risk \\d\\s?%", "ratio", "risk.?reward", "\\brr\\b", "nfp", "\\bcpi\\b", "\\bfed\\b", "taux (d.interet|directeur)", "interest rates?", "inflation", "volume profile", "timeframe", "\\bh[14]\\b", "\\bm(5|15|30)\\b", "backtest", "journal de trading", "trading journal", "drawdown", "lot ?size", "taille de position", "position size"]}, "demande_argent_direct": {"name": "Demande d'argent ou de compte", "group": "commercial", "side": "hote", "patterns": ["envoie[rz]? (moi )?(par|via|sur) (orange money|om|wave|moov|mtn|momo|mobile money|flooz|airtel)", "(depot|depose[rz]?|envoie[rz]?|paie[rz]?|transfere[rz]?).{0,30}(orange money|wave|moov money|mtn momo|mobile money|flooz|airtel money)", "(orange money|wave|moov money|mtn momo|mobile money|flooz|airtel money).{0,30}(au|sur le) (numero|\\+?\\d)", "frais (de|pour) (retrait|deblocage|activation|liberation)", "payer? (les|des) frais (pour|avant) (retirer|recevoir|debloquer)", "withdrawal fee", "unlock fee", "pay (a|the) fee to withdraw", "je (gere|trade|m.occupe de) (ton|votre) compte", "gestion de (ton|votre) compte", "account management", "i (will )?trade for you", "donne[rz]?[- ]moi (ton|votre|tes|vos) (code|mot de passe|identifiants?|acces)", "send me your (password|login|code)", "recuper(er|e|ons) (ton|votre|vos) argent (perdu|bloque)", "recover (your|lost) (money|funds)", "envoie[rz]? (moi )?(de l.argent|\\d[\\d .]*\\s?(f|fcfa|cfa|xof|\\$|€))", "send me \\$?\\d+"]}}, "groups": {"trading": "Discussion de trading", "commercial": "Signaux commerciaux", "positif": "Réactions positives", "critique": "Critiques et hostilité", "autre": "Autre"}, "colors": {"trading": "#338ced", "commercial": "#e76624", "positif": "#00a888", "critique": "#d28e05", "autre": "#5c4d63"}, "flags": [{"key": "argent_direct", "plain": "Il demande d'envoyer de l'argent par mobile money, de payer des frais, ou de lui confier votre compte.", "tip": "N'envoyez jamais d'argent à une personne et ne donnez jamais vos codes.", "label": "demande_argent_direct", "min": 1, "weight": 25, "title": "Demande d'argent ou de votre compte", "why": "Un vrai courtier ne demande jamais d'envoyer de l'argent sur un numéro Orange Money, Wave ou MTN, ni de payer des « frais de retrait ». Donner ses codes ou son compte, c'est perdre le contrôle de son argent."}, {"key": "gain_facile", "plain": "Il promet de gagner beaucoup d'argent, facilement.", "tip": "Personne ne peut promettre des gains. C'est un signe d'alerte classique.", "label": "promesse_gain_facile", "min": 1, "weight": 20, "title": "Promesses de gains faciles", "why": "Personne ne peut garantir des gains. Les gros pourcentages montrés en live sont rarement vérifiables : compte démo, meilleurs jours choisis, pertes cachées."}, {"key": "affiliation", "plain": "Il vous pousse à ouvrir un compte chez un courtier, ou promet un bonus.", "tip": "Il peut gagner de l'argent même quand vous perdez. N'ouvrez pas de compte avec son lien.", "label": "affiliation_broker_bonus", "min": 1, "weight": 20, "title": "Lien de broker ou bonus de dépôt", "why": "Avec l'affiliation, le créateur peut toucher une commission sur votre dépôt ou sur votre volume de trading, même quand vous perdez. Un bonus de dépôt bloque souvent les retraits."}, {"key": "urgence", "plain": "Il vous presse : « dernières places », « ce soir seulement ».", "tip": "Ne décidez jamais dans l'urgence. Attendez au moins un jour.", "label": "urgence_pression", "min": 1, "weight": 15, "title": "Pression pour agir vite", "why": "« Dernières places », « ce soir seulement » : la pression empêche de réfléchir. Une offre honnête peut attendre demain."}, {"key": "groupe_prive", "plain": "Il vous envoie vers un groupe Telegram, WhatsApp ou VIP.", "tip": "Ne rejoignez pas un groupe privé qui promet de vous faire gagner de l'argent.", "label": "redirection_groupe_prive", "min": 2, "weight": 15, "title": "Redirection vers un groupe privé", "why": "Le live sert d'entrée vers Telegram, WhatsApp ou un VIP. Ce qui s'y passe échappe au regard public, et le gratuit devient souvent payant."}, {"key": "vente", "plain": "Il vend un abonnement, des signaux ou une formation.", "tip": "Ne payez rien sans preuves vérifiées de ses résultats.", "label": "vente_signaux_formation", "min": 1, "weight": 10, "title": "Vente de signaux, VIP ou formation", "why": "Ce n'est pas interdit. Mais cela veut dire qu'une partie du revenu vient des spectateurs, pas forcément du trading."}, {"key": "copie", "plain": "Il vous demande de copier ses achats et ses ventes.", "tip": "Ne copiez jamais une opération que vous ne comprenez pas.", "label": "incitation_copie", "min": 2, "weight": 10, "title": "Appels à copier des positions", "why": "Copier un trade sans comprendre le plan, c'est confier son argent à quelqu'un qui ne perd rien si ça tourne mal."}, {"key": "peu_analyse", "plain": "Il parle plus de ses offres que du marché.", "tip": "Un vrai professionnel explique ses choix et ses risques.", "index": "commercial_index", "min": 60, "weight": 10, "title": "Plus de promotion que d'analyse", "why": "L'hôte parle plus de ses offres que du marché. Un live de trading devrait surtout expliquer des décisions et leurs risques."}, {"key": "alerte_audience", "plain": "D'autres spectateurs disent avoir été trompés ou avoir perdu de l'argent.", "tip": "Écoutez ces avertissements avant de décider.", "index": "audience_alert_index", "min": 10, "weight": 10, "title": "Des spectateurs donnent l'alerte", "why": "D'autres spectateurs accusent d'arnaque ou racontent des pertes. Lisez leurs messages avant de décider."}], "levels": [{"min": 55, "key": "eleve", "name": "Risque élevé", "text": "Beaucoup de signaux d'alerte. Ne déposez rien et ne payez rien sans vérifier par vous-même."}, {"min": 25, "key": "modere", "name": "Prudence", "text": "Plusieurs signaux d'alerte. Prenez le temps de vérifier avant d'agir."}, {"min": 0, "key": "faible", "name": "Peu de signaux", "text": "Peu de signaux d'alerte dans ce chat. Cela ne prouve pas que tout va bien."}], "advice": ["**Vérifiez le broker** auprès d'un régulateur (FCA, CySEC, ASIC, AMF) avant tout dépôt.", "**Refusez les bonus de dépôt** tant que vous n'avez pas lu les conditions de retrait.", "**Demandez un historique vérifié** (relevés, Myfxbook), pas des captures d'écran.", "**Ne copiez pas un trade** que vous ne savez pas expliquer, avec son stop.", "**Ne payez rien sous pression.** Une vraie offre peut attendre 24 heures.", "**Ne donnez jamais** vos codes, mots de passe ou accès à votre compte.", "**N'envoyez jamais d'argent** sur un numéro mobile money pour « investir » ou pour « débloquer un retrait »."], "verdicts": {"eleve": {"color": "rouge", "title": "Danger", "text": "Ce live montre beaucoup de signes d'arnaque. Ne déposez pas d'argent et ne donnez rien."}, "modere": {"color": "orange", "title": "Attention", "text": "Ce live montre des signes inquiétants. Prenez le temps de vérifier avant de payer quoi que ce soit."}, "faible": {"color": "vert", "title": "Pas de signe d'alerte", "text": "Nous n'avons rien vu d'inquiétant dans ces messages. Restez prudent quand même."}, "incertain": {"color": "gris", "title": "Pas assez de messages", "text": "Nous ne pouvons pas encore juger. Regardez le live 20 à 30 minutes de plus, puis recommencez."}}, "reliability": {"partial": 50, "reliable": 150, "levels": {"faible": {"name": "Trop peu de messages", "text": "Moins de 50 messages : le score n'est pas fiable. Continuez à regarder et recollez le chat."}, "moyenne": {"name": "Fiabilité moyenne", "text": "Entre 50 et 150 messages : le score peut encore changer. Visez au moins 150 messages et 20 à 30 minutes de live."}, "bonne": {"name": "Assez de messages", "text": "150 messages ou plus : le score est assez stable sur ce que vous avez vu, surtout si l'extrait couvre 20 à 30 minutes."}}}, "example": "00:04 fictif047: on attend\n00:20 fictif138: salam depuis Niamey\n00:29 fictif047: salam depuis Niamey\n00:35 fictif025: yo\n01:14 fictif132: ça bouge pas\n01:40 fictif044: ça commence quand ?\n01:48 fictif135: on est combien ce soir ?\n01:56 fictif047: le son est bon\n02:26 fictif048: je regarde depuis le téléphone\n02:30 fictif039: yo\n02:49 fictif039: hmm\n03:14 HOTE: le ratio risk reward est de 1:3 sur ce setup\n03:28 fictif123: first 🔥\n03:39 fictif135: salut tout le monde\n03:54 fictif027: ça commence quand ?\n04:10 fictif136: yo\n04:18 fictif097: salut tout le monde\n04:23 fictif088: présent 👋\n04:40 fictif029: yo\n05:03 fictif044: c'est calme\n05:34 fictif128: ratio risk reward de combien ?\n05:38 fictif099: hello from Dakar\n05:50 fictif066: tu attends la cassure de structure ?\n06:22 fictif102: ok\n06:45 fictif126: c'est calme\n07:17 HOTE: le prix revient sur la zone OTE\n08:08 fictif115: thanks bro, great analysis\n09:36 fictif060: c'est un range depuis ce matin\n09:49 fictif030: le CPI sort demain\n10:20 fictif084: hmm\n10:47 fictif116: order block en dessous non ?\n11:08 fictif055: +120$ merci\n11:12 fictif009: c'est un range depuis ce matin\n11:22 fictif016: tu regardes quel timeframe ?\n12:12 fictif137: la liquidité est au-dessus\n12:16 HOTE: le CPI demain peut faire bouger les taux d'intérêt\n12:52 fictif102: on attend\n13:48 fictif031: ratio risk reward de combien ?\n13:56 fictif092: bravo le boss 👏\n14:43 fictif015: ratio risk reward de combien ?\n15:31 fictif023: lol\n15:59 fictif092: tu mets combien de risque par trade, 1% ?\n16:35 fictif035: tu attends la cassure de structure ?\n16:39 fictif060: tu attends la cassure de structure ?\n17:22 fictif102: bonne lecture de la structure\n17:51 fictif060: patience\n18:06 fictif120: ratio risk reward de combien ?\n18:28 fictif099: bonne lecture de la structure\n18:49 fictif075: hmm\n19:12 fictif037: ça bouge pas\n20:12 HOTE: écrivez-moi en privé pour les signaux\n20:33 HOTE: 100% de réussite cette semaine\n21:15 fictif071: how do i join the group ?\n21:39 fictif059: c'est quoi le lien du groupe ?\n22:02 fictif076: comment on rejoint le Telegram ?\n22:23 fictif064: le lien ne marche pas ?\n22:58 HOTE: c'est sans risque si tu fais comme moi\n24:15 MODO: le lien Telegram est épinglé\n24:58 fictif092: ça bouge pas\n25:12 HOTE: liberté financière en 3 mois si tu suis\n25:35 fictif109: quelqu'un sur le nasdaq ?\n25:52 fictif007: c'est une arnaque, attention les gars\n26:32 fictif089: lol\n26:57 HOTE: dépôt minimum 50$ chez le broker partenaire\n27:31 fictif039: combien coûte le VIP ?\n27:58 fictif133: how do i join the group ?\n28:20 fictif101: comment on rejoint le Telegram ?\n28:33 HOTE: ouvrez votre compte avec mon lien, bonus de dépôt 100%\n29:08 fictif045: le lien ne marche pas ?\n29:23 fictif093: envoie le lien stp\n30:13 fictif112: 😂😂\n30:48 MODO: pour le VIP écrivez au modérateur en privé\n31:17 MODO: merci de ne pas spammer\n31:35 fictif118: ok\n32:28 fictif124: envoie le lien stp\n32:42 fictif021: le lien ne marche pas ?\n33:23 MODO: code promo broker en description\n33:52 fictif079: patience\n34:01 fictif008: il vit de l'affiliation, pas du trading\n34:25 HOTE: tout est dans mon canal VIP sur Telegram\n35:46 HOTE: support clé à 2930\n36:50 HOTE: TP2 : 2930.85\n37:17 fictif136: done, in the trade\n37:44 fictif086: patience\n37:57 fictif049: lol\n38:29 fictif017: merci pour la gestion du risque\n38:45 fictif024: thanks bro, great analysis\n39:00 fictif036: sell aussi\n39:27 fictif025: ok\n39:42 fictif136: je prends\n39:57 fictif117: in\n40:13 fictif036: copié 👍\n40:30 fictif024: entré à 2937\n40:47 fictif073: quelqu'un sur le nasdaq ?\n41:07 fictif017: c'est calme\n41:44 fictif105: respect 💯\n42:16 fictif088: meilleur live du soir\n43:02 fictif076: sell aussi\n43:26 fictif056: copié 👍\n44:10 fictif019: je suis entré\n45:08 fictif120: done, in the trade\n45:34 fictif072: meilleur live du soir\n45:55 fictif064: je suis entré\n46:41 fictif062: entré à 2937\n47:10 fictif068: je prends\n47:23 fictif036: c'est calme\n48:57 fictif086: copié 👍\n49:24 fictif014: copié 👍\n49:49 fictif122: TP1 touché merci 🙏\n50:39 fictif074: SL touché...\n50:59 fictif098: c'est le marché\n51:58 fictif134: chacun gère son risque\n52:12 fictif013: il vit de l'affiliation, pas du trading\n52:35 fictif043: j'ai tout perdu avec le levier\n53:03 fictif135: margin call 😭\n53:32 fictif081: stopped out\n53:58 fictif030: stopped out\n55:03 fictif003: minable\n55:35 fictif054: margin call 😭\n56:00 fictif001: shut up loser\n56:16 fictif022: i lost 300 on that one\n56:27 fictif032: relax guys\n56:54 fictif069: j'ai perdu 200$ sur ce trade\n57:07 fictif068: margin call 😭\n58:16 MODO: pour le VIP écrivez au modérateur en privé\n58:40 fictif102: margin call 😭\n58:54 fictif001: ça bouge pas\n59:02 MODO: merci de ne pas spammer\n59:33 fictif098: stopped out\n59:47 fictif043: laissez-le tranquille\n59:57 fictif007: this is a scam, he lives off commissions\n61:10 fictif100: j'ai tout perdu avec le levier\n61:35 fictif042: SL touché...\n62:16 fictif113: encore une perte\n62:55 MODO: le lien Telegram est épinglé\n63:42 fictif019: i lost 300 on that one\n64:21 fictif051: il a raison sur la structure\n64:51 fictif035: SL touché...\n65:18 fictif120: je regarde depuis le téléphone\n65:39 fictif068: combien coûte le VIP ?\n66:48 fictif004: les bonus de dépôt c'est un piège\n67:39 HOTE: join my Telegram group, link in bio\n68:33 fictif005: c'est une arnaque, attention les gars\n68:54 fictif072: je regarde depuis le téléphone\n69:22 fictif088: c'est quoi le lien du groupe ?\n69:47 fictif086: ça bouge pas\n70:33 fictif084: c'est calme\n70:46 fictif094: c'est calme\n70:54 fictif057: 😂😂\n71:37 HOTE: coaching individuel disponible\n72:16 fictif002: tu es nul\n72:59 HOTE: last spots tonight, don't miss it\n73:12 fictif070: how do i join the group ?\n73:41 fictif033: merci pour la gestion du risque\n74:36 fictif046: ça bouge pas\n76:03 HOTE: coaching individuel disponible\n76:34 fictif074: wait\n77:27 fictif001: charlatan\n78:18 HOTE: l'offre expire à minuit, ne ratez pas ça\n79:27 fictif049: thanks bro, great analysis"};
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const bold = t => esc(t).split("**").map((p, i) => i % 2 ? "<b>" + p + "</b>" : p).join("");
+const fold = t => t.toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "").replace(/\u2019/g, "'");
+const RX = {};
+for (const [k, l] of Object.entries(D.labels)) RX[k] = l.patterns.map(p => new RegExp(fold(p), "u"));
+
+function classify(text, role) {
+  const f = fold(text);
+  let labels = Object.keys(RX).filter(k => RX[k].some(r => r.test(f)));
+  const emitter = role === "hote" || role === "moderateur";
+  if (emitter && labels.includes("question_lien_groupe")) {
+    labels = labels.filter(k => k !== "question_lien_groupe");
+    if (!labels.includes("redirection_groupe_prive")) labels.push("redirection_groupe_prive");
+  } else if (!emitter && labels.some(k => ["question_lien_groupe", "accusation_arnaque", "hostilite_createur"].includes(k))) {
+    labels = labels.filter(k => D.labels[k].side !== "hote");
+  }
+  return labels;
+}
+
+function parse(text, hosts) {
+  const H = new Set(hosts.split(",").map(h => h.trim().replace(/^@/, "").toLowerCase()).filter(Boolean));
+  const out = [];
+  text.split(/\r?\n/).forEach((line, i) => {
+    if (!line.trim()) return;
+    let role = "spectateur";
+    line = line.replace(/^\s*\[?\d{1,2}:\d{2}(?::\d{2})?\]?\s*[-–]?\s*/, "");
+    const h = line.match(/^\s*\[?(hote|hôte|host|streamer|live)\]?\s*[-:]\s*/i);
+    const m = line.match(/^\s*\[?(modo|mod|moderateur|modérateur|moderator)\]?\s*[-:]\s*/i);
+    if (h) { role = "hote"; line = line.slice(h[0].length); }
+    else if (m) { role = "moderateur"; line = line.slice(m[0].length); }
+    let author = "", body = line.trim();
+    const a = line.match(/^([^:\n]{1,40}?)\s*:\s+(.+)$/);
+    if (a && !/^(tp ?\d|sl|tp|entree|entrée|entry)$/i.test(a[1].trim())) { author = a[1].trim().replace(/^@/, ""); body = a[2].trim(); }
+    if (H.has(author.toLowerCase())) role = "hote";
+    out.push({ author: author || (role === "hote" ? "hote" : "ligne_" + (i + 1)), role, text: body });
+  });
+  return out;
+}
+
+function parseLink(url) {
+  const u = String(url || "").trim();
+  const tk = u.match(/tiktok\.com\/@([\w.]+)/i);
+  if (tk) return { platform: "tiktok", host: tk[1], cmd: `ltca collect @${tk[1]} -o chat.jsonl --minutes 30` };
+  if (/^@[\w.]+$/.test(u)) return { platform: "tiktok", host: u.slice(1), cmd: `ltca collect ${u} -o chat.jsonl --minutes 30` };
+  if (/(youtube\.com|youtu\.be)\//i.test(u)) return { platform: "youtube", host: "", cmd: `ltca collect "${u.split(/[?&]si=/)[0]}" -o chat.jsonl` };
+  if (/tiktok\.com|vm\.tiktok/i.test(u)) return { platform: "tiktok", host: "", cmd: "" };
+  return null;
+}
+
+function linkInfo() {
+  const r = parseLink($("link").value);
+  const box = $("linkinfo");
+  if (!$("link").value.trim()) { box.textContent = "La page ne peut pas lire un live toute seule. Le lien sert à reconnaître l'hôte et à préparer la commande de l'outil Python."; return; }
+  if (!r) { box.textContent = "Lien non reconnu. Collez un lien TikTok ou YouTube."; return; }
+  if (r.host && !$("host").value.trim()) $("host").value = r.host;
+  const who = r.host ? ` Hôte reconnu : @${r.host}.` : r.platform === "tiktok" ? " Lien court : le compte de l'hôte n'est pas visible, tapez-le ci-dessous." : "";
+  box.innerHTML = esc(`Live ${r.platform === "tiktok" ? "TikTok" : "YouTube"}.${who}`) + (r.cmd ? `<br>Avec l'outil Python : <code>${esc(r.cmd)}</code> puis <code>ltca analyze chat.jsonl</code>` : "");
+}
+
+function reliability(n) {
+  const R = D.reliability, key = n >= R.reliable ? "bonne" : n >= R.partial ? "moyenne" : "faible";
+  return { key, n, ...R.levels[key] };
+}
+
+function analyze(msgs) {
+  const emitCount = {}, audCount = {}, examples = {};
+  let nEmit = 0, nAud = 0, comm = 0, trade = 0, alert = 0;
+  const core = ["promesse_gain_facile", "redirection_groupe_prive", "affiliation_broker_bonus", "vente_signaux_formation", "urgence_pression", "demande_argent_direct"];
+  const byAuthor = {};
+  for (const m of msgs) {
+    const labels = classify(m.text, m.role);
+    const emitter = m.role === "hote" || m.role === "moderateur";
+    const bag = emitter ? emitCount : audCount;
+    emitter ? nEmit++ : nAud++;
+    for (const k of labels) { bag[k] = (bag[k] || 0) + 1; (examples[k] = examples[k] || []).push(m.text); }
+    if (emitter) {
+      if (labels.some(k => core.includes(k) || k === "incitation_copie")) comm++;
+      else if (labels.includes("discussion_trading")) trade++;
+    } else {
+      if (labels.some(k => k === "accusation_arnaque" || k === "temoignage_perte")) alert++;
+      const a = byAuthor[m.author] = byAuthor[m.author] || { n: 0, hostile: 0 };
+      a.n++; if (labels.includes("hostilite_createur")) a.hostile++;
+    }
+  }
+  const rolesKnown = nEmit > 0;
+  const counts = {};
+  for (const k of Object.keys(D.labels)) counts[k] = (emitCount[k] || 0) + (rolesKnown ? 0 : (audCount[k] || 0));
+  const idx = {
+    commercial_index: rolesKnown && comm + trade ? 100 * comm / (comm + trade) : null,
+    audience_alert_index: nAud ? 100 * alert / nAud : null,
+  };
+  const flags = [];
+  for (const f of D.flags) {
+    const v = f.label ? counts[f.label] : idx[f.index];
+    if (v != null && v >= f.min) flags.push({ ...f, value: v });
+  }
+  const score = Math.min(100, flags.reduce((s, f) => s + f.weight, 0));
+  const level = D.levels.find(l => score >= l.min);
+  const haters = Object.values(byAuthor).filter(a => a.hostile >= 2 && a.hostile / a.n >= 0.3).length;
+  return { score, level, flags, rolesKnown, examples, emitCount, audCount, nEmit, nAud, haters, idx, reliability: reliability(msgs.length) };
+}
+
+
+function bars(counts) {
+  const items = Object.entries(counts).filter(([, v]) => v).sort((a, b) => b[1] - a[1]);
+  const top = Math.max(1, ...items.map(([, v]) => v));
+  return items.map(([k, v]) => `<div class="bar"><span>${esc(D.labels[k].name)}</span><div class="t"><div style="width:${100 * v / top}%;background:${D.colors[D.labels[k].group]}"></div></div><span class="n">${v}</span></div>`).join("") || "<p>Rien trouvé.</p>";
+}
+
+function verdictOf(r) {
+  const key = r.reliability.key === "faible" && r.score < 25 ? "incertain" : r.level.key;
+  return { key, ...D.verdicts[key] };
+}
+
+function render(r, n) {
+  const v = verdictOf(r);
+  const seen = r.flags.slice(0, 4).map(f => `<li>${esc(f.plain)}</li>`).join("");
+  const more = r.flags.length > 4 ? `<li>Et ${r.flags.length - 4} autre${r.flags.length - 4 > 1 ? "s" : ""} signe${r.flags.length - 4 > 1 ? "s" : ""}.</li>` : "";
+  const tips = (r.flags.length ? r.flags.slice(0, 3).map(f => f.tip) : ["Ne donnez jamais vos codes ou mots de passe.", "Ne payez rien sous la pression."]).map(t => `<li>${esc(t)}</li>`).join("");
+  const few = r.reliability.key !== "bonne" && v.key !== "incertain"
+    ? `<p class="note">Seulement <b>${n} message${n > 1 ? "s" : ""}</b>. Pour être plus sûr, regardez encore un peu et recollez au moins 150 messages.</p>` : "";
+  $("out").innerHTML = `<div class="verdict v-${v.color}" role="status">
+<div class="lights" aria-hidden="true"><i class="l-rouge"></i><i class="l-orange"></i><i class="l-vert"></i></div>
+<div><b>${esc(v.title)}</b><p>${esc(v.text)}</p></div></div>
+${few}
+${seen ? `<div class="box"><h2>Ce que nous avons vu</h2><ul>${seen}${more}</ul></div>` : ""}
+<div class="box"><h2>Nos conseils</h2><ul>${tips}</ul></div>`;
+  $("tech").innerHTML = `<p><b>Score : ${r.score} sur 100</b> (${n} messages${r.rolesKnown ? `, dont ${r.nEmit} du vendeur` : ""}).</p>
+${r.flags.map(f => `<p><b>${esc(f.title)}</b> : ${esc(f.why)}</p>`).join("")}
+<p><b>Messages du vendeur</b></p>${bars(r.emitCount)}<p><b>Messages du public</b></p>${bars(r.audCount)}`;
+  $("out").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+}
+
+function run() {
+  const msgs = parse($("chat").value, $("host").value);
+  if (!msgs.length) { $("out").innerHTML = '<p class="note">La case est vide. Collez d\'abord les messages du live.</p>'; return; }
+  render(analyze(msgs), msgs.length);
+}
+$("advice").innerHTML = D.advice.map(a => `<li>${bold(a)}</li>`).join("");
+$("go").addEventListener("click", run);
+$("link").addEventListener("input", linkInfo);
+$("ex").addEventListener("click", () => { $("chat").value = D.example; $("host").value = ""; run(); });
+$("clear").addEventListener("click", () => { $("chat").value = ""; $("host").value = ""; $("link").value = ""; linkInfo(); $("out").innerHTML = ""; $("tech").innerHTML = ""; });
+if ($("link").value.trim()) linkInfo();
+window.ltca = { parse, classify, analyze, parseLink, reliability, verdictOf };
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>

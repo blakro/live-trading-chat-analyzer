@@ -1,0 +1,5 @@
+# Le cœur de ltca n'a aucune dépendance : Python 3.11+ suffit.
+# Options :
+#   pip install -r requirements-collect.txt   # lire un chat YouTube ou TikTok
+#   pip install -r requirements-ml.txt        # zero-shot + Detoxify
+pytest>=8

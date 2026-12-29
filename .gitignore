@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+# Chats réels : ils contiennent des pseudos, ne jamais les publier.
+data/raw/
+chat*.jsonl
+!examples/sample_chat.jsonl
+!examples/sample_chat_sain.jsonl
+out/

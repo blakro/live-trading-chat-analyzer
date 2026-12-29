@@ -1,0 +1,896 @@
+{
+  "title": "Live fictif : analyse sans promotion",
+  "n_messages": 213,
+  "n_authors": 80,
+  "n_emitter_messages": 30,
+  "n_audience_messages": 183,
+  "duration_minutes": 60,
+  "languages": {
+    "fr": 148,
+    "?": 45,
+    "en": 20
+  },
+  "sentiment": {
+    "negatif": 7,
+    "neutre": 175,
+    "positif": 31
+  },
+  "sentiment_audience": {
+    "negatif": 7,
+    "neutre": 145,
+    "positif": 31
+  },
+  "market_bias": {
+    "aucun": 205,
+    "haussier": 8
+  },
+  "labels_emitter": {
+    "promesse_gain_facile": 0,
+    "redirection_groupe_prive": 0,
+    "affiliation_broker_bonus": 0,
+    "vente_signaux_formation": 0,
+    "incitation_copie": 0,
+    "urgence_pression": 0,
+    "question_lien_groupe": 0,
+    "accusation_arnaque": 0,
+    "hostilite_createur": 0,
+    "temoignage_perte": 0,
+    "remerciement_gain": 0,
+    "discussion_trading": 24,
+    "demande_argent_direct": 0
+  },
+  "labels_audience": {
+    "promesse_gain_facile": 0,
+    "redirection_groupe_prive": 0,
+    "affiliation_broker_bonus": 0,
+    "vente_signaux_formation": 0,
+    "incitation_copie": 2,
+    "urgence_pression": 0,
+    "question_lien_groupe": 0,
+    "accusation_arnaque": 0,
+    "hostilite_createur": 2,
+    "temoignage_perte": 6,
+    "remerciement_gain": 30,
+    "discussion_trading": 72,
+    "demande_argent_direct": 0
+  },
+  "commercial_index": 0.0,
+  "audience_alert_index": 3.3,
+  "link_requests": 0,
+  "n_haters": 1,
+  "n_critics": 0,
+  "top_authors": [
+    {
+      "author": "u_68f9cb9d1d",
+      "role": "spectateur",
+      "messages": 3,
+      "hostile": 2,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 2,
+      "toxicity_mean": 0.167,
+      "hostility_score": 1.299,
+      "flag": "hater_potentiel",
+      "first_minute": 40,
+      "last_minute": 53
+    },
+    {
+      "author": "u_60cf61dce5",
+      "role": "spectateur",
+      "messages": 6,
+      "hostile": 0,
+      "scam_accusations": 0,
+      "loss_testimonies": 2,
+      "positive": 3,
+      "negative": 2,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.0,
+      "flag": "",
+      "first_minute": 3,
+      "last_minute": 53
+    },
+    {
+      "author": "u_f242a2cb0e",
+      "role": "spectateur",
+      "messages": 6,
+      "hostile": 0,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 0,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.0,
+      "flag": "",
+      "first_minute": 4,
+      "last_minute": 57
+    },
+    {
+      "author": "u_8f75178fed",
+      "role": "spectateur",
+      "messages": 5,
+      "hostile": 0,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 1,
+      "negative": 0,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.0,
+      "flag": "",
+      "first_minute": 0,
+      "last_minute": 30
+    },
+    {
+      "author": "u_dd12823542",
+      "role": "spectateur",
+      "messages": 4,
+      "hostile": 0,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 1,
+      "negative": 0,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.0,
+      "flag": "",
+      "first_minute": 0,
+      "last_minute": 54
+    },
+    {
+      "author": "u_5489a0d3a9",
+      "role": "spectateur",
+      "messages": 4,
+      "hostile": 0,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 0,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.0,
+      "flag": "",
+      "first_minute": 1,
+      "last_minute": 53
+    },
+    {
+      "author": "u_f6b0fdbb16",
+      "role": "spectateur",
+      "messages": 4,
+      "hostile": 0,
+      "scam_accusations": 0,
+      "loss_testimonies": 1,
+      "positive": 0,
+      "negative": 1,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.0,
+      "flag": "",
+      "first_minute": 3,
+      "last_minute": 55
+    },
+    {
+      "author": "u_def19dc471",
+      "role": "spectateur",
+      "messages": 4,
+      "hostile": 0,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 3,
+      "negative": 0,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.0,
+      "flag": "",
+      "first_minute": 4,
+      "last_minute": 35
+    },
+    {
+      "author": "u_56c8b89ba0",
+      "role": "spectateur",
+      "messages": 4,
+      "hostile": 0,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 1,
+      "negative": 0,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.0,
+      "flag": "",
+      "first_minute": 9,
+      "last_minute": 55
+    },
+    {
+      "author": "u_037806b82e",
+      "role": "spectateur",
+      "messages": 4,
+      "hostile": 0,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 3,
+      "negative": 0,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.0,
+      "flag": "",
+      "first_minute": 19,
+      "last_minute": 48
+    },
+    {
+      "author": "u_7fbfd4bd9d",
+      "role": "spectateur",
+      "messages": 4,
+      "hostile": 0,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 2,
+      "negative": 0,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.0,
+      "flag": "",
+      "first_minute": 28,
+      "last_minute": 45
+    },
+    {
+      "author": "u_930f72ac0e",
+      "role": "spectateur",
+      "messages": 3,
+      "hostile": 0,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 0,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.0,
+      "flag": "",
+      "first_minute": 0,
+      "last_minute": 28
+    },
+    {
+      "author": "u_b542e4e0fe",
+      "role": "spectateur",
+      "messages": 3,
+      "hostile": 0,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 1,
+      "negative": 0,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.0,
+      "flag": "",
+      "first_minute": 0,
+      "last_minute": 27
+    },
+    {
+      "author": "u_2bd54b9501",
+      "role": "spectateur",
+      "messages": 3,
+      "hostile": 0,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 2,
+      "negative": 0,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.0,
+      "flag": "",
+      "first_minute": 1,
+      "last_minute": 56
+    },
+    {
+      "author": "u_09e6dfef26",
+      "role": "spectateur",
+      "messages": 3,
+      "hostile": 0,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 0,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.0,
+      "flag": "",
+      "first_minute": 2,
+      "last_minute": 38
+    }
+  ],
+  "flagged_authors": [
+    {
+      "author": "u_68f9cb9d1d",
+      "role": "spectateur",
+      "messages": 3,
+      "hostile": 2,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 2,
+      "toxicity_mean": 0.167,
+      "hostility_score": 1.299,
+      "flag": "hater_potentiel",
+      "first_minute": 40,
+      "last_minute": 53
+    }
+  ],
+  "timeline": {
+    "bucket_minutes": 5,
+    "starts": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55
+    ],
+    "series": {
+      "trading": [
+        6,
+        10,
+        11,
+        6,
+        6,
+        10,
+        10,
+        7,
+        7,
+        4,
+        9,
+        8
+      ],
+      "commercial": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "positif": [
+        0,
+        0,
+        6,
+        1,
+        1,
+        4,
+        2,
+        4,
+        1,
+        4,
+        3,
+        2
+      ],
+      "critique": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        3,
+        1
+      ],
+      "autre": [
+        32,
+        6,
+        4,
+        4,
+        4,
+        1,
+        7,
+        5,
+        5,
+        2,
+        6,
+        5
+      ]
+    }
+  },
+  "words_overall": [
+    [
+      "structure",
+      14
+    ],
+    [
+      "soir",
+      12
+    ],
+    [
+      "combien",
+      12
+    ],
+    [
+      "risk",
+      10
+    ],
+    [
+      "lecture",
+      10
+    ],
+    [
+      "bonne",
+      10
+    ],
+    [
+      "trade",
+      9
+    ],
+    [
+      "merci",
+      9
+    ],
+    [
+      "still",
+      8
+    ],
+    [
+      "trend",
+      8
+    ],
+    [
+      "bullish",
+      8
+    ],
+    [
+      "bonsoir",
+      7
+    ],
+    [
+      "matin",
+      7
+    ],
+    [
+      "range",
+      7
+    ],
+    [
+      "everyone",
+      6
+    ],
+    [
+      "hmm",
+      6
+    ],
+    [
+      "journal",
+      6
+    ],
+    [
+      "chaque",
+      6
+    ],
+    [
+      "trading",
+      6
+    ],
+    [
+      "reward",
+      6
+    ],
+    [
+      "ratio",
+      6
+    ],
+    [
+      "risque",
+      6
+    ],
+    [
+      "analyse",
+      5
+    ],
+    [
+      "respect",
+      5
+    ],
+    [
+      "quelqu'un",
+      5
+    ]
+  ],
+  "words_by_label": {
+    "incitation_copie": [
+      [
+        "touché",
+        2
+      ],
+      [
+        "tp1",
+        2
+      ],
+      [
+        "merci",
+        2
+      ]
+    ],
+    "hostilite_createur": [
+      [
+        "nul",
+        1
+      ],
+      [
+        "tocard",
+        1
+      ]
+    ],
+    "temoignage_perte": [
+      [
+        "perdu",
+        2
+      ],
+      [
+        "cramé",
+        2
+      ],
+      [
+        "compte",
+        2
+      ],
+      [
+        "trade",
+        1
+      ],
+      [
+        "levier",
+        1
+      ],
+      [
+        "call",
+        1
+      ],
+      [
+        "margin",
+        1
+      ],
+      [
+        "perte",
+        1
+      ]
+    ],
+    "remerciement_gain": [
+      [
+        "merci",
+        9
+      ],
+      [
+        "analyse",
+        5
+      ],
+      [
+        "respect",
+        5
+      ],
+      [
+        "boss",
+        4
+      ],
+      [
+        "bravo",
+        4
+      ],
+      [
+        "soir",
+        4
+      ],
+      [
+        "live",
+        4
+      ],
+      [
+        "meilleur",
+        4
+      ],
+      [
+        "top",
+        3
+      ],
+      [
+        "gestion",
+        2
+      ],
+      [
+        "risque",
+        2
+      ],
+      [
+        "touché",
+        2
+      ],
+      [
+        "tp1",
+        2
+      ],
+      [
+        "analysis",
+        2
+      ],
+      [
+        "thanks",
+        2
+      ],
+      [
+        "great",
+        2
+      ],
+      [
+        "bro",
+        2
+      ]
+    ],
+    "discussion_trading": [
+      [
+        "structure",
+        18
+      ],
+      [
+        "risk",
+        11
+      ],
+      [
+        "liquidité",
+        10
+      ],
+      [
+        "range",
+        10
+      ],
+      [
+        "combien",
+        10
+      ],
+      [
+        "lecture",
+        10
+      ],
+      [
+        "bonne",
+        10
+      ],
+      [
+        "trade",
+        9
+      ],
+      [
+        "still",
+        8
+      ],
+      [
+        "trend",
+        8
+      ],
+      [
+        "bullish",
+        8
+      ],
+      [
+        "risque",
+        8
+      ],
+      [
+        "au-dessus",
+        7
+      ],
+      [
+        "matin",
+        7
+      ],
+      [
+        "reward",
+        7
+      ],
+      [
+        "ratio",
+        7
+      ],
+      [
+        "m15",
+        6
+      ],
+      [
+        "fvg",
+        6
+      ],
+      [
+        "journal",
+        6
+      ],
+      [
+        "soir",
+        6
+      ],
+      [
+        "chaque",
+        6
+      ],
+      [
+        "trading",
+        6
+      ],
+      [
+        "order",
+        4
+      ],
+      [
+        "block",
+        4
+      ],
+      [
+        "dessous",
+        4
+      ]
+    ]
+  },
+  "examples": {
+    "incitation_copie": [
+      {
+        "time": 1001.8,
+        "role": "spectateur",
+        "text": "TP1 touché merci 🙏"
+      },
+      {
+        "time": 3365.6,
+        "role": "spectateur",
+        "text": "TP1 touché merci 🙏"
+      }
+    ],
+    "hostilite_createur": [
+      {
+        "time": 2459.5,
+        "role": "spectateur",
+        "text": "tu es nul"
+      },
+      {
+        "time": 2521.0,
+        "role": "spectateur",
+        "text": "quel tocard"
+      }
+    ],
+    "temoignage_perte": [
+      {
+        "time": 2172.3,
+        "role": "spectateur",
+        "text": "j'ai perdu 200$ sur ce trade"
+      },
+      {
+        "time": 2303.1,
+        "role": "spectateur",
+        "text": "compte cramé encore"
+      },
+      {
+        "time": 3181.1,
+        "role": "spectateur",
+        "text": "j'ai tout perdu avec le levier"
+      },
+      {
+        "time": 3235.2,
+        "role": "spectateur",
+        "text": "margin call 😭"
+      }
+    ],
+    "remerciement_gain": [
+      {
+        "time": 672.9,
+        "role": "spectateur",
+        "text": "top analyse"
+      },
+      {
+        "time": 785.8,
+        "role": "spectateur",
+        "text": "merci pour la gestion du risque"
+      },
+      {
+        "time": 832.8,
+        "role": "spectateur",
+        "text": "respect 💯"
+      },
+      {
+        "time": 884.4,
+        "role": "spectateur",
+        "text": "respect 💯"
+      }
+    ],
+    "discussion_trading": [
+      {
+        "time": 170.6,
+        "role": "hote",
+        "text": "le prix revient sur la zone OTE"
+      },
+      {
+        "time": 215.6,
+        "role": "hote",
+        "text": "la liquidité est prise au-dessus du range"
+      },
+      {
+        "time": 267.4,
+        "role": "hote",
+        "text": "question : où est la liquidité selon vous ?"
+      },
+      {
+        "time": 361.2,
+        "role": "hote",
+        "text": "on a un FVG à combler"
+      }
+    ]
+  },
+  "label_names": {
+    "promesse_gain_facile": "Promesse de gain facile",
+    "redirection_groupe_prive": "Redirection vers un groupe privé",
+    "affiliation_broker_bonus": "Affiliation, broker, bonus",
+    "vente_signaux_formation": "Vente de signaux ou de formation",
+    "incitation_copie": "Incitation à copier une position",
+    "urgence_pression": "Urgence et pression",
+    "question_lien_groupe": "Demande du lien ou du groupe",
+    "accusation_arnaque": "Accusation d'arnaque",
+    "hostilite_createur": "Hostilité envers le créateur",
+    "temoignage_perte": "Témoignage de perte",
+    "remerciement_gain": "Remerciement ou gain annoncé",
+    "discussion_trading": "Discussion de trading",
+    "demande_argent_direct": "Demande d'argent ou de compte"
+  },
+  "label_groups": {
+    "promesse_gain_facile": "commercial",
+    "redirection_groupe_prive": "commercial",
+    "affiliation_broker_bonus": "commercial",
+    "vente_signaux_formation": "commercial",
+    "incitation_copie": "commercial",
+    "urgence_pression": "commercial",
+    "question_lien_groupe": "commercial",
+    "accusation_arnaque": "critique",
+    "hostilite_createur": "critique",
+    "temoignage_perte": "critique",
+    "remerciement_gain": "positif",
+    "discussion_trading": "trading",
+    "demande_argent_direct": "commercial"
+  },
+  "group_names": {
+    "trading": "Discussion de trading",
+    "commercial": "Signaux commerciaux",
+    "positif": "Réactions positives",
+    "critique": "Critiques et hostilité",
+    "autre": "Autre"
+  },
+  "settings": {
+    "hater_min_hostile": 2,
+    "hater_min_ratio": 0.3,
+    "critic_min_accusations": 2
+  },
+  "risk": {
+    "score": 0,
+    "level": "faible",
+    "level_name": "Peu de signaux",
+    "level_text": "Peu de signaux d'alerte dans ce chat. Cela ne prouve pas que tout va bien.",
+    "flags": [],
+    "roles_known": true,
+    "advice": [
+      "**Vérifiez le broker** auprès d'un régulateur (FCA, CySEC, ASIC, AMF) avant tout dépôt.",
+      "**Refusez les bonus de dépôt** tant que vous n'avez pas lu les conditions de retrait.",
+      "**Demandez un historique vérifié** (relevés, Myfxbook), pas des captures d'écran.",
+      "**Ne copiez pas un trade** que vous ne savez pas expliquer, avec son stop.",
+      "**Ne payez rien sous pression.** Une vraie offre peut attendre 24 heures.",
+      "**Ne donnez jamais** vos codes, mots de passe ou accès à votre compte.",
+      "**N'envoyez jamais d'argent** sur un numéro mobile money pour « investir » ou pour « débloquer un retrait »."
+    ],
+    "reliability": {
+      "key": "bonne",
+      "name": "Assez de messages",
+      "text": "150 messages ou plus : le score est assez stable sur ce que vous avez vu, surtout si l'extrait couvre 20 à 30 minutes.",
+      "n_messages": 213
+    },
+    "verdict": {
+      "key": "faible",
+      "color": "vert",
+      "title": "Pas de signe d'alerte",
+      "text": "Nous n'avons rien vu d'inquiétant dans ces messages. Restez prudent quand même."
+    }
+  },
+  "engines": {
+    "classifier": "regles",
+    "toxicity": "regles"
+  }
+}

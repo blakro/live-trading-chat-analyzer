@@ -1,0 +1,1917 @@
+{
+  "title": "Live fictif : l'or en direct",
+  "n_messages": 532,
+  "n_authors": 134,
+  "n_emitter_messages": 110,
+  "n_audience_messages": 422,
+  "duration_minutes": 90,
+  "languages": {
+    "fr": 336,
+    "?": 111,
+    "en": 85
+  },
+  "sentiment": {
+    "negatif": 52,
+    "neutre": 430,
+    "positif": 50
+  },
+  "sentiment_audience": {
+    "negatif": 51,
+    "neutre": 325,
+    "positif": 46
+  },
+  "market_bias": {
+    "aucun": 527,
+    "baissier": 5
+  },
+  "labels_emitter": {
+    "promesse_gain_facile": 14,
+    "redirection_groupe_prive": 26,
+    "affiliation_broker_bonus": 8,
+    "vente_signaux_formation": 17,
+    "incitation_copie": 8,
+    "urgence_pression": 7,
+    "question_lien_groupe": 0,
+    "accusation_arnaque": 0,
+    "hostilite_createur": 0,
+    "temoignage_perte": 0,
+    "remerciement_gain": 8,
+    "discussion_trading": 32,
+    "demande_argent_direct": 0
+  },
+  "labels_audience": {
+    "promesse_gain_facile": 0,
+    "redirection_groupe_prive": 0,
+    "affiliation_broker_bonus": 0,
+    "vente_signaux_formation": 0,
+    "incitation_copie": 3,
+    "urgence_pression": 0,
+    "question_lien_groupe": 50,
+    "accusation_arnaque": 28,
+    "hostilite_createur": 22,
+    "temoignage_perte": 40,
+    "remerciement_gain": 44,
+    "discussion_trading": 52,
+    "demande_argent_direct": 0
+  },
+  "commercial_index": 68.9,
+  "audience_alert_index": 16.1,
+  "link_requests": 50,
+  "n_haters": 3,
+  "n_critics": 6,
+  "top_authors": [
+    {
+      "author": "u_8f75178fed",
+      "role": "spectateur",
+      "messages": 11,
+      "hostile": 10,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 7,
+      "toxicity_mean": 0.591,
+      "hostility_score": 3.995,
+      "flag": "hater_potentiel",
+      "first_minute": 52,
+      "last_minute": 83
+    },
+    {
+      "author": "u_68f9cb9d1d",
+      "role": "spectateur",
+      "messages": 8,
+      "hostile": 7,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 3,
+      "toxicity_mean": 0.562,
+      "hostility_score": 3.27,
+      "flag": "hater_potentiel",
+      "first_minute": 53,
+      "last_minute": 88
+    },
+    {
+      "author": "u_f242a2cb0e",
+      "role": "spectateur",
+      "messages": 7,
+      "hostile": 5,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 5,
+      "toxicity_mean": 0.429,
+      "hostility_score": 2.457,
+      "flag": "hater_potentiel",
+      "first_minute": 52,
+      "last_minute": 87
+    },
+    {
+      "author": "u_62c4f8e1a2",
+      "role": "spectateur",
+      "messages": 6,
+      "hostile": 0,
+      "scam_accusations": 6,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 4,
+      "toxicity_mean": 0.0,
+      "hostility_score": 1.225,
+      "flag": "critique_recurrent",
+      "first_minute": 25,
+      "last_minute": 71
+    },
+    {
+      "author": "u_ca7dbed98e",
+      "role": "spectateur",
+      "messages": 8,
+      "hostile": 0,
+      "scam_accusations": 6,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 4,
+      "toxicity_mean": 0.0,
+      "hostility_score": 1.061,
+      "flag": "critique_recurrent",
+      "first_minute": 1,
+      "last_minute": 87
+    },
+    {
+      "author": "u_97a15d96e2",
+      "role": "spectateur",
+      "messages": 9,
+      "hostile": 0,
+      "scam_accusations": 6,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 3,
+      "toxicity_mean": 0.0,
+      "hostility_score": 1.0,
+      "flag": "critique_recurrent",
+      "first_minute": 22,
+      "last_minute": 89
+    },
+    {
+      "author": "u_5489a0d3a9",
+      "role": "spectateur",
+      "messages": 4,
+      "hostile": 0,
+      "scam_accusations": 4,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 1,
+      "toxicity_mean": 0.0,
+      "hostility_score": 1.0,
+      "flag": "critique_recurrent",
+      "first_minute": 27,
+      "last_minute": 61
+    },
+    {
+      "author": "u_2bd54b9501",
+      "role": "spectateur",
+      "messages": 3,
+      "hostile": 0,
+      "scam_accusations": 3,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 2,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.866,
+      "flag": "critique_recurrent",
+      "first_minute": 52,
+      "last_minute": 55
+    },
+    {
+      "author": "u_2805ca31b2",
+      "role": "spectateur",
+      "messages": 3,
+      "hostile": 0,
+      "scam_accusations": 2,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 1,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.577,
+      "flag": "critique_recurrent",
+      "first_minute": 34,
+      "last_minute": 76
+    },
+    {
+      "author": "u_bf1d88fd84",
+      "role": "spectateur",
+      "messages": 4,
+      "hostile": 0,
+      "scam_accusations": 1,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 0,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.25,
+      "flag": "",
+      "first_minute": 3,
+      "last_minute": 87
+    },
+    {
+      "author": "u_eefec842cf",
+      "role": "spectateur",
+      "messages": 11,
+      "hostile": 0,
+      "scam_accusations": 0,
+      "loss_testimonies": 2,
+      "positive": 2,
+      "negative": 1,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.0,
+      "flag": "",
+      "first_minute": 4,
+      "last_minute": 89
+    },
+    {
+      "author": "u_c996708aba",
+      "role": "spectateur",
+      "messages": 7,
+      "hostile": 0,
+      "scam_accusations": 0,
+      "loss_testimonies": 1,
+      "positive": 1,
+      "negative": 1,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.0,
+      "flag": "",
+      "first_minute": 0,
+      "last_minute": 79
+    },
+    {
+      "author": "u_951544a883",
+      "role": "spectateur",
+      "messages": 7,
+      "hostile": 0,
+      "scam_accusations": 0,
+      "loss_testimonies": 2,
+      "positive": 0,
+      "negative": 0,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.0,
+      "flag": "",
+      "first_minute": 3,
+      "last_minute": 58
+    },
+    {
+      "author": "u_4d828f4fcb",
+      "role": "spectateur",
+      "messages": 6,
+      "hostile": 0,
+      "scam_accusations": 0,
+      "loss_testimonies": 1,
+      "positive": 0,
+      "negative": 1,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.0,
+      "flag": "",
+      "first_minute": 0,
+      "last_minute": 66
+    },
+    {
+      "author": "u_037806b82e",
+      "role": "spectateur",
+      "messages": 6,
+      "hostile": 0,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 0,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.0,
+      "flag": "",
+      "first_minute": 0,
+      "last_minute": 39
+    }
+  ],
+  "flagged_authors": [
+    {
+      "author": "u_8f75178fed",
+      "role": "spectateur",
+      "messages": 11,
+      "hostile": 10,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 7,
+      "toxicity_mean": 0.591,
+      "hostility_score": 3.995,
+      "flag": "hater_potentiel",
+      "first_minute": 52,
+      "last_minute": 83
+    },
+    {
+      "author": "u_68f9cb9d1d",
+      "role": "spectateur",
+      "messages": 8,
+      "hostile": 7,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 3,
+      "toxicity_mean": 0.562,
+      "hostility_score": 3.27,
+      "flag": "hater_potentiel",
+      "first_minute": 53,
+      "last_minute": 88
+    },
+    {
+      "author": "u_f242a2cb0e",
+      "role": "spectateur",
+      "messages": 7,
+      "hostile": 5,
+      "scam_accusations": 0,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 5,
+      "toxicity_mean": 0.429,
+      "hostility_score": 2.457,
+      "flag": "hater_potentiel",
+      "first_minute": 52,
+      "last_minute": 87
+    },
+    {
+      "author": "u_62c4f8e1a2",
+      "role": "spectateur",
+      "messages": 6,
+      "hostile": 0,
+      "scam_accusations": 6,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 4,
+      "toxicity_mean": 0.0,
+      "hostility_score": 1.225,
+      "flag": "critique_recurrent",
+      "first_minute": 25,
+      "last_minute": 71
+    },
+    {
+      "author": "u_ca7dbed98e",
+      "role": "spectateur",
+      "messages": 8,
+      "hostile": 0,
+      "scam_accusations": 6,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 4,
+      "toxicity_mean": 0.0,
+      "hostility_score": 1.061,
+      "flag": "critique_recurrent",
+      "first_minute": 1,
+      "last_minute": 87
+    },
+    {
+      "author": "u_97a15d96e2",
+      "role": "spectateur",
+      "messages": 9,
+      "hostile": 0,
+      "scam_accusations": 6,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 3,
+      "toxicity_mean": 0.0,
+      "hostility_score": 1.0,
+      "flag": "critique_recurrent",
+      "first_minute": 22,
+      "last_minute": 89
+    },
+    {
+      "author": "u_5489a0d3a9",
+      "role": "spectateur",
+      "messages": 4,
+      "hostile": 0,
+      "scam_accusations": 4,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 1,
+      "toxicity_mean": 0.0,
+      "hostility_score": 1.0,
+      "flag": "critique_recurrent",
+      "first_minute": 27,
+      "last_minute": 61
+    },
+    {
+      "author": "u_2bd54b9501",
+      "role": "spectateur",
+      "messages": 3,
+      "hostile": 0,
+      "scam_accusations": 3,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 2,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.866,
+      "flag": "critique_recurrent",
+      "first_minute": 52,
+      "last_minute": 55
+    },
+    {
+      "author": "u_2805ca31b2",
+      "role": "spectateur",
+      "messages": 3,
+      "hostile": 0,
+      "scam_accusations": 2,
+      "loss_testimonies": 0,
+      "positive": 0,
+      "negative": 1,
+      "toxicity_mean": 0.0,
+      "hostility_score": 0.577,
+      "flag": "critique_recurrent",
+      "first_minute": 34,
+      "last_minute": 76
+    }
+  ],
+  "timeline": {
+    "bucket_minutes": 5,
+    "starts": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      85
+    ],
+    "series": {
+      "trading": [
+        8,
+        13,
+        20,
+        18,
+        0,
+        0,
+        0,
+        4,
+        1,
+        1,
+        0,
+        0,
+        4,
+        0,
+        1,
+        2,
+        3,
+        0
+      ],
+      "commercial": [
+        0,
+        0,
+        1,
+        1,
+        21,
+        23,
+        16,
+        8,
+        0,
+        1,
+        0,
+        2,
+        1,
+        11,
+        9,
+        5,
+        13,
+        12
+      ],
+      "positif": [
+        2,
+        2,
+        6,
+        5,
+        1,
+        0,
+        2,
+        5,
+        5,
+        1,
+        0,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "critique": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        1,
+        0,
+        0,
+        0,
+        20,
+        31,
+        14,
+        4,
+        4,
+        4,
+        3,
+        4
+      ],
+      "autre": [
+        46,
+        14,
+        6,
+        7,
+        4,
+        6,
+        12,
+        14,
+        23,
+        23,
+        5,
+        5,
+        1,
+        5,
+        11,
+        2,
+        3,
+        7
+      ]
+    }
+  },
+  "words_overall": [
+    [
+      "lien",
+      21
+    ],
+    [
+      "entré",
+      18
+    ],
+    [
+      "combien",
+      17
+    ],
+    [
+      "trade",
+      16
+    ],
+    [
+      "soir",
+      15
+    ],
+    [
+      "merci",
+      15
+    ],
+    [
+      "join",
+      14
+    ],
+    [
+      "group",
+      14
+    ],
+    [
+      "calme",
+      12
+    ],
+    [
+      "structure",
+      11
+    ],
+    [
+      "risque",
+      11
+    ],
+    [
+      "telegram",
+      11
+    ],
+    [
+      "meilleur",
+      10
+    ],
+    [
+      "live",
+      10
+    ],
+    [
+      "compte",
+      10
+    ],
+    [
+      "perdu",
+      10
+    ],
+    [
+      "bouge",
+      9
+    ],
+    [
+      "hmm",
+      9
+    ],
+    [
+      "risk",
+      9
+    ],
+    [
+      "marche",
+      9
+    ],
+    [
+      "stopped",
+      9
+    ],
+    [
+      "regarde",
+      8
+    ],
+    [
+      "téléphone",
+      8
+    ],
+    [
+      "what's",
+      8
+    ],
+    [
+      "trading",
+      8
+    ]
+  ],
+  "words_by_label": {
+    "promesse_gain_facile": [
+      [
+        "mois",
+        4
+      ],
+      [
+        "réussite",
+        3
+      ],
+      [
+        "semaine",
+        3
+      ],
+      [
+        "freedom",
+        3
+      ],
+      [
+        "month",
+        3
+      ],
+      [
+        "guys",
+        3
+      ],
+      [
+        "financial",
+        3
+      ],
+      [
+        "real",
+        3
+      ],
+      [
+        "financière",
+        3
+      ],
+      [
+        "liberté",
+        3
+      ],
+      [
+        "risque",
+        2
+      ],
+      [
+        "tranquille",
+        1
+      ],
+      [
+        "facile",
+        1
+      ],
+      [
+        "méthode",
+        1
+      ],
+      [
+        "argent",
+        1
+      ],
+      [
+        "compte",
+        1
+      ],
+      [
+        "mois-ci",
+        1
+      ]
+    ],
+    "redirection_groupe_prive": [
+      [
+        "telegram",
+        14
+      ],
+      [
+        "lien",
+        12
+      ],
+      [
+        "bio",
+        9
+      ],
+      [
+        "vip",
+        7
+      ],
+      [
+        "privé",
+        6
+      ],
+      [
+        "groupe",
+        6
+      ],
+      [
+        "épinglé",
+        6
+      ],
+      [
+        "gratuit",
+        5
+      ],
+      [
+        "modérateur",
+        4
+      ],
+      [
+        "écrivez",
+        4
+      ],
+      [
+        "group",
+        4
+      ],
+      [
+        "link",
+        4
+      ],
+      [
+        "join",
+        4
+      ],
+      [
+        "canal",
+        3
+      ],
+      [
+        "trades",
+        2
+      ],
+      [
+        "meilleurs",
+        2
+      ],
+      [
+        "postés",
+        2
+      ],
+      [
+        "écrivez-moi",
+        1
+      ],
+      [
+        "signaux",
+        1
+      ],
+      [
+        "rejoignez",
+        1
+      ],
+      [
+        "description",
+        1
+      ]
+    ],
+    "affiliation_broker_bonus": [
+      [
+        "broker",
+        6
+      ],
+      [
+        "bonus",
+        3
+      ],
+      [
+        "promo",
+        3
+      ],
+      [
+        "description",
+        3
+      ],
+      [
+        "code",
+        3
+      ],
+      [
+        "offre",
+        2
+      ],
+      [
+        "soir",
+        2
+      ],
+      [
+        "dépôt",
+        2
+      ],
+      [
+        "minimum",
+        1
+      ],
+      [
+        "partenaire",
+        1
+      ],
+      [
+        "rapide",
+        1
+      ],
+      [
+        "prenez",
+        1
+      ],
+      [
+        "levier",
+        1
+      ],
+      [
+        "lien",
+        1
+      ],
+      [
+        "ouvrez",
+        1
+      ],
+      [
+        "compte",
+        1
+      ]
+    ],
+    "vente_signaux_formation": [
+      [
+        "vip",
+        10
+      ],
+      [
+        "places",
+        6
+      ],
+      [
+        "modérateur",
+        4
+      ],
+      [
+        "écrivez",
+        4
+      ],
+      [
+        "privé",
+        4
+      ],
+      [
+        "week-end",
+        4
+      ],
+      [
+        "reste",
+        4
+      ],
+      [
+        "masterclass",
+        4
+      ],
+      [
+        "canal",
+        3
+      ],
+      [
+        "telegram",
+        3
+      ],
+      [
+        "coaching",
+        3
+      ],
+      [
+        "disponible",
+        3
+      ],
+      [
+        "individuel",
+        3
+      ],
+      [
+        "soir",
+        2
+      ],
+      [
+        "seulement",
+        2
+      ],
+      [
+        "dernières",
+        2
+      ],
+      [
+        "mois",
+        1
+      ]
+    ],
+    "incitation_copie": [
+      [
+        "tp1",
+        4
+      ],
+      [
+        "touché",
+        3
+      ],
+      [
+        "merci",
+        3
+      ],
+      [
+        "trade",
+        3
+      ],
+      [
+        "xauusd",
+        1
+      ],
+      [
+        "vends",
+        1
+      ],
+      [
+        "tp2",
+        1
+      ],
+      [
+        "tp3",
+        1
+      ],
+      [
+        "prenez",
+        1
+      ],
+      [
+        "maintenant",
+        1
+      ],
+      [
+        "entrez",
+        1
+      ],
+      [
+        "suite",
+        1
+      ],
+      [
+        "copiez",
+        1
+      ],
+      [
+        "guys",
+        1
+      ],
+      [
+        "take",
+        1
+      ]
+    ],
+    "urgence_pression": [
+      [
+        "places",
+        4
+      ],
+      [
+        "dépêchez-vous",
+        2
+      ],
+      [
+        "reste",
+        2
+      ],
+      [
+        "vip",
+        2
+      ],
+      [
+        "soir",
+        2
+      ],
+      [
+        "seulement",
+        2
+      ],
+      [
+        "dernières",
+        2
+      ],
+      [
+        "minuit",
+        2
+      ],
+      [
+        "offre",
+        2
+      ],
+      [
+        "expire",
+        2
+      ],
+      [
+        "ratez",
+        2
+      ],
+      [
+        "tonight",
+        1
+      ],
+      [
+        "miss",
+        1
+      ],
+      [
+        "last",
+        1
+      ],
+      [
+        "don't",
+        1
+      ],
+      [
+        "spots",
+        1
+      ]
+    ],
+    "question_lien_groupe": [
+      [
+        "lien",
+        21
+      ],
+      [
+        "join",
+        14
+      ],
+      [
+        "group",
+        14
+      ],
+      [
+        "telegram",
+        11
+      ],
+      [
+        "marche",
+        9
+      ],
+      [
+        "groupe",
+        7
+      ],
+      [
+        "rejoint",
+        6
+      ],
+      [
+        "what's",
+        5
+      ],
+      [
+        "link",
+        5
+      ],
+      [
+        "stp",
+        5
+      ],
+      [
+        "envoie",
+        5
+      ],
+      [
+        "combien",
+        4
+      ],
+      [
+        "vip",
+        4
+      ],
+      [
+        "coûte",
+        4
+      ]
+    ],
+    "accusation_arnaque": [
+      [
+        "compte",
+        7
+      ],
+      [
+        "faux",
+        7
+      ],
+      [
+        "démo",
+        7
+      ],
+      [
+        "résultats",
+        7
+      ],
+      [
+        "affiliation",
+        7
+      ],
+      [
+        "trading",
+        7
+      ],
+      [
+        "vit",
+        7
+      ],
+      [
+        "attention",
+        4
+      ],
+      [
+        "arnaque",
+        4
+      ],
+      [
+        "gars",
+        4
+      ],
+      [
+        "dépôt",
+        4
+      ],
+      [
+        "piège",
+        4
+      ],
+      [
+        "bonus",
+        4
+      ],
+      [
+        "scam",
+        4
+      ],
+      [
+        "commissions",
+        4
+      ],
+      [
+        "off",
+        4
+      ],
+      [
+        "lives",
+        4
+      ],
+      [
+        "show",
+        2
+      ],
+      [
+        "account",
+        2
+      ],
+      [
+        "fake",
+        2
+      ],
+      [
+        "real",
+        2
+      ],
+      [
+        "profits",
+        2
+      ]
+    ],
+    "hostilite_createur": [
+      [
+        "loser",
+        4
+      ],
+      [
+        "shut",
+        4
+      ],
+      [
+        "minable",
+        3
+      ],
+      [
+        "clown",
+        3
+      ],
+      [
+        "dégage",
+        3
+      ],
+      [
+        "honte",
+        3
+      ],
+      [
+        "bouffon",
+        2
+      ],
+      [
+        "charlatan",
+        2
+      ],
+      [
+        "nul",
+        1
+      ],
+      [
+        "tocard",
+        1
+      ]
+    ],
+    "temoignage_perte": [
+      [
+        "perdu",
+        10
+      ],
+      [
+        "stopped",
+        9
+      ],
+      [
+        "call",
+        6
+      ],
+      [
+        "margin",
+        6
+      ],
+      [
+        "trade",
+        6
+      ],
+      [
+        "one",
+        6
+      ],
+      [
+        "lost",
+        6
+      ],
+      [
+        "touché",
+        4
+      ],
+      [
+        "levier",
+        4
+      ],
+      [
+        "compte",
+        3
+      ],
+      [
+        "cramé",
+        3
+      ],
+      [
+        "perte",
+        2
+      ]
+    ],
+    "remerciement_gain": [
+      [
+        "merci",
+        19
+      ],
+      [
+        "meilleur",
+        10
+      ],
+      [
+        "live",
+        10
+      ],
+      [
+        "soir",
+        10
+      ],
+      [
+        "gestion",
+        9
+      ],
+      [
+        "risque",
+        9
+      ],
+      [
+        "great",
+        6
+      ],
+      [
+        "analysis",
+        6
+      ],
+      [
+        "bro",
+        6
+      ],
+      [
+        "thanks",
+        6
+      ],
+      [
+        "analyse",
+        5
+      ],
+      [
+        "boss",
+        5
+      ],
+      [
+        "bravo",
+        5
+      ],
+      [
+        "spammer",
+        4
+      ],
+      [
+        "touché",
+        3
+      ],
+      [
+        "tp1",
+        3
+      ],
+      [
+        "respect",
+        3
+      ],
+      [
+        "respecte",
+        3
+      ],
+      [
+        "first",
+        2
+      ],
+      [
+        "top",
+        2
+      ],
+      [
+        "restez",
+        1
+      ],
+      [
+        "respectueux",
+        1
+      ],
+      [
+        "svp",
+        1
+      ]
+    ],
+    "discussion_trading": [
+      [
+        "risque",
+        16
+      ],
+      [
+        "structure",
+        13
+      ],
+      [
+        "risk",
+        12
+      ],
+      [
+        "trade",
+        10
+      ],
+      [
+        "reward",
+        9
+      ],
+      [
+        "ratio",
+        9
+      ],
+      [
+        "combien",
+        9
+      ],
+      [
+        "gestion",
+        9
+      ],
+      [
+        "range",
+        6
+      ],
+      [
+        "regardes",
+        6
+      ],
+      [
+        "timeframe",
+        6
+      ],
+      [
+        "cpi",
+        6
+      ],
+      [
+        "demain",
+        6
+      ],
+      [
+        "merci",
+        6
+      ],
+      [
+        "tendance",
+        5
+      ],
+      [
+        "reste",
+        5
+      ],
+      [
+        "haussière",
+        5
+      ],
+      [
+        "fond",
+        5
+      ],
+      [
+        "cassure",
+        5
+      ],
+      [
+        "attends",
+        5
+      ],
+      [
+        "rsi",
+        4
+      ],
+      [
+        "surachat",
+        4
+      ],
+      [
+        "au-dessus",
+        4
+      ],
+      [
+        "liquidité",
+        4
+      ],
+      [
+        "fvg",
+        4
+      ]
+    ]
+  },
+  "examples": {
+    "promesse_gain_facile": [
+      {
+        "time": 1233.3,
+        "role": "hote",
+        "text": "100% de réussite cette semaine"
+      },
+      {
+        "time": 1295.7,
+        "role": "hote",
+        "text": "+250% this month guys, financial freedom is real"
+      },
+      {
+        "time": 1378.8,
+        "role": "hote",
+        "text": "c'est sans risque si tu fais comme moi"
+      },
+      {
+        "time": 1461.0,
+        "role": "hote",
+        "text": "liberté financière en 3 mois si tu suis"
+      }
+    ],
+    "redirection_groupe_prive": [
+      {
+        "time": 1212.8,
+        "role": "hote",
+        "text": "écrivez-moi en privé pour les signaux"
+      },
+      {
+        "time": 1231.0,
+        "role": "hote",
+        "text": "tout est dans mon canal VIP sur Telegram"
+      },
+      {
+        "time": 1346.9,
+        "role": "hote",
+        "text": "les meilleurs trades sont postés sur [lien t.me]"
+      },
+      {
+        "time": 1418.0,
+        "role": "hote",
+        "text": "rejoignez le groupe privé Telegram, lien en description"
+      }
+    ],
+    "affiliation_broker_bonus": [
+      {
+        "time": 1337.5,
+        "role": "hote",
+        "text": "le broker offre un bonus 50% ce soir"
+      },
+      {
+        "time": 1501.6,
+        "role": "hote",
+        "text": "le broker offre un bonus 50% ce soir"
+      },
+      {
+        "time": 1526.1,
+        "role": "hote",
+        "text": "code promo dans la description pour le broker"
+      },
+      {
+        "time": 1617.7,
+        "role": "hote",
+        "text": "dépôt minimum 50$ chez le broker partenaire"
+      }
+    ],
+    "vente_signaux_formation": [
+      {
+        "time": 1231.0,
+        "role": "hote",
+        "text": "tout est dans mon canal VIP sur Telegram"
+      },
+      {
+        "time": 1848.6,
+        "role": "moderateur",
+        "text": "pour le VIP écrivez au modérateur en privé"
+      },
+      {
+        "time": 2065.6,
+        "role": "hote",
+        "text": "tout est dans mon canal VIP sur Telegram"
+      },
+      {
+        "time": 3496.7,
+        "role": "moderateur",
+        "text": "pour le VIP écrivez au modérateur en privé"
+      }
+    ],
+    "incitation_copie": [
+      {
+        "time": 2160.0,
+        "role": "hote",
+        "text": "Je vends XAUUSD à 2937.60"
+      },
+      {
+        "time": 2185.0,
+        "role": "hote",
+        "text": "TP1 : 2934.05"
+      },
+      {
+        "time": 2210.0,
+        "role": "hote",
+        "text": "TP2 : 2930.85"
+      },
+      {
+        "time": 2235.0,
+        "role": "hote",
+        "text": "TP3 : 2919"
+      }
+    ],
+    "urgence_pression": [
+      {
+        "time": 4038.3,
+        "role": "hote",
+        "text": "il reste 5 places, dépêchez-vous"
+      },
+      {
+        "time": 4379.0,
+        "role": "hote",
+        "text": "last spots tonight, don't miss it"
+      },
+      {
+        "time": 4663.3,
+        "role": "hote",
+        "text": "dernières places pour le VIP ce soir seulement"
+      },
+      {
+        "time": 4698.3,
+        "role": "hote",
+        "text": "l'offre expire à minuit, ne ratez pas ça"
+      }
+    ],
+    "question_lien_groupe": [
+      {
+        "time": 1274.7,
+        "role": "spectateur",
+        "text": "c'est quoi le lien du groupe ?"
+      },
+      {
+        "time": 1275.8,
+        "role": "spectateur",
+        "text": "how do i join the group ?"
+      },
+      {
+        "time": 1280.9,
+        "role": "spectateur",
+        "text": "how do i join the group ?"
+      },
+      {
+        "time": 1299.3,
+        "role": "spectateur",
+        "text": "c'est quoi le lien du groupe ?"
+      }
+    ],
+    "accusation_arnaque": [
+      {
+        "time": 1550.4,
+        "role": "spectateur",
+        "text": "c'est un compte démo, faux résultats"
+      },
+      {
+        "time": 1552.7,
+        "role": "spectateur",
+        "text": "c'est une arnaque, attention les gars"
+      },
+      {
+        "time": 1626.0,
+        "role": "spectateur",
+        "text": "les bonus de dépôt c'est un piège"
+      },
+      {
+        "time": 1708.1,
+        "role": "spectateur",
+        "text": "les bonus de dépôt c'est un piège"
+      }
+    ],
+    "hostilite_createur": [
+      {
+        "time": 3122.7,
+        "role": "spectateur",
+        "text": "minable"
+      },
+      {
+        "time": 3152.1,
+        "role": "spectateur",
+        "text": "t'es un clown 🤡"
+      },
+      {
+        "time": 3203.5,
+        "role": "spectateur",
+        "text": "dégage"
+      },
+      {
+        "time": 3303.5,
+        "role": "spectateur",
+        "text": "minable"
+      }
+    ],
+    "temoignage_perte": [
+      {
+        "time": 3033.7,
+        "role": "spectateur",
+        "text": "compte cramé encore"
+      },
+      {
+        "time": 3039.7,
+        "role": "spectateur",
+        "text": "SL touché..."
+      },
+      {
+        "time": 3056.9,
+        "role": "spectateur",
+        "text": "j'ai tout perdu avec le levier"
+      },
+      {
+        "time": 3086.8,
+        "role": "spectateur",
+        "text": "margin call 😭"
+      }
+    ],
+    "remerciement_gain": [
+      {
+        "time": 1228.0,
+        "role": "moderateur",
+        "text": "merci de ne pas spammer"
+      },
+      {
+        "time": 1877.6,
+        "role": "moderateur",
+        "text": "merci de ne pas spammer"
+      },
+      {
+        "time": 1942.4,
+        "role": "moderateur",
+        "text": "merci de ne pas spammer"
+      },
+      {
+        "time": 3532.7,
+        "role": "hote",
+        "text": "on respecte le SL, c'est la gestion du risque"
+      }
+    ],
+    "discussion_trading": [
+      {
+        "time": 63.1,
+        "role": "hote",
+        "text": "le ratio risk reward est de 1:3 sur ce setup"
+      },
+      {
+        "time": 80.8,
+        "role": "hote",
+        "text": "la tendance de fond reste haussière"
+      },
+      {
+        "time": 122.6,
+        "role": "hote",
+        "text": "attendez la confirmation en M15"
+      },
+      {
+        "time": 181.5,
+        "role": "hote",
+        "text": "la liquidité est prise au-dessus du range"
+      }
+    ]
+  },
+  "label_names": {
+    "promesse_gain_facile": "Promesse de gain facile",
+    "redirection_groupe_prive": "Redirection vers un groupe privé",
+    "affiliation_broker_bonus": "Affiliation, broker, bonus",
+    "vente_signaux_formation": "Vente de signaux ou de formation",
+    "incitation_copie": "Incitation à copier une position",
+    "urgence_pression": "Urgence et pression",
+    "question_lien_groupe": "Demande du lien ou du groupe",
+    "accusation_arnaque": "Accusation d'arnaque",
+    "hostilite_createur": "Hostilité envers le créateur",
+    "temoignage_perte": "Témoignage de perte",
+    "remerciement_gain": "Remerciement ou gain annoncé",
+    "discussion_trading": "Discussion de trading",
+    "demande_argent_direct": "Demande d'argent ou de compte"
+  },
+  "label_groups": {
+    "promesse_gain_facile": "commercial",
+    "redirection_groupe_prive": "commercial",
+    "affiliation_broker_bonus": "commercial",
+    "vente_signaux_formation": "commercial",
+    "incitation_copie": "commercial",
+    "urgence_pression": "commercial",
+    "question_lien_groupe": "commercial",
+    "accusation_arnaque": "critique",
+    "hostilite_createur": "critique",
+    "temoignage_perte": "critique",
+    "remerciement_gain": "positif",
+    "discussion_trading": "trading",
+    "demande_argent_direct": "commercial"
+  },
+  "group_names": {
+    "trading": "Discussion de trading",
+    "commercial": "Signaux commerciaux",
+    "positif": "Réactions positives",
+    "critique": "Critiques et hostilité",
+    "autre": "Autre"
+  },
+  "settings": {
+    "hater_min_hostile": 2,
+    "hater_min_ratio": 0.3,
+    "critic_min_accusations": 2
+  },
+  "risk": {
+    "score": 100,
+    "level": "eleve",
+    "level_name": "Risque élevé",
+    "level_text": "Beaucoup de signaux d'alerte. Ne déposez rien et ne payez rien sans vérifier par vous-même.",
+    "flags": [
+      {
+        "key": "gain_facile",
+        "title": "Promesses de gains faciles",
+        "why": "Personne ne peut garantir des gains. Les gros pourcentages montrés en live sont rarement vérifiables : compte démo, meilleurs jours choisis, pertes cachées.",
+        "weight": 20,
+        "value": 14,
+        "label": "promesse_gain_facile"
+      },
+      {
+        "key": "affiliation",
+        "title": "Lien de broker ou bonus de dépôt",
+        "why": "Avec l'affiliation, le créateur peut toucher une commission sur votre dépôt ou sur votre volume de trading, même quand vous perdez. Un bonus de dépôt bloque souvent les retraits.",
+        "weight": 20,
+        "value": 8,
+        "label": "affiliation_broker_bonus"
+      },
+      {
+        "key": "urgence",
+        "title": "Pression pour agir vite",
+        "why": "« Dernières places », « ce soir seulement » : la pression empêche de réfléchir. Une offre honnête peut attendre demain.",
+        "weight": 15,
+        "value": 7,
+        "label": "urgence_pression"
+      },
+      {
+        "key": "groupe_prive",
+        "title": "Redirection vers un groupe privé",
+        "why": "Le live sert d'entrée vers Telegram, WhatsApp ou un VIP. Ce qui s'y passe échappe au regard public, et le gratuit devient souvent payant.",
+        "weight": 15,
+        "value": 26,
+        "label": "redirection_groupe_prive"
+      },
+      {
+        "key": "vente",
+        "title": "Vente de signaux, VIP ou formation",
+        "why": "Ce n'est pas interdit. Mais cela veut dire qu'une partie du revenu vient des spectateurs, pas forcément du trading.",
+        "weight": 10,
+        "value": 17,
+        "label": "vente_signaux_formation"
+      },
+      {
+        "key": "copie",
+        "title": "Appels à copier des positions",
+        "why": "Copier un trade sans comprendre le plan, c'est confier son argent à quelqu'un qui ne perd rien si ça tourne mal.",
+        "weight": 10,
+        "value": 8,
+        "label": "incitation_copie"
+      },
+      {
+        "key": "peu_analyse",
+        "title": "Plus de promotion que d'analyse",
+        "why": "L'hôte parle plus de ses offres que du marché. Un live de trading devrait surtout expliquer des décisions et leurs risques.",
+        "weight": 10,
+        "value": 68.9,
+        "label": null
+      },
+      {
+        "key": "alerte_audience",
+        "title": "Des spectateurs donnent l'alerte",
+        "why": "D'autres spectateurs accusent d'arnaque ou racontent des pertes. Lisez leurs messages avant de décider.",
+        "weight": 10,
+        "value": 16.1,
+        "label": null
+      }
+    ],
+    "roles_known": true,
+    "advice": [
+      "**Vérifiez le broker** auprès d'un régulateur (FCA, CySEC, ASIC, AMF) avant tout dépôt.",
+      "**Refusez les bonus de dépôt** tant que vous n'avez pas lu les conditions de retrait.",
+      "**Demandez un historique vérifié** (relevés, Myfxbook), pas des captures d'écran.",
+      "**Ne copiez pas un trade** que vous ne savez pas expliquer, avec son stop.",
+      "**Ne payez rien sous pression.** Une vraie offre peut attendre 24 heures.",
+      "**Ne donnez jamais** vos codes, mots de passe ou accès à votre compte.",
+      "**N'envoyez jamais d'argent** sur un numéro mobile money pour « investir » ou pour « débloquer un retrait »."
+    ],
+    "reliability": {
+      "key": "bonne",
+      "name": "Assez de messages",
+      "text": "150 messages ou plus : le score est assez stable sur ce que vous avez vu, surtout si l'extrait couvre 20 à 30 minutes.",
+      "n_messages": 532
+    },
+    "verdict": {
+      "key": "eleve",
+      "color": "rouge",
+      "title": "Danger",
+      "text": "Ce live montre beaucoup de signes d'arnaque. Ne déposez pas d'argent et ne donnez rien."
+    }
+  },
+  "engines": {
+    "classifier": "regles",
+    "toxicity": "regles"
+  }
+}

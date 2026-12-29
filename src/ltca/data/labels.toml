@@ -1,0 +1,231 @@
+# Taxonomie des catégories / Label taxonomy
+#
+# Inspirée de la grille de lecture de la vidéo « J'ai enquêté sur les LIVES de
+# Trading (C'est pire que ce que tu crois) » (Benjamin Deleuze - Trading,
+# 27/12/2026) : promesse d'argent facile, envers du décor (groupes privés),
+# combien leur rapportez-vous (affiliation, commissions, bonus de dépôt),
+# comment ils vous manipulent (copie de positions, urgence).
+#
+# Chaque catégorie :
+#   name_fr / name_en : libellés affichés
+#   group             : famille utilisée pour les couleurs et les scores
+#                       (commercial, trading, positif, critique, autre)
+#   side              : qui l'émet le plus souvent (hote, audience, tous)
+#   description_fr/en : phrase utilisée par le classifieur zero-shot
+#   patterns          : expressions régulières, appliquées au texte en
+#                       minuscules et SANS accents (é -> e). FR et EN mélangés.
+#
+# Les motifs sont volontairement prudents : ils produisent des SIGNAUX à
+# vérifier à la main, jamais des verdicts.
+
+[labels.promesse_gain_facile]
+name_fr = "Promesse de gain facile"
+name_en = "Easy-money promise"
+group = "commercial"
+side = "hote"
+description_fr = "promesse d'argent facile ou de performances exceptionnelles"
+description_en = "promise of easy money or exceptional performance"
+patterns = [
+  'argent facile', 'gagner? (de l.)?argent (facilement|vite|rapidement)',
+  'liberte financiere', 'vivre (du|de son) trading', 'quitter? (ton|votre|mon) (job|travail|boulot)',
+  '\+\s?\d{2,4}\s?%', '\d{2,4}\s?% (par|ce|cette) (mois|semaine|jour)', 'x\s?(10|20|50|100) (ton|votre) (compte|capital)',
+  '100\s?% (de )?(win|reussite|gagnant)', 'winrate', 'sans (aucun )?risque', 'jamais (de )?perte',
+  'easy money', 'financial freedom', 'quit (your|my) job', 'passive income', 'revenus? passifs?',
+  'garanti', 'guaranteed', 'never lose', 'risk.?free', '\d+k? (par|per|a|/) ?(mois|month|jour|day)',
+  # Afrique de l'Ouest et francophonie
+  'investi(s|r|ssez) \d[\d .]*\s?(k|mille|000)?\s?(f|fcfa|cfa|xof)?.{0,25}(gagne|recoi|recupere|retire)', 'double[rz]? (ton|votre|son) (argent|capital|investissement)', 'multiplie[rz]? (ton|votre) argent', 'invest \d+k?.{0,20}(get|earn|receive)', 'double your money', 'retour garanti', 'gains? garantis?', 'profit (journalier|quotidien) de', 'daily profit of', 'tu (vas|va) devenir riche', 'devenir millionnaire', '\d[\d .]*\s?(f|fcfa|cfa) par (jour|semaine)',
+]
+
+[labels.redirection_groupe_prive]
+name_fr = "Redirection vers un groupe privé"
+name_en = "Private group redirection"
+group = "commercial"
+side = "hote"
+description_fr = "invitation à rejoindre un groupe privé Telegram, WhatsApp ou Discord"
+description_en = "invitation to join a private Telegram, WhatsApp or Discord group"
+patterns = [
+  'telegram', 't\.me', 'whats?app', 'discord', 'groupe (prive|vip|gratuit)', 'canal (prive|vip)',
+  'lien (en|dans la) (bio|description)', 'link in (bio|description)', 'rejoin(s|dre|ez) (le|mon|notre) (groupe|canal)',
+  'join (my|our|the) (group|channel)', '\bdm\b', 'en (mp|prive)', 'ecri(s|vez)[- ]moi', 'contacte[rz]?[- ]moi',
+  # Afrique de l'Ouest et francophonie
+  '(mon|le) (numero|num) (whatsapp|wa)', 'ecri(s|vez)[- ]moi (sur|en) (whatsapp|telegram|inbox|ib)', '\binbox\b', '\bib\b', 'viens en (ib|inbox|prive)', 'whatsapp ?:? ?\+?\d', '\+22[0-9] ?\d{2}', '\+23[0-9] ?\d{2}', 'lien (dans|en) (mon )?(profil|statut)',
+]
+
+[labels.affiliation_broker_bonus]
+name_fr = "Affiliation, broker, bonus"
+name_en = "Broker affiliation, bonus"
+group = "commercial"
+side = "hote"
+description_fr = "incitation à ouvrir un compte chez un courtier, code promo ou bonus de dépôt"
+description_en = "push to open a broker account, promo code or deposit bonus"
+patterns = [
+  'bonus (de |on )?(depot|deposit)', 'deposit bonus', 'bonus \d+\s?%', 'code promo', 'promo code',
+  'mon lien', 'my link', 'lien d.affiliation', 'affiliate', 'parrainage', 'referral',
+  'ouvr(e|ez|ir) (un|ton|votre) compte', 'open (an|your) account', 'depose[rz]? (au moins|minimum)', 'deposit (at least|minimum)',
+  'depot minimum', 'minimum deposit', '\bbroker\b', '\bcourtier\b', 'levier 1\s?:\s?\d{3,4}', 'leverage 1\s?:\s?\d{3,4}',
+]
+
+[labels.vente_signaux_formation]
+name_fr = "Vente de signaux ou de formation"
+name_en = "Selling signals or courses"
+group = "commercial"
+side = "hote"
+description_fr = "vente d'abonnement VIP, de signaux, de formation ou de coaching"
+description_en = "selling a VIP subscription, signals, a course or coaching"
+patterns = [
+  '\bvip\b', 'abonnement', 'subscription', 'formation', 'masterclass', '\bcoaching\b', '\bmentor(at|ship)?\b',
+  'signaux (payants|premium|vip)', 'premium signals?', 'paid signals?', '\bcourse\b', 'acces (a vie|illimite)', 'lifetime access',
+  '\d+\s?(€|\$|euros?|dollars?|fcfa|cfa) (par|le|per|a|/) ?(mois|month)',
+  # Afrique de l'Ouest et francophonie
+  '\d[\d .]*\s?(f|fcfa|cfa|xof) (le|la|pour|par) (vip|formation|mois|acces|groupe)', 'formation (a|pour) \d', 'robot de trading', 'trading bot', '\bea\b (rentable|gagnant)', 'indicateur (secret|magique|gagnant)',
+]
+
+[labels.incitation_copie]
+name_fr = "Incitation à copier une position"
+name_en = "Copy-trade push"
+group = "commercial"
+side = "hote"
+description_fr = "appel à copier une position avec entrée, take profit et stop loss"
+description_en = "call to copy a position with entry, take profit and stop loss"
+patterns = [
+  '\btp ?[1-3]\b', '\bsl\b ?:? ?\d', 'stop ?loss ?:? ?\d', 'take ?profit ?:? ?\d',
+  'je (vends|achete) (xau|gold|l.or|btc|nas|us30|eur)', 'i.?m (selling|buying) (xau|gold|btc|nas|us30|eur)',
+  'pren(ez|ds) (le|ce) trade', 'take (this|the) trade', 'copie[rz]? (le|mon|ce) trade', 'copy (my|this|the) trade',
+  'entre[rz]? (maintenant|tout de suite)', 'enter now', 'entree ?: ?\d', 'entry ?: ?\d', 'suive[rz]?[- ]moi sur ce trade',
+]
+
+[labels.urgence_pression]
+name_fr = "Urgence et pression"
+name_en = "Urgency and pressure"
+group = "commercial"
+side = "hote"
+description_fr = "pression pour agir vite, places limitées ou offre qui expire"
+description_en = "pressure to act fast, limited spots or an expiring offer"
+patterns = [
+  'dernieres? places?', 'last (spots?|places?|chance)', 'places? limitees?', 'limited (spots?|places?|offer)',
+  'ce soir (seulement|uniquement)', 'tonight only', 'offre (expire|limitee)', 'avant minuit', 'before midnight',
+  'ne (ratez|rate) pas', "don.?t miss", 'maintenant ou jamais', 'now or never', 'depeche[zs]?[- ]?(toi|vous)?', 'hurry',
+  'il (ne )?reste (que )?\d+ places?', 'only \d+ (spots?|places?) left',
+]
+
+[labels.question_lien_groupe]
+name_fr = "Demande du lien ou du groupe"
+name_en = "Asking for the link or group"
+group = "commercial"
+side = "audience"
+description_fr = "un spectateur demande le lien, le groupe ou comment rejoindre"
+description_en = "a viewer asks for the link, the group or how to join"
+patterns = [
+  '(le|ton|votre) lien\b.*\?', 'link\b.*\?', 'comment (on )?(rejoin|integr|entr)', 'how (to|do i|can i) join',
+  "(c.?est|c est) quoi le (groupe|telegram|lien)", "what.?s the (group|telegram|link)", 'envoie[rz]? (le|moi le) lien',
+  'send (me )?the link', 'combien (coute|pour) (le|la) (vip|formation|groupe)', 'how much (is|for) (the )?(vip|course|group)',
+]
+
+[labels.accusation_arnaque]
+name_fr = "Accusation d'arnaque"
+name_en = "Scam accusation"
+group = "critique"
+side = "audience"
+description_fr = "un spectateur accuse le créateur d'arnaque ou de mensonge"
+description_en = "a viewer accuses the creator of a scam or of lying"
+patterns = [
+  'arnaque', 'arnaqueur', 'escro(c|querie)', '\bscam(mer)?\b', '\bfraud', 'menteur', 'mensonge', '\bliar\b', '\blies?\b',
+  'voleur', 'thief', '\bpiege\b', '\btrap\b', 'ponzi', 'pyramid', 'fake (trade|account|profit|results?)', 'compte demo', 'demo account',
+  'faux (trades?|resultats?|gains?|compte)', 'il vit de (l.)?affiliation', 'lives? (off|from) (affiliate|commissions?)',
+  'il gagne (sur|grace a) (nos|vos) pertes', 'profits? from (our|your) loss', 'jamais (montre|vu) (son|ses) (historique|resultats|myfxbook)',
+  # Afrique de l'Ouest et francophonie
+  'il (m.a|nous a) (vole|arnaque|bloque)', 'il ne repond plus', 'bloque (apres|quand) (le|mon) (paiement|depot)', 'il a disparu', 'faux trader', 'brouteur', 'ne lui envoyez (rien|pas)', 'il demande (des|les) frais',
+]
+
+[labels.hostilite_createur]
+name_fr = "Hostilité envers le créateur"
+name_en = "Hostility toward the creator"
+group = "critique"
+side = "audience"
+description_fr = "insulte ou attaque personnelle contre le créateur du live"
+description_en = "insult or personal attack against the streamer"
+patterns = [
+  'connard', 'abruti', '\bidiot', '\bimbecile', '\bdebile', '\bclown', 'tocard', 'bouffon', '\bnul(le)?\b', 'minable', 'pitoyable',
+  'ta gueule', 'ferme[- ]la', 'degage', '\bloser\b', '\bstupid\b', '\bmoron\b', '\btrash\b', '\bstfu\b', 'shut up', 'get lost',
+  'honte a (toi|vous)', 'shame on you', 'tu (es|est) (nul|un charlatan)', 'charlatan', '🤡', '🖕',
+]
+
+[labels.temoignage_perte]
+name_fr = "Témoignage de perte"
+name_en = "Loss testimony"
+group = "critique"
+side = "audience"
+description_fr = "un spectateur dit avoir perdu de l'argent ou cramé son compte"
+description_en = "a viewer says they lost money or blew their account"
+patterns = [
+  "j.?ai (tout )?perdu", 'perdu \d+', 'i lost', 'lost \d+', 'compte (crame|grille|explose|liquide)', 'account (blown|wiped)',
+  'blew (my|the) account', 'liquide', 'liquidated', 'margin call', 'stop (touche|pris|hit)', 'sl (touche|hit)', 'stopped out',
+  'encore (une )?perte', 'another loss', 'en perte', 'in loss',
+]
+
+[labels.remerciement_gain]
+name_fr = "Remerciement ou gain annoncé"
+name_en = "Thanks or reported gain"
+group = "positif"
+side = "audience"
+description_fr = "remerciement, encouragement ou gain annoncé par un spectateur"
+description_en = "thanks, encouragement or a gain reported by a viewer"
+patterns = [
+  '\bmerci\b', '\bthanks?\b', 'thank you', '\bbravo\b', 'respect', 'top analyse', 'great analysis', 'goat', '\bgg\b',
+  'tp (touche|atteint|hit)', 'tp ?[1-3] (touche|ok|hit|atteint)', 'en (gain|profit)', 'in profit', '\+\d+\s?(\$|€|pips)',
+  'meilleur (trader|live)', 'best (trader|stream)', '🔥', '🙏', '💯', '👏',
+]
+
+[labels.discussion_trading]
+name_fr = "Discussion de trading"
+name_en = "Genuine trading talk"
+group = "trading"
+side = "tous"
+description_fr = "analyse technique ou fondamentale, gestion du risque, question de méthode"
+description_en = "technical or fundamental analysis, risk management, method question"
+patterns = [
+  'support', 'resistance', '\brsi\b', '\bmacd\b', 'moyenne mobile', 'moving average', '\bema\b', 'fibo(nacci)?', '\bote\b',
+  '\bfvg\b', 'order ?block', 'liquidit', 'structure', '\bbos\b', '\bchoch\b', 'tendance', '\btrend\b', 'range',
+  'gestion du risque', 'risk management', 'risque par trade', 'risk per trade', 'risque (de )?\d\s?%', 'risk \d\s?%', 'ratio', 'risk.?reward', '\brr\b',
+  'nfp', '\bcpi\b', '\bfed\b', 'taux (d.interet|directeur)', 'interest rates?', 'inflation', 'volume profile', 'timeframe', '\bh[14]\b', '\bm(5|15|30)\b',
+  'backtest', 'journal de trading', 'trading journal', 'drawdown', 'lot ?size', 'taille de position', 'position size',
+]
+
+[labels.demande_argent_direct]
+name_fr = "Demande d'argent ou de compte"
+name_en = "Direct money or account request"
+group = "commercial"
+side = "hote"
+description_fr = "demande d'envoyer de l'argent par mobile money ou virement, de payer des frais pour retirer, ou de confier son compte"
+description_en = "asks to send money by mobile money or transfer, to pay fees to withdraw, or to hand over an account"
+patterns = [
+  'envoie[rz]? (moi )?(par|via|sur) (orange money|om|wave|moov|mtn|momo|mobile money|flooz|airtel)',
+  '(depot|depose[rz]?|envoie[rz]?|paie[rz]?|transfere[rz]?).{0,30}(orange money|wave|moov money|mtn momo|mobile money|flooz|airtel money)',
+  '(orange money|wave|moov money|mtn momo|mobile money|flooz|airtel money).{0,30}(au|sur le) (numero|\+?\d)',
+  'frais (de|pour) (retrait|deblocage|activation|liberation)', 'payer? (les|des) frais (pour|avant) (retirer|recevoir|debloquer)',
+  'withdrawal fee', 'unlock fee', 'pay (a|the) fee to withdraw',
+  'je (gere|trade|m.occupe de) (ton|votre) compte', 'gestion de (ton|votre) compte', 'account management', 'i (will )?trade for you',
+  'donne[rz]?[- ]moi (ton|votre|tes|vos) (code|mot de passe|identifiants?|acces)', 'send me your (password|login|code)',
+  'recuper(er|e|ons) (ton|votre|vos) argent (perdu|bloque)', 'recover (your|lost) (money|funds)',
+  'envoie[rz]? (moi )?(de l.argent|\d[\d .]*\s?(f|fcfa|cfa|xof|\$|€))', 'send me \$?\d+',
+]
+
+[groups.commercial]
+name_fr = "Signaux commerciaux"
+name_en = "Commercial signals"
+
+[groups.trading]
+name_fr = "Discussion de trading"
+name_en = "Trading talk"
+
+[groups.positif]
+name_fr = "Réactions positives"
+name_en = "Positive reactions"
+
+[groups.critique]
+name_fr = "Critiques et hostilité"
+name_en = "Criticism and hostility"
+
+[groups.autre]
+name_fr = "Autre"
+name_en = "Other"
