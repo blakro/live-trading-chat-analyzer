@@ -209,12 +209,14 @@ def _risk_block(risk: dict, s: dict) -> str:
         cards.append(f'<div class="fl"><h3>{escape(f["title"])}<span>{val}</span></h3><p>{escape(f["why"])}</p>{quote}</div>')
     roles = "" if risk.get("roles_known") else '<p class="note">Rôles inconnus : les signaux de tous les messages sont comptés.</p>'
     advice = "".join(f"<li>{_md_bold(a)}</li>" for a in risk.get("advice", []))
+    # Python 3.11 refuse les barres obliques inverses dans une f-string : on prépare le texte avant.
+    cards_html = "".join(cards) or "<p class=\"soft\">Rien de ce que la grille cherche n'a été trouvé.</p>"
     return f"""<div class="hero"><div>
 <h1>{escape(title)}</h1>
 <div class="score" aria-label="Score de risque {score} sur 100">{score}<small> / 100</small></div>
 <div class="gauge"><i style="left:{score}%"></i></div><div class="gl"><span>Peu de signaux</span><span>Prudence</span><span>Risque élevé</span></div>
 <p class="level">{escape(risk["level_name"])}</p><p class="soft">{escape(risk["level_text"])}</p>{roles}{_reliability(risk)}
-</div><div class="flags">{"".join(cards) or '<p class="soft">Rien de ce que la grille cherche n\'a été trouvé.</p>'}</div></div>
+</div><div class="flags">{cards_html}</div></div>
 <h2 style="margin-top:36px">Avant de suivre un live de trading</h2><ul class="advice">{advice}</ul>"""
 
 
