@@ -574,11 +574,11 @@
       15
     ],
     [
-      "join",
+      "group",
       14
     ],
     [
-      "group",
+      "join",
       14
     ],
     [
@@ -598,11 +598,11 @@
       11
     ],
     [
-      "meilleur",
+      "live",
       10
     ],
     [
-      "live",
+      "meilleur",
       10
     ],
     [
@@ -657,15 +657,11 @@
         4
       ],
       [
-        "réussite",
-        3
-      ],
-      [
         "semaine",
         3
       ],
       [
-        "freedom",
+        "réussite",
         3
       ],
       [
@@ -673,7 +669,7 @@
         3
       ],
       [
-        "guys",
+        "real",
         3
       ],
       [
@@ -681,15 +677,19 @@
         3
       ],
       [
-        "real",
+        "guys",
         3
       ],
       [
-        "financière",
+        "freedom",
         3
       ],
       [
         "liberté",
+        3
+      ],
+      [
+        "financière",
         3
       ],
       [
@@ -705,19 +705,19 @@
         1
       ],
       [
-        "méthode",
-        1
-      ],
-      [
         "argent",
         1
       ],
       [
-        "compte",
+        "méthode",
         1
       ],
       [
         "mois-ci",
+        1
+      ],
+      [
+        "compte",
         1
       ]
     ],
@@ -779,7 +779,7 @@
         3
       ],
       [
-        "trades",
+        "postés",
         2
       ],
       [
@@ -787,15 +787,15 @@
         2
       ],
       [
-        "postés",
+        "trades",
         2
       ],
       [
-        "écrivez-moi",
+        "signaux",
         1
       ],
       [
-        "signaux",
+        "écrivez-moi",
         1
       ],
       [
@@ -817,6 +817,10 @@
         3
       ],
       [
+        "code",
+        3
+      ],
+      [
         "promo",
         3
       ],
@@ -825,15 +829,11 @@
         3
       ],
       [
-        "code",
-        3
-      ],
-      [
-        "offre",
+        "soir",
         2
       ],
       [
-        "soir",
+        "offre",
         2
       ],
       [
@@ -841,19 +841,11 @@
         2
       ],
       [
-        "minimum",
-        1
-      ],
-      [
         "partenaire",
         1
       ],
       [
-        "rapide",
-        1
-      ],
-      [
-        "prenez",
+        "minimum",
         1
       ],
       [
@@ -861,7 +853,11 @@
         1
       ],
       [
-        "lien",
+        "prenez",
+        1
+      ],
+      [
+        "rapide",
         1
       ],
       [
@@ -870,6 +866,10 @@
       ],
       [
         "compte",
+        1
+      ],
+      [
+        "lien",
         1
       ]
     ],
@@ -883,6 +883,10 @@
         6
       ],
       [
+        "privé",
+        4
+      ],
+      [
         "modérateur",
         4
       ],
@@ -891,7 +895,7 @@
         4
       ],
       [
-        "privé",
+        "reste",
         4
       ],
       [
@@ -899,27 +903,15 @@
         4
       ],
       [
-        "reste",
-        4
-      ],
-      [
         "masterclass",
         4
-      ],
-      [
-        "canal",
-        3
       ],
       [
         "telegram",
         3
       ],
       [
-        "coaching",
-        3
-      ],
-      [
-        "disponible",
+        "canal",
         3
       ],
       [
@@ -927,11 +919,19 @@
         3
       ],
       [
-        "soir",
-        2
+        "disponible",
+        3
+      ],
+      [
+        "coaching",
+        3
       ],
       [
         "seulement",
+        2
+      ],
+      [
+        "soir",
         2
       ],
       [
@@ -949,11 +949,11 @@
         4
       ],
       [
-        "touché",
+        "merci",
         3
       ],
       [
-        "merci",
+        "touché",
         3
       ],
       [
@@ -985,10 +985,6 @@
         1
       ],
       [
-        "entrez",
-        1
-      ],
-      [
         "suite",
         1
       ],
@@ -997,11 +993,15 @@
         1
       ],
       [
-        "guys",
+        "entrez",
         1
       ],
       [
         "take",
+        1
+      ],
+      [
+        "guys",
         1
       ]
     ],
@@ -1019,6 +1019,10 @@
         2
       ],
       [
+        "seulement",
+        2
+      ],
+      [
         "vip",
         2
       ],
@@ -1027,19 +1031,7 @@
         2
       ],
       [
-        "seulement",
-        2
-      ],
-      [
         "dernières",
-        2
-      ],
-      [
-        "minuit",
-        2
-      ],
-      [
-        "offre",
         2
       ],
       [
@@ -1047,11 +1039,23 @@
         2
       ],
       [
+        "offre",
+        2
+      ],
+      [
+        "minuit",
+        2
+      ],
+      [
         "ratez",
         2
       ],
       [
-        "tonight",
+        "last",
+        1
+      ],
+      [
+        "spots",
         1
       ],
       [
@@ -1059,15 +1063,11 @@
         1
       ],
       [
-        "last",
+        "tonight",
         1
       ],
       [
         "don't",
-        1
-      ],
-      [
-        "spots",
         1
       ]
     ],
@@ -1077,11 +1077,11 @@
         21
       ],
       [
-        "join",
+        "group",
         14
       ],
       [
-        "group",
+        "join",
         14
       ],
       [
@@ -1101,11 +1101,11 @@
         6
       ],
       [
-        "what's",
+        "link",
         5
       ],
       [
-        "link",
+        "what's",
         5
       ],
       [
@@ -1117,7 +1117,7 @@
         5
       ],
       [
-        "combien",
+        "coûte",
         4
       ],
       [
@@ -1125,15 +1125,11 @@
         4
       ],
       [
-        "coûte",
+        "combien",
         4
       ]
     ],
     "accusation_arnaque": [
-      [
-        "compte",
-        7
-      ],
       [
         "faux",
         7
@@ -1147,11 +1143,15 @@
         7
       ],
       [
-        "affiliation",
+        "compte",
         7
       ],
       [
         "trading",
+        7
+      ],
+      [
+        "affiliation",
         7
       ],
       [
@@ -1199,6 +1199,10 @@
         4
       ],
       [
+        "profits",
+        2
+      ],
+      [
         "show",
         2
       ],
@@ -1213,19 +1217,15 @@
       [
         "real",
         2
-      ],
-      [
-        "profits",
-        2
       ]
     ],
     "hostilite_createur": [
       [
-        "loser",
+        "shut",
         4
       ],
       [
-        "shut",
+        "loser",
         4
       ],
       [
@@ -1283,11 +1283,11 @@
         6
       ],
       [
-        "one",
+        "lost",
         6
       ],
       [
-        "lost",
+        "one",
         6
       ],
       [
@@ -1299,11 +1299,11 @@
         4
       ],
       [
-        "compte",
+        "cramé",
         3
       ],
       [
-        "cramé",
+        "compte",
         3
       ],
       [
@@ -1317,15 +1317,15 @@
         19
       ],
       [
-        "meilleur",
-        10
-      ],
-      [
         "live",
         10
       ],
       [
         "soir",
+        10
+      ],
+      [
+        "meilleur",
         10
       ],
       [
@@ -1337,7 +1337,7 @@
         9
       ],
       [
-        "great",
+        "thanks",
         6
       ],
       [
@@ -1345,11 +1345,11 @@
         6
       ],
       [
-        "bro",
+        "great",
         6
       ],
       [
-        "thanks",
+        "bro",
         6
       ],
       [
@@ -1393,15 +1393,15 @@
         2
       ],
       [
+        "svp",
+        1
+      ],
+      [
         "restez",
         1
       ],
       [
         "respectueux",
-        1
-      ],
-      [
-        "svp",
         1
       ]
     ],
@@ -1451,11 +1451,11 @@
         6
       ],
       [
-        "cpi",
+        "demain",
         6
       ],
       [
-        "demain",
+        "cpi",
         6
       ],
       [
@@ -1467,10 +1467,6 @@
         5
       ],
       [
-        "reste",
-        5
-      ],
-      [
         "haussière",
         5
       ],
@@ -1479,7 +1475,7 @@
         5
       ],
       [
-        "cassure",
+        "reste",
         5
       ],
       [
@@ -1487,19 +1483,23 @@
         5
       ],
       [
-        "rsi",
-        4
+        "cassure",
+        5
       ],
       [
         "surachat",
         4
       ],
       [
-        "au-dessus",
+        "rsi",
         4
       ],
       [
         "liquidité",
+        4
+      ],
+      [
+        "au-dessus",
         4
       ],
       [

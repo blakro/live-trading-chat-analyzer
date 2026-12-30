@@ -18,12 +18,12 @@ from pathlib import Path
 from .config import load_taxonomy
 from .report import GROUP_COLORS
 from .risk import ADVICE, FLAGS, LEVELS, MIN_MESSAGES_PARTIAL, MIN_MESSAGES_RELIABLE, RELIABILITY, VERDICTS
-from .synthetic import generate
+from .synthetic import generate, generate_healthy
 
 
-def _example_text(n: int = 160) -> str:
-    """Extrait du live fictif, au format copier-coller « pseudo: message »."""
-    msgs = generate()
+def _example_text(n: int = 160, healthy: bool = False) -> str:
+    """Extrait d'un live fictif, au format copier-coller « pseudo: message »."""
+    msgs = generate_healthy() if healthy else generate()
     # On garde un échantillon régulier pour couvrir toutes les phases du live.
     step = max(1, len(msgs) // n)
     lines = []
@@ -48,6 +48,7 @@ def build_data(labels_path: str | None = None) -> dict:
         "reliability": {"partial": MIN_MESSAGES_PARTIAL, "reliable": MIN_MESSAGES_RELIABLE,
                         "levels": {k: {"name": n, "text": t} for k, (n, t) in RELIABILITY.items()}},
         "example": _example_text(),
+        "example_ok": _example_text(healthy=True),
     }
 
 
@@ -101,8 +102,20 @@ details ul,details ol{padding-left:22px;margin:6px 0}details li{margin:6px 0}
 code{font-size:16px;overflow-wrap:anywhere;background:var(--bg);padding:1px 4px;border-radius:4px}
 label{display:block;font-weight:700;margin:12px 0 6px}
 footer{margin-top:36px;font-size:16px;color:var(--soft)}
+.top{display:flex;justify-content:flex-end;gap:8px}
+.top button{min-height:48px;background:transparent;color:var(--btn);border:2px solid var(--btn);font-size:17px}
+html.big body{font-size:23px}html.big h1{font-size:clamp(38px,9vw,52px)}html.big #go{font-size:28px}
+.paste{width:100%;margin-top:10px;background:var(--panel);color:var(--btn);border:2px dashed var(--btn)}
+.count{display:flex;justify-content:space-between;gap:12px;font-size:17px;margin-top:10px}
+.meter{height:12px;border-radius:6px;background:var(--off);overflow:hidden;margin-top:6px}
+.meter div{height:100%;width:0;background:var(--btn);transition:width .3s}
+.meter.ok div{background:var(--vertlamp)}
+.after{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.after button{flex:1 1 160px;background:transparent;color:var(--btn);border:2px solid var(--btn)}
+#toast{min-height:1.5em;color:var(--vertink);font-weight:700}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body><main>
+<div class="top"><button id="bigger" aria-pressed="false">Texte plus grand</button></div>
 <h1>Ce live de trading est-il un piège&nbsp;?</h1>
 <p class="soft">Vérifiez en 3 étapes. C'est gratuit, et rien n'est envoyé : tout reste sur votre téléphone.</p>
 
@@ -122,15 +135,20 @@ footer{margin-top:36px;font-size:16px;color:var(--soft)}
 <h2><label for="chat" style="margin:0">Collez-les ici</label></h2>
 <p class="soft">Appuyez longuement dans la case, puis sur « Coller ».</p>
 <textarea id="chat" placeholder="Exemple :&#10;HOTE: rejoignez mon groupe Telegram&#10;Awa: c'est quoi le lien ?"></textarea>
+<button class="paste" id="paste">Coller ce que j'ai copié</button>
+<div class="count"><span id="count">0 message</span><span id="need" class="soft">Il en faut au moins 150</span></div>
+<div class="meter" id="meter" aria-hidden="true"><div></div></div>
 </div></div>
 
 <div class="step"><div class="num">3</div><div>
 <h2>Appuyez sur Vérifier</h2>
 <button id="go">Vérifier</button>
-<div class="small"><button id="ex">Voir un exemple</button><button id="clear">Effacer</button></div>
+<div class="small"><button id="ex">Exemple de piège</button><button id="ex2">Exemple de live honnête</button><button id="clear">Effacer</button></div>
 </div></div>
 
 <div id="out" aria-live="polite"></div>
+<div class="after" id="after" hidden><button id="share">Prévenir un proche</button><button id="again">Vérifier un autre live</button></div>
+<p id="toast" aria-live="polite"></p>
 
 <details><summary>Les règles d'or avant de mettre de l'argent</summary><ul id="advice"></ul></details>
 
@@ -189,13 +207,64 @@ ${r.flags.map(f => `<p><b>${esc(f.title)}</b> : ${esc(f.why)}</p>`).join("")}
 function run() {
   const msgs = parse($("chat").value, $("host").value);
   if (!msgs.length) { $("out").innerHTML = '<p class="note">La case est vide. Collez d\'abord les messages du live.</p>'; return; }
-  render(analyze(msgs), msgs.length);
+  const r = analyze(msgs);
+  render(r, msgs.length);
+  last = { v: verdictOf(r), flags: r.flags, n: msgs.length };
+  $("after").hidden = false;
+}
+
+let last = null;
+function count() {
+  const n = $("chat").value.split(/\r?\n/).filter(l => l.trim()).length;
+  $("count").textContent = n + (n > 1 ? " messages" : " message");
+  $("need").textContent = n >= D.reliability.reliable ? "C'est assez pour un bon résultat" : "Il en faut au moins " + D.reliability.reliable;
+  const m = $("meter");
+  m.firstElementChild.style.width = Math.min(100, 100 * n / D.reliability.reliable) + "%";
+  m.classList.toggle("ok", n >= D.reliability.reliable);
+}
+function toast(t) { $("toast").textContent = t; setTimeout(() => { if ($("toast").textContent === t) $("toast").textContent = ""; }, 5000); }
+async function pasteClip() {
+  try {
+    const t = await navigator.clipboard.readText();
+    if (!t.trim()) { toast("Rien à coller. Copiez d'abord les messages du live."); return; }
+    $("chat").value = ($("chat").value.trim() ? $("chat").value.trim() + "\n" : "") + t;
+    count();
+  } catch (e) {
+    toast("Le téléphone n'autorise pas ce bouton. Appuyez longuement dans la case, puis sur Coller.");
+    $("chat").focus();
+  }
+}
+async function share() {
+  if (!last) return;
+  const why = last.flags.slice(0, 3).map(f => "- " + f.plain).join("\n");
+  const text = `Résultat de la vérification d'un live de trading : ${last.v.title}.\n${last.v.text}${why ? "\n\nCe qui a été vu :\n" + why : ""}\n\nVérifiez vous aussi : ${location.href.split("#")[0]}`;
+  try {
+    if (navigator.share) { await navigator.share({ title: "Live de trading", text }); return; }
+    await navigator.clipboard.writeText(text);
+    toast("Texte copié. Collez-le dans WhatsApp ou un SMS.");
+  } catch (e) {
+    if (e && e.name === "AbortError") return;
+    toast("Impossible de partager d'ici. Faites une capture d'écran du résultat.");
+  }
 }
 $("advice").innerHTML = D.advice.map(a => `<li>${bold(a)}</li>`).join("");
 $("go").addEventListener("click", run);
 $("link").addEventListener("input", linkInfo);
-$("ex").addEventListener("click", () => { $("chat").value = D.example; $("host").value = ""; run(); });
-$("clear").addEventListener("click", () => { $("chat").value = ""; $("host").value = ""; $("link").value = ""; linkInfo(); $("out").innerHTML = ""; $("tech").innerHTML = ""; });
+$("ex").addEventListener("click", () => { $("chat").value = D.example; $("host").value = ""; count(); run(); });
+$("ex2").addEventListener("click", () => { $("chat").value = D.example_ok; $("host").value = ""; count(); run(); });
+$("chat").addEventListener("input", count);
+$("paste").addEventListener("click", pasteClip);
+$("share").addEventListener("click", share);
+$("again").addEventListener("click", () => { $("chat").value = ""; count(); $("out").innerHTML = ""; $("tech").innerHTML = ""; $("after").hidden = true; last = null; scrollTo({ top: 0 }); $("chat").focus(); });
+$("bigger").addEventListener("click", () => {
+  const on = document.documentElement.classList.toggle("big");
+  $("bigger").setAttribute("aria-pressed", String(on));
+  $("bigger").textContent = on ? "Texte normal" : "Texte plus grand";
+  try { localStorage.setItem("ltca-big", on ? "1" : ""); } catch (e) {}
+});
+try { if (localStorage.getItem("ltca-big")) $("bigger").click(); } catch (e) {}
+$("clear").addEventListener("click", () => { $("chat").value = ""; $("host").value = ""; $("link").value = ""; linkInfo(); count(); $("out").innerHTML = ""; $("tech").innerHTML = ""; $("after").hidden = true; last = null; });
+count();
 if ($("link").value.trim()) linkInfo();
 window.ltca = { parse, classify, analyze, parseLink, reliability, verdictOf };
 }

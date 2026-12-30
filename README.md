@@ -1,78 +1,114 @@
-# Live Trading Chat Analyzer (ltca)
+# 🚦 Live Trading Chat Analyzer
 
-**Un outil libre pour repérer les pièges dans les lives de trading, sur TikTok, YouTube ou ailleurs.**
+**Un live de trading veut votre argent ? Vérifiez en 1 minute, gratuitement.**
 
-**Essayez-le tout de suite, sans rien installer : [blakro.github.io/live-trading-chat-analyzer](https://blakro.github.io/live-trading-chat-analyzer/)**
-
-Vous tombez sur un live où quelqu'un montre des gains énormes et vous invite dans son groupe Telegram ? Collez le chat dans `ltca`. Vous obtenez un **rapport de protection** :
-
-- un **score de risque sur 100** (peu de signaux, prudence, risque élevé) ;
-- les **drapeaux rouges** trouvés, chacun **expliqué en clair**, avec les messages qui les ont levés ;
-- des **conseils** simples avant de déposer ou de payer quoi que ce soit.
-
-Pour les analystes, `ltca` sort aussi un **tableau de bord** complet : chronologie, catégories, mots fréquents, comptes hostiles (pseudos **hachés**).
-
-> Le score donne des **signaux à vérifier**, jamais un verdict. Voir [Éthique et limites](#éthique-et-limites).
+👉 **Essayez tout de suite, sans rien installer : [blakro.github.io/live-trading-chat-analyzer](https://blakro.github.io/live-trading-chat-analyzer/)**
 
 ---
 
-## 1. Sans rien installer : la page web, pour tout le monde
+## 🤔 C'est quoi ?
 
-`docs/index.html` est une page autonome, pensée pour **n'importe qui**, de 7 à 77 ans, sur téléphone. Ouvrez-la dans un navigateur, ou activez GitHub Pages sur le dossier `docs/`.
+Sur TikTok ou YouTube, des « traders » font des lives. Certains promettent de **gagner beaucoup, vite**. Puis ils vous envoient vers un **groupe Telegram**, un **VIP payant** ou un **courtier**.
 
-**Trois étapes, des gros boutons, des mots simples :**
+Cet outil lit les messages du live et vous dit :
 
-1. **Copiez** les messages du live.
-2. **Collez-les** dans la case.
-3. Appuyez sur **Vérifier**.
+- 🔴 **Danger** : beaucoup de signes d'arnaque.
+- 🟠 **Attention** : des signes inquiétants.
+- 🟢 **Pas de signe d'alerte** : rien vu d'inquiétant.
+- ⚪ **Pas assez de messages** : regardez encore un peu.
 
-Le résultat est un **feu tricolore** :
+> ⚠️ C'est un **signal**, pas une preuve. En cas de doute, parlez-en à un proche avant de payer.
 
-| Feu | Ce que la page dit |
-|---|---|
-| **Rouge, « Danger »** | Beaucoup de signes d'arnaque. Ne déposez pas d'argent et ne donnez rien. |
-| **Orange, « Attention »** | Des signes inquiétants. Prenez le temps de vérifier avant de payer. |
-| **Vert, « Pas de signe d'alerte »** | Rien d'inquiétant dans ces messages. Restez prudent quand même. |
-| **Gris, « Pas assez de messages »** | Trop peu de messages pour juger : regardez encore 20 à 30 minutes. |
+---
 
-Sous le feu : **ce que nous avons vu** (« Il vous envoie vers un groupe Telegram ») et **2 ou 3 conseils** simples. Le score sur 100, les catégories et la commande Python sont rangés dans **« Détails pour les curieux »**.
+## 📱 Comment l'utiliser ? En 3 étapes
 
-**Rien n'est envoyé** : l'analyse tourne dans le navigateur. Le moteur JavaScript reprend les mêmes règles que la version Python, et un test vérifie qu'ils donnent le même score et le même feu.
+```mermaid
+flowchart LR
+    A["📋 1. Copier<br/>les messages du live"] --> B["📥 2. Coller<br/>dans la page"]
+    B --> C["✅ 3. Appuyer<br/>sur Vérifier"]
+    C --> D{"🚦 Résultat"}
+    D -->|beaucoup de signes| R["🔴 Danger"]
+    D -->|quelques signes| O["🟠 Attention"]
+    D -->|aucun signe| G["🟢 Rien vu"]
+```
 
-### Pas à pas
+1. 📋 **Copiez** les messages du live (sur ordinateur : sélectionnez le chat, puis copiez).
+2. 📥 **Collez-les** dans la case, ou touchez **« Coller ce que j'ai copié »**.
+3. ✅ Touchez **Vérifier**.
 
-1. **Copier le lien du live**
-   - **TikTok** : dans le live, touchez la flèche **Partager**, puis **Copier le lien**.
-   - **YouTube** : sous le live, touchez **Partager**, puis **Copier le lien**.
-2. **Coller le lien** dans le champ « Lien du live » de la page. Pour TikTok, la page reconnaît le compte de l'hôte et prépare la commande de l'outil Python.
-3. **Récupérer les messages**
-   - **Sur ordinateur** (le plus simple) : ouvrez le live dans un navigateur, sélectionnez les messages du chat, copiez, collez dans la page.
-   - **Sur téléphone** : notez les phrases de l'hôte qui vous font douter, une par ligne, en commençant par `HOTE:`.
-   - **Automatique** : l'outil Python lit le chat à partir du lien (voir plus bas).
-4. Touchez **Analyser** et lisez chaque drapeau rouge.
+Ensuite, touchez **« Prévenir un proche »** pour envoyer le résultat par WhatsApp ou SMS.
 
-**Pourquoi la page ne lit pas le live toute seule ?** Une page web ne peut pas se connecter à TikTok ou YouTube depuis votre navigateur. La lecture automatique passe par l'outil Python.
+💡 **Astuces**
+- Pas de messages sous la main ? Touchez **« Exemple de piège »** ou **« Exemple de live honnête »**.
+- Le texte est petit ? Touchez **« Texte plus grand »** en haut de la page.
+- Rien n'est envoyé sur Internet : **tout reste sur votre téléphone**.
 
-Les menus de TikTok et de YouTube changent selon les versions de l'application.
+---
 
-### Combien de temps regarder ?
+## 🚩 Ce que l'outil repère
 
-**Au moins 150 messages et 20 à 30 minutes de live, les deux.** En dessous de 50 messages, le score n'est pas fiable, et la page le dit.
+```mermaid
+flowchart TD
+    L["🎥 Live de trading"] --> V["👤 Ce que dit le vendeur"]
+    L --> P["👥 Ce que dit le public"]
+    V --> F1["💸 Demande d'argent<br/>Orange Money, Wave, frais de retrait"]
+    V --> F2["🤑 Promesses de gains<br/>« +300 % ce mois »"]
+    V --> F3["🏦 Lien de courtier<br/>ou bonus de dépôt"]
+    V --> F4["⏰ Pression<br/>« dernières places »"]
+    V --> F5["📲 Groupe privé<br/>Telegram, WhatsApp, VIP"]
+    P --> F6["🗣️ Alertes du public<br/>« arnaque », « j'ai tout perdu »"]
+    F1 & F2 & F3 & F4 & F5 & F6 --> S["🚦 Score de risque sur 100"]
+```
 
-Pourquoi les deux ? La promotion arrive souvent **tard** : dans le live fictif « piège », elle commence après 20 minutes. Sur un live très animé, 150 messages passent en quelques minutes, avant même que l'hôte parle de son groupe.
-
-Mesure sur le live fictif « piège », avec une fenêtre qui glisse sur tout le chat :
-
-| Messages analysés | Fenêtres qui voient au moins « Prudence » | Fenêtres en « Risque élevé » |
+| Signe | Exemple | Pourquoi c'est risqué |
 |---|---|---|
-| 50 | 60 % | 45 % |
-| 100 | 78 % | 63 % |
-| **150** | **99 %** | 86 % |
-| 200 | 100 % | 100 % |
+| 💸 **Demande d'argent** | « Envoie 50 000 F sur Wave, je trade pour toi » | Un vrai courtier ne demande jamais ça. |
+| 🤑 **Gains faciles** | « Investis 50 000, gagne 500 000 » | Personne ne peut promettre des gains. |
+| 🏦 **Lien de courtier, bonus** | « Ouvre ton compte avec mon lien, bonus 100 % » | Il peut gagner de l'argent sur vos pertes. |
+| ⏰ **Pression** | « Il reste 5 places, ce soir seulement » | La pression empêche de réfléchir. |
+| 📲 **Groupe privé** | « Écris-moi sur WhatsApp » | Ce qui s'y passe échappe à tout le monde. |
+| 🎓 **Vente de VIP ou formation** | « Le VIP c'est 25 000 F par mois » | Il gagne sur vous, pas forcément en tradant. |
+| 📈 **Copier ses trades** | « Je vends l'or à 2937, TP1, SL » | Vous risquez, lui non. |
+| 🗣️ **Alertes du public** | « Il m'a bloqué après le dépôt » | D'autres ont peut-être déjà perdu. |
 
-Le live « sain » reste à 0 quelle que soit la fenêtre. Ces seuils viennent de chats **inventés** : sur de vrais lives, ils restent à confirmer.
+---
 
-## 2. En ligne de commande
+## ⏱️ Combien de temps regarder ?
+
+- ⏳ **Au moins 20 à 30 minutes** de live.
+- 💬 **Au moins 150 messages** : la page les compte pour vous, avec une barre qui se remplit.
+- 🕵️ **Restez jusqu'à la fin** : les promesses et les liens arrivent souvent tard.
+- ⚪ En dessous de 50 messages, la page affiche **« Pas assez de messages »** au lieu de vous rassurer.
+
+Le détail des mesures est dans [docs/methodologie.md](docs/methodologie.md).
+
+---
+
+## 🛡️ Les règles d'or
+
+- 🙅 **N'envoyez jamais d'argent** sur un numéro mobile money pour « investir ».
+- 🔑 **Ne donnez jamais** vos codes ou mots de passe.
+- ⏳ **Attendez 24 heures** avant de payer quoi que ce soit.
+- 🔍 **Vérifiez le courtier** auprès d'un régulateur (AMF, FCA, CySEC).
+- 👨‍👩‍👧 **Parlez-en à un proche** avant de vous engager.
+
+---
+
+# 🛠️ Pour les développeurs et les curieux
+
+La suite explique comment l'outil fonctionne et comment l'utiliser sur un ordinateur.
+
+```mermaid
+flowchart LR
+    A["📥 Chat<br/>TikTok, YouTube,<br/>copier-coller"] --> B["🔐 Pseudos hachés<br/>textes expurgés"]
+    B --> C["🏷️ 13 catégories<br/>règles FR/EN"]
+    C --> D["🚩 9 drapeaux rouges"]
+    D --> E["🚦 Score et feu"]
+    E --> F["📊 Rapport HTML<br/>et page web"]
+```
+
+## 💻 Utiliser l'outil en ligne de commande
 
 ```bash
 git clone https://github.com/blakro/live-trading-chat-analyzer.git
@@ -125,7 +161,7 @@ pip install -e ".[ml]"
 ltca analyze chat.jsonl -o out/ --backend zeroshot --toxicity detoxify
 ```
 
-## 3. Le score de risque
+## 🧮 Comment le score est calculé
 
 Chaque drapeau rouge ajoute des points (9 drapeaux). Le score est plafonné à 100.
 
@@ -162,7 +198,7 @@ Si l'hôte n'est pas indiqué, les signaux de **tous** les messages comptent : u
 
 Ces chats sont **inventés** (`src/ltca/synthetic.py`) : ils montrent le fonctionnement, pas une réalité.
 
-## 4. Méthode
+## 🔬 Méthode
 
 ### Une grille tirée d'une enquête
 
@@ -199,7 +235,7 @@ Les motifs FR/EN, dont des **formulations d'Afrique de l'Ouest** (FCFA, Orange M
 | `messages.csv` | un message par ligne, auteur haché, texte expurgé, catégories, sentiment |
 | `authors.csv` | un profil par auteur haché |
 
-## 5. Vie privée
+## 🔒 Vie privée
 
 Un pseudo est une **donnée personnelle** (RGPD).
 
@@ -208,7 +244,7 @@ Un pseudo est une **donnée personnelle** (RGPD).
 - **Fichiers collectés** : ils contiennent les vrais pseudos. Ils restent **privés** et sont ignorés par git (`data/raw/`, `chat*.jsonl`).
 - **La page web** n'envoie rien et ne garde rien.
 
-## Éthique et limites
+## ⚖️ Éthique et limites
 
 - **Signaux, pas verdicts.** Vendre une formation n'est pas une arnaque. Une critique n'est pas de la haine.
 - **Ne publiez jamais** un rapport qui désigne un créateur réel comme arnaqueur, ni un spectateur réel comme hater.
@@ -218,7 +254,7 @@ Un pseudo est une **donnée personnelle** (RGPD).
 - **Chat filtré** : les messages supprimés par les modérateurs manquent, souvent les critiques.
 - **Corrélation** : une vague de critiques après un stop touché ne prouve pas que le signal était malhonnête.
 
-## Structure du projet
+## 🗂️ Structure du projet
 
 ```
 src/ltca/
@@ -235,11 +271,11 @@ src/ltca/
   synthetic.py    # lives fictifs pour la démo et les tests
   data/labels.toml
 docs/index.html   # la page web grand public, prête pour GitHub Pages
-tests/            # 80 tests, dont la parité Python / JavaScript
+tests/            # 81 tests, dont la parité Python / JavaScript
 examples/         # chats fictifs et sorties des démos
 ```
 
-## Contribuer
+## 🤝 Contribuer
 
 Une phrase d'arnaque que l'outil rate ? Une fausse alerte ? Une langue à ajouter ? Lisez [CONTRIBUTING.md](CONTRIBUTING.md) et le guide [ajouter un drapeau](docs/ajouter-un-drapeau.md). Testez une phrase en une ligne :
 
@@ -247,7 +283,7 @@ Une phrase d'arnaque que l'outil rate ? Une fausse alerte ? Une langue à ajoute
 ltca check "dépose 100 000 sur Wave et je trade pour toi"
 ```
 
-## Crédits
+## 🙏 Crédits
 
 - Grille de lecture : enquête vidéo de **Benjamin Deleuze - Trading**, « J'ai enquêté sur les LIVES de Trading (C'est pire que ce que tu crois) », décembre 2026. Ce projet n'est ni affilié ni validé par l'auteur de la vidéo.
 - Briques libres : chat-downloader (MIT), TikTokLive (MIT), Detoxify (Apache-2.0), 🤗 transformers (Apache-2.0).
@@ -256,7 +292,7 @@ Licence **MIT**. Auteur : Mohamed Assane, data analyst, Niamey.
 
 ---
 
-## English summary
+## 🇬🇧 English summary
 
 **ltca** helps viewers spot traps in **trading livestreams** on TikTok, YouTube or any platform (French and English). Try it online: [blakro.github.io/live-trading-chat-analyzer](https://blakro.github.io/live-trading-chat-analyzer/). Paste the chat and get a **viewer protection report**: a **risk score out of 100**, the **red flags** found (direct money requests via mobile money, easy-money promises, broker affiliate links and deposit bonuses, urgency, private Telegram/VIP redirection, signal or course selling, copy-trade calls, more promotion than analysis, audience warnings), each explained in plain words, plus practical advice. The taxonomy is based on Benjamin Deleuze's video investigation of trading livestreams (Dec 2026).
 

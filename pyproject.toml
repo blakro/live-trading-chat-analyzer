@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ltca"
-version = "0.2.0"
+version = "0.3.0"
 description = "Live Trading Chat Analyzer : repère les signaux commerciaux, les critiques et les haters dans le chat des lives de trading (FR/EN)."
 readme = "README.md"
 requires-python = ">=3.11"
