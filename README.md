@@ -2,6 +2,8 @@
 
 **Un outil libre pour repérer les pièges dans les lives de trading, sur TikTok, YouTube ou ailleurs.**
 
+**Essayez-le tout de suite, sans rien installer : [blakro.github.io/live-trading-chat-analyzer](https://blakro.github.io/live-trading-chat-analyzer/)**
+
 Vous tombez sur un live où quelqu'un montre des gains énormes et vous invite dans son groupe Telegram ? Collez le chat dans `ltca`. Vous obtenez un **rapport de protection** :
 
 - un **score de risque sur 100** (peu de signaux, prudence, risque élevé) ;
@@ -256,7 +258,7 @@ Licence **MIT**. Auteur : Mohamed Assane, data analyst, Niamey.
 
 ## English summary
 
-**ltca** helps viewers spot traps in **trading livestreams** on TikTok, YouTube or any platform (French and English). Paste the chat and get a **viewer protection report**: a **risk score out of 100**, the **red flags** found (direct money requests via mobile money, easy-money promises, broker affiliate links and deposit bonuses, urgency, private Telegram/VIP redirection, signal or course selling, copy-trade calls, more promotion than analysis, audience warnings), each explained in plain words, plus practical advice. The taxonomy is based on Benjamin Deleuze's video investigation of trading livestreams (Dec 2026).
+**ltca** helps viewers spot traps in **trading livestreams** on TikTok, YouTube or any platform (French and English). Try it online: [blakro.github.io/live-trading-chat-analyzer](https://blakro.github.io/live-trading-chat-analyzer/). Paste the chat and get a **viewer protection report**: a **risk score out of 100**, the **red flags** found (direct money requests via mobile money, easy-money promises, broker affiliate links and deposit bonuses, urgency, private Telegram/VIP redirection, signal or course selling, copy-trade calls, more promotion than analysis, audience warnings), each explained in plain words, plus practical advice. The taxonomy is based on Benjamin Deleuze's video investigation of trading livestreams (Dec 2026).
 
 - **No install**: `docs/index.html` runs the same rules in the browser; nothing is sent anywhere.
 - **CLI**: paste mode for any platform, TikTok live collection (unofficial TikTokLive library, use at your own risk), YouTube via chat-downloader.
